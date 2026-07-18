@@ -11,8 +11,8 @@ url: "https://github.com/canay/softmcc_cost"
 license: MIT
 abstract: >-
   Code, verified result artifacts, manuscript-facing figures and tables, and
-  reproducibility metadata for CoRe-SoftMCC cost and reference-prevalence
-  parameterizations.
+  reproducibility metadata for CoRe-SoftMCC cost- and
+  reference-prevalence-parameterized evaluation.
 keywords:
   - Matthews correlation coefficient
   - cost-sensitive evaluation
