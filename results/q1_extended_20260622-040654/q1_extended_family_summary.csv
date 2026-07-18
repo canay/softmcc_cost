@@ -1,0 +1,49 @@
+family,selector,selector_label,mean_regret
+breast_cancer,Brier_neg,Brier,0.011655011655011649
+breast_cancer,csSoftMCC,cs-SoftMCC,0.01223776223776222
+breast_cancer,SoftMCC,SoftMCC,0.012820512820512794
+breast_cancer,piMCC,pi-MCC,0.012820512820512794
+breast_cancer,HardCostMCC_05,hard weighted MCC@0.5,0.013403263403263421
+breast_cancer,F1_05,F1@0.5,0.013986013986013976
+breast_cancer,HardPiMCC_05,hard reference-prevalence MCC@0.5,0.013986013986013976
+breast_cancer,CostNB,validation cost-net-benefit selector,0.013986013986014012
+breast_cancer,AUPRC,AUPRC,0.01573426573426573
+breast_cancer,AUROC,AUROC,0.01573426573426573
+breast_cancer,MCC_05,MCC@0.5,0.01573426573426573
+breast_cancer,OptNB,threshold-optimized validation net-benefit selector,0.019230769230769235
+creditcard,SoftMCC,SoftMCC,0.0003206865401987349
+creditcard,Brier_neg,Brier,0.00040537488708220534
+creditcard,csSoftMCC,cs-SoftMCC,0.00046973803071364016
+creditcard,HardCostMCC_05,hard weighted MCC@0.5,0.0005363595302619697
+creditcard,HardPiMCC_05,hard reference-prevalence MCC@0.5,0.0005363595302619697
+creditcard,piMCC,pi-MCC,0.0005408762420957543
+creditcard,F1_05,F1@0.5,0.0005657181571815725
+creditcard,MCC_05,MCC@0.5,0.0005657181571815725
+creditcard,CostNB,validation cost-net-benefit selector,0.0006718608852755181
+creditcard,AUPRC,AUPRC,0.0008288166214995478
+creditcard,AUROC,AUROC,0.001274841915085818
+creditcard,OptNB,threshold-optimized validation net-benefit selector,0.001528906955736222
+iotid20,AUPRC,AUPRC,5.9999999999999866e-05
+iotid20,piMCC,pi-MCC,0.00015333333333333402
+iotid20,SoftMCC,SoftMCC,0.00017333333333333553
+iotid20,F1_05,F1@0.5,0.0002000000000000011
+iotid20,HardCostMCC_05,hard weighted MCC@0.5,0.0002000000000000011
+iotid20,HardPiMCC_05,hard reference-prevalence MCC@0.5,0.0002000000000000011
+iotid20,MCC_05,MCC@0.5,0.0002000000000000011
+iotid20,csSoftMCC,cs-SoftMCC,0.0002066666666666698
+iotid20,CostNB,validation cost-net-benefit selector,0.00022666666666667132
+iotid20,AUROC,AUROC,0.0002333333333333354
+iotid20,Brier_neg,Brier,0.0002333333333333354
+iotid20,OptNB,threshold-optimized validation net-benefit selector,0.0003533333333333351
+synthetic,Brier_neg,Brier,0.006729166666666667
+synthetic,AUPRC,AUPRC,0.007333333333333334
+synthetic,AUROC,AUROC,0.007395833333333334
+synthetic,CostNB,validation cost-net-benefit selector,0.0076458333333333335
+synthetic,piMCC,pi-MCC,0.00775
+synthetic,SoftMCC,SoftMCC,0.007875
+synthetic,csSoftMCC,cs-SoftMCC,0.007875
+synthetic,HardCostMCC_05,hard weighted MCC@0.5,0.0079375
+synthetic,HardPiMCC_05,hard reference-prevalence MCC@0.5,0.0079375
+synthetic,MCC_05,MCC@0.5,0.007979166666666667
+synthetic,F1_05,F1@0.5,0.008
+synthetic,OptNB,threshold-optimized validation net-benefit selector,0.017604166666666667

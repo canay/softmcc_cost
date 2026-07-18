@@ -1,0 +1,33 @@
+{
+  "run_id": "EXP-B-cc2-20260622-030552",
+  "command": [
+    "python",
+    "${PROJECT_ROOT}\\03_experiments\\scripts\\cost_chunk.py",
+    "B",
+    "cc2",
+    "0",
+    "12"
+  ],
+  "cwd": "${PROJECT_ROOT}",
+  "started_utc": "2026-06-22T00:38:59.329263+00:00",
+  "host": "local-workstation",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "python": "3.12.12 | packaged by conda-forge | (main, Oct 22 2025, 23:13:34) [MSC v.1944 64 bit (AMD64)]",
+  "environment": {
+    "SOFTMCC_RESULTS_DIR": "${PROJECT_ROOT}\\03_experiments\\results_logged_20260622-030552",
+    "SOFTMCC_FIGS_DIR": "${PROJECT_ROOT}\\manuscript\\figs",
+    "SOFTMCC_TABLES_DIR": "${PROJECT_ROOT}\\manuscript\\tables",
+    "SOFTMCC_DATA_DIR": "${PROJECT_ROOT}\\02_data"
+  },
+  "artifacts_before": {
+    "${PROJECT_ROOT}\\03_experiments\\results_logged_20260622-030552\\cost_B_prevdrift.csv": "10aca44cfa00c268ecc7012b39f04fd4383c12b79db7b29eef1e9566ce287379"
+  },
+  "ended_utc": "2026-06-22T00:40:21.545426+00:00",
+  "duration_seconds": 82.216163,
+  "exit_code": 0,
+  "stdout_log": "${PROJECT_ROOT}\\03_experiments\\logs\\remediation_20260622-030552\\EXP-B-cc2-20260622-030552.stdout.txt",
+  "stderr_log": "${PROJECT_ROOT}\\03_experiments\\logs\\remediation_20260622-030552\\EXP-B-cc2-20260622-030552.stderr.txt",
+  "artifacts_after": {
+    "${PROJECT_ROOT}\\03_experiments\\results_logged_20260622-030552\\cost_B_prevdrift.csv": "182639fec7039e0b148e007217c9061a1b646d896227dd14fba10dfc79bc5974"
+  }
+}

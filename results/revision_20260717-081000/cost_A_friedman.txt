@@ -1,0 +1,9 @@
+[Cost-selection regret] Friedman chi2=9.892 p=0.1948  (k=8, N=9); Nemenyi CD(0.05)=3.500
+    SoftMCC      mean rank 3.556
+    Brier_neg    mean rank 3.667
+    F1_05        mean rank 4.278
+    piMCC        mean rank 4.389
+    csSoftMCC    mean rank 4.444
+    MCC_05       mean rank 4.444
+    AUPRC        mean rank 4.611
+    AUROC        mean rank 6.611

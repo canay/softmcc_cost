@@ -1,0 +1,13 @@
+[PASS] P1 weighted SoftMCC = weighted-correlation closed form  max abs err = 2.53e-16
+[PASS] P2 cs-SoftMCC(c,c) == SoftMCC  (cost=1 special case)    max abs err = 2.71e-16
+[PASS] P3 pi-MCC == SoftMCC when prevalence == pi0  (pi=0.5 case) max abs err = 0.00e+00
+[PASS] P3b pi-MCC(pi0=empirical) == SoftMCC (any prevalence)   max abs err = 0.00e+00
+[PASS] P4a cs-SoftMCC(1,1) on hard preds, pi=0.5 == classical MCC max abs err = 0.00e+00
+[PASS] P4b pi-MCC(0.5) on hard preds, pi=0.5 == classical MCC  max abs err = 0.00e+00
+[PASS] P5 cs-SoftMCC scale-invariant in cost pair (ratio only) max abs err = 2.22e-16
+[PASS] P6a cs-SoftMCC == pi-MCC under exact reparameterization max abs err = 2.50e-16
+[PASS] P6b inverse mapping recovers c_fn/c_fp                  max abs err = 2.70e-13
+[PASS] P7 |cs-SoftMCC|,|pi-MCC| <= 1 (range bound)             max abs err = 0.00e+00
+[PASS] P8 Bayes threshold t* = c_fp/(c_fp+c_fn)                max abs err = 0.00e+00
+
+ALL PROPOSITIONS PASS

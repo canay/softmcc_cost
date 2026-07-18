@@ -1,0 +1,13 @@
+Reference-prevalence stability: data-source-family sensitivity
+Friedman chi2=9.083333, p=0.2467283187, k=8, N=4
+Families: breast_cancer, credit_card_fraud, iotid20, synthetic
+Family aggregation gives each data-source family one block; it is a low-power sensitivity, not a replacement for the nine-regime primary analysis.
+
+csSoftMCC    mean_W=0.885937 mean_rank=2.750 raw_p_vs_pi=0.875000 holm_p=1.000000
+piMCC        mean_W=0.872232 mean_rank=3.250 raw_p_vs_pi=1.000000 holm_p=1.000000
+SoftMCC      mean_W=0.917814 mean_rank=2.750 raw_p_vs_pi=1.000000 holm_p=1.000000
+MCC_05       mean_W=0.839882 mean_rank=5.500 raw_p_vs_pi=0.625000 holm_p=1.000000
+F1_05        mean_W=0.834230 mean_rank=5.000 raw_p_vs_pi=0.625000 holm_p=1.000000
+AUROC        mean_W=0.832793 mean_rank=6.250 raw_p_vs_pi=0.375000 holm_p=1.000000
+AUPRC        mean_W=0.796316 mean_rank=5.750 raw_p_vs_pi=0.375000 holm_p=1.000000
+Brier_neg    mean_W=0.885571 mean_rank=4.750 raw_p_vs_pi=0.875000 holm_p=1.000000

@@ -1,0 +1,24 @@
+Decision-curve threshold sweep. 9 evaluation regimes x 12 repeats. Vickers net benefit NB(t) of the model selected by each metric.
+Threshold-integrated NB regret (oracle - selected, trapezoid over t), lower=better:
+    Brier_neg    AUC(NB regret) = 0.00050
+    piMCC        AUC(NB regret) = 0.00051
+    csSoftMCC    AUC(NB regret) = 0.00051
+    SoftMCC      AUC(NB regret) = 0.00051
+    F1_05        AUC(NB regret) = 0.00062
+    AUPRC        AUC(NB regret) = 0.00064
+    MCC_05       AUC(NB regret) = 0.00067
+    AUROC        AUC(NB regret) = 0.00071
+Lowest-regret metric at each threshold:
+    t=0.02: Brier (regret=0.00068; cs-SoftMCC regret=0.00069)
+    t=0.05: cs-SoftMCC (regret=0.00079; cs-SoftMCC regret=0.00079)
+    t=0.10: cs-SoftMCC (regret=0.00072; cs-SoftMCC regret=0.00072)
+    t=0.15: Brier (regret=0.00062; cs-SoftMCC regret=0.00070)
+    t=0.20: Brier (regret=0.00068; cs-SoftMCC regret=0.00071)
+    t=0.30: pi-MCC (regret=0.00049; cs-SoftMCC regret=0.00053)
+    t=0.40: cs-SoftMCC (regret=0.00042; cs-SoftMCC regret=0.00042)
+    t=0.50: cs-SoftMCC (regret=0.00071; cs-SoftMCC regret=0.00071)
+    t=0.60: cs-SoftMCC (regret=0.00053; cs-SoftMCC regret=0.00053)
+    t=0.70: SoftMCC (regret=0.00060; cs-SoftMCC regret=0.00069)
+    t=0.80: SoftMCC (regret=0.00077; cs-SoftMCC regret=0.00105)
+
+saved figs/fig5_decision_curve.png

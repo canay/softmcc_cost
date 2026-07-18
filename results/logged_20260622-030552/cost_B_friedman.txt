@@ -1,0 +1,9 @@
+[Reference-prevalence stability] Friedman chi2=22.038 p=0.002502  (k=8, N=9); Nemenyi CD(0.05)=3.500
+    csSoftMCC    mean rank 2.278
+    piMCC        mean rank 3.000
+    SoftMCC      mean rank 3.444
+    F1_05        mean rank 4.667
+    Brier_neg    mean rank 4.889
+    AUROC        mean rank 5.500
+    MCC_05       mean rank 6.111
+    AUPRC        mean rank 6.111

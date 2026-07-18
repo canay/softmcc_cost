@@ -1,0 +1,21 @@
+[Cost-selection regret] Friedman chi2=9.892 p=0.1948  (k=8, N=9); Nemenyi CD(0.05)=3.500
+    SoftMCC      mean rank 3.556
+    Brier_neg    mean rank 3.667
+    F1_05        mean rank 4.278
+    piMCC        mean rank 4.389
+    csSoftMCC    mean rank 4.444
+    MCC_05       mean rank 4.444
+    AUPRC        mean rank 4.611
+    AUROC        mean rank 6.611
+
+[Reference-prevalence stability] Friedman chi2=25.029 p=0.0007498  (k=8, N=9); Nemenyi CD(0.05)=3.500
+    csSoftMCC    mean rank 2.444
+    piMCC        mean rank 2.889
+    SoftMCC      mean rank 3.111
+    F1_05        mean rank 4.778
+    Brier_neg    mean rank 4.889
+    MCC_05       mean rank 5.111
+    AUROC        mean rank 6.111
+    AUPRC        mean rank 6.667
+
+saved figures to ${PROJECT_ROOT}\experiments\2026-07-17_codex_local_studyB_split_correction\outputs\figs

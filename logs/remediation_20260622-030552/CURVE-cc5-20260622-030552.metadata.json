@@ -1,0 +1,32 @@
+{
+  "run_id": "CURVE-cc5-20260622-030552",
+  "command": [
+    "python",
+    "${PROJECT_ROOT}\\03_experiments\\scripts\\cost_curve.py",
+    "cc5",
+    "0",
+    "12"
+  ],
+  "cwd": "${PROJECT_ROOT}",
+  "started_utc": "2026-06-22T00:57:42.986154+00:00",
+  "host": "local-workstation",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "python": "3.12.12 | packaged by conda-forge | (main, Oct 22 2025, 23:13:34) [MSC v.1944 64 bit (AMD64)]",
+  "environment": {
+    "SOFTMCC_RESULTS_DIR": "${PROJECT_ROOT}\\03_experiments\\results_logged_20260622-030552",
+    "SOFTMCC_FIGS_DIR": "${PROJECT_ROOT}\\manuscript\\figs",
+    "SOFTMCC_TABLES_DIR": "${PROJECT_ROOT}\\manuscript\\tables",
+    "SOFTMCC_DATA_DIR": "${PROJECT_ROOT}\\02_data"
+  },
+  "artifacts_before": {
+    "${PROJECT_ROOT}\\03_experiments\\results_logged_20260622-030552\\cost_curve.csv": "668be7f998904256e95b3cddc68b82773c3d697053f69b89bcb2d14a1d4fcfba"
+  },
+  "ended_utc": "2026-06-22T00:58:59.800637+00:00",
+  "duration_seconds": 76.814483,
+  "exit_code": 0,
+  "stdout_log": "${PROJECT_ROOT}\\03_experiments\\logs\\remediation_20260622-030552\\CURVE-cc5-20260622-030552.stdout.txt",
+  "stderr_log": "${PROJECT_ROOT}\\03_experiments\\logs\\remediation_20260622-030552\\CURVE-cc5-20260622-030552.stderr.txt",
+  "artifacts_after": {
+    "${PROJECT_ROOT}\\03_experiments\\results_logged_20260622-030552\\cost_curve.csv": "7da83c3283c85f7cab31f7cc0567efc68a84c009a0d9fc9f3059dc0fd2ff2a48"
+  }
+}

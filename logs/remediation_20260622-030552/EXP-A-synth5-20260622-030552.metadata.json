@@ -1,0 +1,33 @@
+{
+  "run_id": "EXP-A-synth5-20260622-030552",
+  "command": [
+    "python",
+    "${PROJECT_ROOT}\\03_experiments\\scripts\\cost_chunk.py",
+    "A",
+    "synth5",
+    "0",
+    "12"
+  ],
+  "cwd": "${PROJECT_ROOT}",
+  "started_utc": "2026-06-22T00:06:43.082019+00:00",
+  "host": "local-workstation",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "python": "3.12.12 | packaged by conda-forge | (main, Oct 22 2025, 23:13:34) [MSC v.1944 64 bit (AMD64)]",
+  "environment": {
+    "SOFTMCC_RESULTS_DIR": "${PROJECT_ROOT}\\03_experiments\\results_logged_20260622-030552",
+    "SOFTMCC_FIGS_DIR": "${PROJECT_ROOT}\\manuscript\\figs",
+    "SOFTMCC_TABLES_DIR": "${PROJECT_ROOT}\\manuscript\\tables",
+    "SOFTMCC_DATA_DIR": "${PROJECT_ROOT}\\02_data"
+  },
+  "artifacts_before": {
+    "${PROJECT_ROOT}\\03_experiments\\results_logged_20260622-030552\\cost_A_selection.csv": "48322ed21908165c0d7fe1b786f27ce7c4c4e084b2f3257c0c407dac707e7e8c"
+  },
+  "ended_utc": "2026-06-22T00:07:53.043105+00:00",
+  "duration_seconds": 69.961086,
+  "exit_code": 0,
+  "stdout_log": "${PROJECT_ROOT}\\03_experiments\\logs\\remediation_20260622-030552\\EXP-A-synth5-20260622-030552.stdout.txt",
+  "stderr_log": "${PROJECT_ROOT}\\03_experiments\\logs\\remediation_20260622-030552\\EXP-A-synth5-20260622-030552.stderr.txt",
+  "artifacts_after": {
+    "${PROJECT_ROOT}\\03_experiments\\results_logged_20260622-030552\\cost_A_selection.csv": "6b2178e235fbdd06f3715d3936e566447d4221391d8192321fa550f4d6c70290"
+  }
+}

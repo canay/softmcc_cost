@@ -1,0 +1,73 @@
+{
+  "created_at_utc": "2026-06-22T01:17:11.300486+00:00",
+  "project": "${PROJECT_ROOT}",
+  "results_dir": "${PROJECT_ROOT}\\03_experiments\\results_q1_20260622-040654",
+  "repeats": 12,
+  "keys": [
+    "bc",
+    "synth5",
+    "synth1",
+    "cc10",
+    "cc5",
+    "iot",
+    "cc2",
+    "synth10",
+    "synth2"
+  ],
+  "selectors": [
+    "csSoftMCC",
+    "piMCC",
+    "SoftMCC",
+    "MCC_05",
+    "F1_05",
+    "AUROC",
+    "AUPRC",
+    "Brier_neg",
+    "HardCostMCC_05",
+    "HardPiMCC_05",
+    "CostNB",
+    "OptNB"
+  ],
+  "python": "3.12.12 | packaged by conda-forge | (main, Oct 22 2025, 23:13:34) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "source_scripts": {
+    "03_experiments\\scripts\\q1_extended_checks.py": "20407e0da222578c8d482ad15a33c7ac2cbfb90d596e2a48c7f27f2a505bb231",
+    "03_experiments\\scripts\\cost_chunk.py": "98664de9a54f4ca83b7466cba65911b02f97ae39655bb0741841f63d3e60cbac",
+    "03_experiments\\scripts\\costmcc.py": "01e734e57c71f470b48d4b8ef317c30e5b521ff03f1f22d528be9513e82fc134"
+  },
+  "artifacts": {
+    "03_experiments\\results_q1_20260622-040654\\q1_extended_selection.csv": {
+      "sha256": "99973624755944b8ae7dd904675a8affcf95f801ceff68e9998307026411784a",
+      "bytes": 170132
+    },
+    "03_experiments\\results_q1_20260622-040654\\q1_extended_selection_summary.csv": {
+      "sha256": "9b4c76b76a1409e150f1777b992b34ce797e2284cc94136d60169126d20391aa",
+      "bytes": 1604
+    },
+    "03_experiments\\results_q1_20260622-040654\\q1_extended_family_summary.csv": {
+      "sha256": "660a86972cb873368a7e62f885cad1a710c62fc7381ada63e4ab5b0297376a43",
+      "bytes": 2783
+    },
+    "03_experiments\\results_q1_20260622-040654\\q1_calibration_diagnostics.csv": {
+      "sha256": "e7f657d3d14819b08b32a09952bc089742848fb8a0e8fd934da5c52ad2458f4a",
+      "bytes": 145401
+    },
+    "03_experiments\\results_q1_20260622-040654\\q1_calibration_summary.csv": {
+      "sha256": "0c3365de73bb9893882737356e45145ef39fe51ab944555592a65b8abb9791e4",
+      "bytes": 1144
+    },
+    "03_experiments\\results_q1_20260622-040654\\q1_split_manifest.csv": {
+      "sha256": "8aa1a7fa4066c21cabe6361d6bd82f0d6d4dd821d25d90cd8c1cccc82e4c132b",
+      "bytes": 32947
+    },
+    "03_experiments\\results_q1_20260622-040654\\q1_dataset_manifest.csv": {
+      "sha256": "c08d02d72cb7c962f56e0e9a85dcb060c279c0bddd9525f782a1b43f428ea761",
+      "bytes": 3432
+    },
+    "03_experiments\\results_q1_20260622-040654\\README.md": {
+      "sha256": "2c16ec3870daba01ec6d258cb701f561c665bce8d3fe3ac382d2a4553c6d27cd",
+      "bytes": 882
+    }
+  },
+  "evidence_boundary": "Additional Q1 audit evidence. Does not replace the canonical logged remediation result directory unless explicitly adopted."
+}

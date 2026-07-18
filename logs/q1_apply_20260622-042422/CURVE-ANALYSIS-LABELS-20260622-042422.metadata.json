@@ -1,0 +1,32 @@
+{
+  "run_id": "CURVE-ANALYSIS-LABELS-20260622-042422",
+  "command": [
+    "python",
+    ".\\03_experiments\\scripts\\curve_analysis.py"
+  ],
+  "cwd": "${PROJECT_ROOT}",
+  "started_utc": "2026-06-22T01:24:33.128749+00:00",
+  "host": "local-workstation",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "python": "3.12.12 | packaged by conda-forge | (main, Oct 22 2025, 23:13:34) [MSC v.1944 64 bit (AMD64)]",
+  "environment": {
+    "SOFTMCC_RESULTS_DIR": "${PROJECT_ROOT}\\03_experiments\\results_logged_20260622-030552",
+    "SOFTMCC_FIGS_DIR": "${PROJECT_ROOT}\\manuscript\\figs",
+    "SOFTMCC_TABLES_DIR": "${PROJECT_ROOT}\\manuscript\\tables"
+  },
+  "artifacts_before": {
+    ".\\03_experiments\\results_logged_20260622-030552\\cost_curve_summary.csv": "d6b502c45c24493ccfeaa3262c33b22e315a0057449f7ea1c8885083b2baab0c",
+    ".\\03_experiments\\results_logged_20260622-030552\\cost_curve_stats.txt": null,
+    ".\\manuscript\\figs\\fig5_decision_curve.png": "8a37be57057f6b3ea4d03c1ddee5f73f1ace71f61f4d8192be31a65cc53324d3"
+  },
+  "ended_utc": "2026-06-22T01:24:35.767744+00:00",
+  "duration_seconds": 2.638995,
+  "exit_code": 0,
+  "stdout_log": "03_experiments\\logs\\q1_apply_20260622-042422\\CURVE-ANALYSIS-LABELS-20260622-042422.stdout.txt",
+  "stderr_log": "03_experiments\\logs\\q1_apply_20260622-042422\\CURVE-ANALYSIS-LABELS-20260622-042422.stderr.txt",
+  "artifacts_after": {
+    ".\\03_experiments\\results_logged_20260622-030552\\cost_curve_summary.csv": "d6b502c45c24493ccfeaa3262c33b22e315a0057449f7ea1c8885083b2baab0c",
+    ".\\03_experiments\\results_logged_20260622-030552\\cost_curve_stats.txt": null,
+    ".\\manuscript\\figs\\fig5_decision_curve.png": "69319c82e73ca332e05229cad18daef73c21403b6d738a01ac87206ad44cab43"
+  }
+}

@@ -1,0 +1,505 @@
+{
+  "stamp": "20260622-030552",
+  "started_utc": "2026-06-22T00:06:08.645353+00:00",
+  "project": "${PROJECT_ROOT}",
+  "result_dir": "${PROJECT_ROOT}\\03_experiments\\results_logged_20260622-030552",
+  "log_dir": "${PROJECT_ROOT}\\03_experiments\\logs\\remediation_20260622-030552",
+  "repeats": 12,
+  "keys": [
+    "bc",
+    "synth5",
+    "synth1",
+    "cc10",
+    "cc5",
+    "iot",
+    "cc2",
+    "synth10",
+    "synth2"
+  ],
+  "environment": {
+    "SOFTMCC_RESULTS_DIR": "${PROJECT_ROOT}\\03_experiments\\results_logged_20260622-030552",
+    "SOFTMCC_FIGS_DIR": "${PROJECT_ROOT}\\manuscript\\figs",
+    "SOFTMCC_DATA_DIR": "${PROJECT_ROOT}\\02_data"
+  },
+  "current": null,
+  "completed": [
+    {
+      "run_id": "EXP-A-bc-20260622-030552",
+      "command": [
+        "python",
+        "${PROJECT_ROOT}\\03_experiments\\scripts\\cost_chunk.py",
+        "A",
+        "bc",
+        "0",
+        "12"
+      ],
+      "ended_utc": "2026-06-22T00:06:42.837172+00:00",
+      "exit_code": 0
+    },
+    {
+      "run_id": "EXP-A-synth5-20260622-030552",
+      "command": [
+        "python",
+        "${PROJECT_ROOT}\\03_experiments\\scripts\\cost_chunk.py",
+        "A",
+        "synth5",
+        "0",
+        "12"
+      ],
+      "ended_utc": "2026-06-22T00:07:53.099591+00:00",
+      "exit_code": 0
+    },
+    {
+      "run_id": "EXP-A-synth1-20260622-030552",
+      "command": [
+        "python",
+        "${PROJECT_ROOT}\\03_experiments\\scripts\\cost_chunk.py",
+        "A",
+        "synth1",
+        "0",
+        "12"
+      ],
+      "ended_utc": "2026-06-22T00:09:05.603771+00:00",
+      "exit_code": 0
+    },
+    {
+      "run_id": "EXP-A-cc10-20260622-030552",
+      "command": [
+        "python",
+        "${PROJECT_ROOT}\\03_experiments\\scripts\\cost_chunk.py",
+        "A",
+        "cc10",
+        "0",
+        "12"
+      ],
+      "ended_utc": "2026-06-22T00:13:01.385639+00:00",
+      "exit_code": 0
+    },
+    {
+      "run_id": "EXP-A-cc5-20260622-030552",
+      "command": [
+        "python",
+        "${PROJECT_ROOT}\\03_experiments\\scripts\\cost_chunk.py",
+        "A",
+        "cc5",
+        "0",
+        "12"
+      ],
+      "ended_utc": "2026-06-22T00:15:07.944106+00:00",
+      "exit_code": 0
+    },
+    {
+      "run_id": "EXP-A-iot-20260622-030552",
+      "command": [
+        "python",
+        "${PROJECT_ROOT}\\03_experiments\\scripts\\cost_chunk.py",
+        "A",
+        "iot",
+        "0",
+        "12"
+      ],
+      "ended_utc": "2026-06-22T00:25:41.479133+00:00",
+      "exit_code": 0
+    },
+    {
+      "run_id": "EXP-A-cc2-20260622-030552",
+      "command": [
+        "python",
+        "${PROJECT_ROOT}\\03_experiments\\scripts\\cost_chunk.py",
+        "A",
+        "cc2",
+        "0",
+        "12"
+      ],
+      "ended_utc": "2026-06-22T00:27:59.226734+00:00",
+      "exit_code": 0
+    },
+    {
+      "run_id": "EXP-A-synth10-20260622-030552",
+      "command": [
+        "python",
+        "${PROJECT_ROOT}\\03_experiments\\scripts\\cost_chunk.py",
+        "A",
+        "synth10",
+        "0",
+        "12"
+      ],
+      "ended_utc": "2026-06-22T00:28:49.615641+00:00",
+      "exit_code": 0
+    },
+    {
+      "run_id": "EXP-A-synth2-20260622-030552",
+      "command": [
+        "python",
+        "${PROJECT_ROOT}\\03_experiments\\scripts\\cost_chunk.py",
+        "A",
+        "synth2",
+        "0",
+        "12"
+      ],
+      "ended_utc": "2026-06-22T00:29:39.305282+00:00",
+      "exit_code": 0
+    },
+    {
+      "run_id": "EXP-B-bc-20260622-030552",
+      "command": [
+        "python",
+        "${PROJECT_ROOT}\\03_experiments\\scripts\\cost_chunk.py",
+        "B",
+        "bc",
+        "0",
+        "12"
+      ],
+      "ended_utc": "2026-06-22T00:30:13.432654+00:00",
+      "exit_code": 0
+    },
+    {
+      "run_id": "EXP-B-synth5-20260622-030552",
+      "command": [
+        "python",
+        "${PROJECT_ROOT}\\03_experiments\\scripts\\cost_chunk.py",
+        "B",
+        "synth5",
+        "0",
+        "12"
+      ],
+      "ended_utc": "2026-06-22T00:31:08.572484+00:00",
+      "exit_code": 0
+    },
+    {
+      "run_id": "EXP-B-synth1-20260622-030552",
+      "command": [
+        "python",
+        "${PROJECT_ROOT}\\03_experiments\\scripts\\cost_chunk.py",
+        "B",
+        "synth1",
+        "0",
+        "12"
+      ],
+      "ended_utc": "2026-06-22T00:32:00.897914+00:00",
+      "exit_code": 0
+    },
+    {
+      "run_id": "EXP-B-cc10-20260622-030552",
+      "command": [
+        "python",
+        "${PROJECT_ROOT}\\03_experiments\\scripts\\cost_chunk.py",
+        "B",
+        "cc10",
+        "0",
+        "12"
+      ],
+      "ended_utc": "2026-06-22T00:33:23.259956+00:00",
+      "exit_code": 0
+    },
+    {
+      "run_id": "EXP-B-cc5-20260622-030552",
+      "command": [
+        "python",
+        "${PROJECT_ROOT}\\03_experiments\\scripts\\cost_chunk.py",
+        "B",
+        "cc5",
+        "0",
+        "12"
+      ],
+      "ended_utc": "2026-06-22T00:34:45.508626+00:00",
+      "exit_code": 0
+    },
+    {
+      "run_id": "EXP-B-iot-20260622-030552",
+      "command": [
+        "python",
+        "${PROJECT_ROOT}\\03_experiments\\scripts\\cost_chunk.py",
+        "B",
+        "iot",
+        "0",
+        "12"
+      ],
+      "ended_utc": "2026-06-22T00:38:59.182739+00:00",
+      "exit_code": 0
+    },
+    {
+      "run_id": "EXP-B-cc2-20260622-030552",
+      "command": [
+        "python",
+        "${PROJECT_ROOT}\\03_experiments\\scripts\\cost_chunk.py",
+        "B",
+        "cc2",
+        "0",
+        "12"
+      ],
+      "ended_utc": "2026-06-22T00:40:21.584423+00:00",
+      "exit_code": 0
+    },
+    {
+      "run_id": "EXP-B-synth10-20260622-030552",
+      "command": [
+        "python",
+        "${PROJECT_ROOT}\\03_experiments\\scripts\\cost_chunk.py",
+        "B",
+        "synth10",
+        "0",
+        "12"
+      ],
+      "ended_utc": "2026-06-22T00:41:05.467721+00:00",
+      "exit_code": 0
+    },
+    {
+      "run_id": "EXP-B-synth2-20260622-030552",
+      "command": [
+        "python",
+        "${PROJECT_ROOT}\\03_experiments\\scripts\\cost_chunk.py",
+        "B",
+        "synth2",
+        "0",
+        "12"
+      ],
+      "ended_utc": "2026-06-22T00:41:45.715530+00:00",
+      "exit_code": 0
+    },
+    {
+      "run_id": "SWEEP-bc-20260622-030552",
+      "command": [
+        "python",
+        "${PROJECT_ROOT}\\03_experiments\\scripts\\cost_sweep.py",
+        "bc",
+        "0",
+        "12"
+      ],
+      "ended_utc": "2026-06-22T00:42:12.165987+00:00",
+      "exit_code": 0
+    },
+    {
+      "run_id": "SWEEP-synth5-20260622-030552",
+      "command": [
+        "python",
+        "${PROJECT_ROOT}\\03_experiments\\scripts\\cost_sweep.py",
+        "synth5",
+        "0",
+        "12"
+      ],
+      "ended_utc": "2026-06-22T00:43:06.253694+00:00",
+      "exit_code": 0
+    },
+    {
+      "run_id": "SWEEP-synth1-20260622-030552",
+      "command": [
+        "python",
+        "${PROJECT_ROOT}\\03_experiments\\scripts\\cost_sweep.py",
+        "synth1",
+        "0",
+        "12"
+      ],
+      "ended_utc": "2026-06-22T00:43:48.690708+00:00",
+      "exit_code": 0
+    },
+    {
+      "run_id": "SWEEP-cc10-20260622-030552",
+      "command": [
+        "python",
+        "${PROJECT_ROOT}\\03_experiments\\scripts\\cost_sweep.py",
+        "cc10",
+        "0",
+        "12"
+      ],
+      "ended_utc": "2026-06-22T00:45:00.605596+00:00",
+      "exit_code": 0
+    },
+    {
+      "run_id": "SWEEP-cc5-20260622-030552",
+      "command": [
+        "python",
+        "${PROJECT_ROOT}\\03_experiments\\scripts\\cost_sweep.py",
+        "cc5",
+        "0",
+        "12"
+      ],
+      "ended_utc": "2026-06-22T00:46:36.578449+00:00",
+      "exit_code": 0
+    },
+    {
+      "run_id": "SWEEP-iot-20260622-030552",
+      "command": [
+        "python",
+        "${PROJECT_ROOT}\\03_experiments\\scripts\\cost_sweep.py",
+        "iot",
+        "0",
+        "12"
+      ],
+      "ended_utc": "2026-06-22T00:52:35.280667+00:00",
+      "exit_code": 0
+    },
+    {
+      "run_id": "SWEEP-cc2-20260622-030552",
+      "command": [
+        "python",
+        "${PROJECT_ROOT}\\03_experiments\\scripts\\cost_sweep.py",
+        "cc2",
+        "0",
+        "12"
+      ],
+      "ended_utc": "2026-06-22T00:53:47.944160+00:00",
+      "exit_code": 0
+    },
+    {
+      "run_id": "SWEEP-synth10-20260622-030552",
+      "command": [
+        "python",
+        "${PROJECT_ROOT}\\03_experiments\\scripts\\cost_sweep.py",
+        "synth10",
+        "0",
+        "12"
+      ],
+      "ended_utc": "2026-06-22T00:54:26.535087+00:00",
+      "exit_code": 0
+    },
+    {
+      "run_id": "SWEEP-synth2-20260622-030552",
+      "command": [
+        "python",
+        "${PROJECT_ROOT}\\03_experiments\\scripts\\cost_sweep.py",
+        "synth2",
+        "0",
+        "12"
+      ],
+      "ended_utc": "2026-06-22T00:55:06.097677+00:00",
+      "exit_code": 0
+    },
+    {
+      "run_id": "CURVE-bc-20260622-030552",
+      "command": [
+        "python",
+        "${PROJECT_ROOT}\\03_experiments\\scripts\\cost_curve.py",
+        "bc",
+        "0",
+        "12"
+      ],
+      "ended_utc": "2026-06-22T00:55:30.163915+00:00",
+      "exit_code": 0
+    },
+    {
+      "run_id": "CURVE-synth5-20260622-030552",
+      "command": [
+        "python",
+        "${PROJECT_ROOT}\\03_experiments\\scripts\\cost_curve.py",
+        "synth5",
+        "0",
+        "12"
+      ],
+      "ended_utc": "2026-06-22T00:56:08.375290+00:00",
+      "exit_code": 0
+    },
+    {
+      "run_id": "CURVE-synth1-20260622-030552",
+      "command": [
+        "python",
+        "${PROJECT_ROOT}\\03_experiments\\scripts\\cost_curve.py",
+        "synth1",
+        "0",
+        "12"
+      ],
+      "ended_utc": "2026-06-22T00:56:43.539661+00:00",
+      "exit_code": 0
+    },
+    {
+      "run_id": "CURVE-cc10-20260622-030552",
+      "command": [
+        "python",
+        "${PROJECT_ROOT}\\03_experiments\\scripts\\cost_curve.py",
+        "cc10",
+        "0",
+        "12"
+      ],
+      "ended_utc": "2026-06-22T00:57:42.787590+00:00",
+      "exit_code": 0
+    },
+    {
+      "run_id": "CURVE-cc5-20260622-030552",
+      "command": [
+        "python",
+        "${PROJECT_ROOT}\\03_experiments\\scripts\\cost_curve.py",
+        "cc5",
+        "0",
+        "12"
+      ],
+      "ended_utc": "2026-06-22T00:58:59.849667+00:00",
+      "exit_code": 0
+    },
+    {
+      "run_id": "CURVE-iot-20260622-030552",
+      "command": [
+        "python",
+        "${PROJECT_ROOT}\\03_experiments\\scripts\\cost_curve.py",
+        "iot",
+        "0",
+        "12"
+      ],
+      "ended_utc": "2026-06-22T01:04:05.895380+00:00",
+      "exit_code": 0
+    },
+    {
+      "run_id": "CURVE-cc2-20260622-030552",
+      "command": [
+        "python",
+        "${PROJECT_ROOT}\\03_experiments\\scripts\\cost_curve.py",
+        "cc2",
+        "0",
+        "12"
+      ],
+      "ended_utc": "2026-06-22T01:05:01.665632+00:00",
+      "exit_code": 0
+    },
+    {
+      "run_id": "CURVE-synth10-20260622-030552",
+      "command": [
+        "python",
+        "${PROJECT_ROOT}\\03_experiments\\scripts\\cost_curve.py",
+        "synth10",
+        "0",
+        "12"
+      ],
+      "ended_utc": "2026-06-22T01:05:37.913140+00:00",
+      "exit_code": 0
+    },
+    {
+      "run_id": "CURVE-synth2-20260622-030552",
+      "command": [
+        "python",
+        "${PROJECT_ROOT}\\03_experiments\\scripts\\cost_curve.py",
+        "synth2",
+        "0",
+        "12"
+      ],
+      "ended_utc": "2026-06-22T01:06:08.041440+00:00",
+      "exit_code": 0
+    },
+    {
+      "run_id": "ANALYSIS-AB-20260622-030552",
+      "command": [
+        "python",
+        "${PROJECT_ROOT}\\03_experiments\\scripts\\cost_analysis.py"
+      ],
+      "ended_utc": "2026-06-22T01:06:14.455066+00:00",
+      "exit_code": 0
+    },
+    {
+      "run_id": "ANALYSIS-SWEEP-20260622-030552",
+      "command": [
+        "python",
+        "${PROJECT_ROOT}\\03_experiments\\scripts\\sweep_analysis.py"
+      ],
+      "ended_utc": "2026-06-22T01:06:19.014538+00:00",
+      "exit_code": 0
+    },
+    {
+      "run_id": "ANALYSIS-CURVE-20260622-030552",
+      "command": [
+        "python",
+        "${PROJECT_ROOT}\\03_experiments\\scripts\\curve_analysis.py"
+      ],
+      "ended_utc": "2026-06-22T01:06:21.839626+00:00",
+      "exit_code": 0
+    }
+  ],
+  "ended_utc": "2026-06-22T01:06:21.839626+00:00"
+}

@@ -1,0 +1,29 @@
+{
+  "run_id": "EXP-B-SPLIT25-synth5",
+  "command": [
+    "python",
+    "${PROJECT_ROOT}\\03_experiments\\scripts\\cost_chunk.py",
+    "B",
+    "synth5",
+    "0",
+    "12"
+  ],
+  "cwd": "${PROJECT_ROOT}",
+  "started_utc": "2026-07-17T05:12:03.611371+00:00",
+  "host": "local-workstation",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "python": "3.12.12 | packaged by conda-forge | (main, Oct 22 2025, 23:13:34) [MSC v.1944 64 bit (AMD64)]",
+  "environment": {
+    "SOFTMCC_RESULTS_DIR": "${PROJECT_ROOT}\\experiments\\2026-07-17_codex_local_studyB_split_correction\\evidence\\results_revision_20260717-081000",
+    "SOFTMCC_FIGS_DIR": "${PROJECT_ROOT}\\experiments\\2026-07-17_codex_local_studyB_split_correction\\outputs\\figs",
+    "SOFTMCC_TABLES_DIR": "${PROJECT_ROOT}\\experiments\\2026-07-17_codex_local_studyB_split_correction\\outputs\\tables",
+    "SOFTMCC_DATA_DIR": "${PROJECT_ROOT}\\02_data"
+  },
+  "artifacts_before": {},
+  "ended_utc": "2026-07-17T05:15:03.911596+00:00",
+  "duration_seconds": 180.300225,
+  "exit_code": 0,
+  "stdout_log": "${PROJECT_ROOT}\\experiments\\2026-07-17_codex_local_studyB_split_correction\\logs\\20260717-081000\\EXP-B-SPLIT25-synth5.stdout.txt",
+  "stderr_log": "${PROJECT_ROOT}\\experiments\\2026-07-17_codex_local_studyB_split_correction\\logs\\20260717-081000\\EXP-B-SPLIT25-synth5.stderr.txt",
+  "artifacts_after": {}
+}

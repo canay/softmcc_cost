@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software or evidence package, please cite the accompanying manuscript."
+title: "CoRe-SoftMCC reproducibility package"
+type: software
+authors:
+  - family-names: "Canay"
+    given-names: "Özkan"
+    affiliation: "Sakarya University"
+repository-code: "https://github.com/canay/softmcc_cost"
+url: "https://github.com/canay/softmcc_cost"
+license: MIT
+abstract: >-
+  Code, verified result artifacts, manuscript-facing figures and tables, and
+  reproducibility metadata for CoRe-SoftMCC cost and reference-prevalence
+  parameterizations.
+keywords:
+  - Matthews correlation coefficient
+  - cost-sensitive evaluation
+  - reference prevalence
+  - imbalanced classification

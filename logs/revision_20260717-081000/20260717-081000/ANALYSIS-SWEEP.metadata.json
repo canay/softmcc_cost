@@ -1,0 +1,25 @@
+{
+  "run_id": "ANALYSIS-SWEEP",
+  "command": [
+    "python",
+    "${PROJECT_ROOT}\\03_experiments\\scripts\\sweep_analysis.py"
+  ],
+  "cwd": "${PROJECT_ROOT}",
+  "started_utc": "2026-07-17T05:45:13.526563+00:00",
+  "host": "local-workstation",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "python": "3.12.12 | packaged by conda-forge | (main, Oct 22 2025, 23:13:34) [MSC v.1944 64 bit (AMD64)]",
+  "environment": {
+    "SOFTMCC_RESULTS_DIR": "${PROJECT_ROOT}\\experiments\\2026-07-17_codex_local_studyB_split_correction\\evidence\\results_revision_20260717-081000",
+    "SOFTMCC_FIGS_DIR": "${PROJECT_ROOT}\\experiments\\2026-07-17_codex_local_studyB_split_correction\\outputs\\figs",
+    "SOFTMCC_TABLES_DIR": "${PROJECT_ROOT}\\experiments\\2026-07-17_codex_local_studyB_split_correction\\outputs\\tables",
+    "SOFTMCC_DATA_DIR": "${PROJECT_ROOT}\\02_data"
+  },
+  "artifacts_before": {},
+  "ended_utc": "2026-07-17T05:45:18.307658+00:00",
+  "duration_seconds": 4.781095,
+  "exit_code": 0,
+  "stdout_log": "${PROJECT_ROOT}\\experiments\\2026-07-17_codex_local_studyB_split_correction\\logs\\20260717-081000\\ANALYSIS-SWEEP.stdout.txt",
+  "stderr_log": "${PROJECT_ROOT}\\experiments\\2026-07-17_codex_local_studyB_split_correction\\logs\\20260717-081000\\ANALYSIS-SWEEP.stderr.txt",
+  "artifacts_after": {}
+}

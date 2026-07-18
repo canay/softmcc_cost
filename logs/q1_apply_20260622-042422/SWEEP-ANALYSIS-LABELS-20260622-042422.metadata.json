@@ -1,0 +1,32 @@
+{
+  "run_id": "SWEEP-ANALYSIS-LABELS-20260622-042422",
+  "command": [
+    "python",
+    ".\\03_experiments\\scripts\\sweep_analysis.py"
+  ],
+  "cwd": "${PROJECT_ROOT}",
+  "started_utc": "2026-06-22T01:24:29.147257+00:00",
+  "host": "local-workstation",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "python": "3.12.12 | packaged by conda-forge | (main, Oct 22 2025, 23:13:34) [MSC v.1944 64 bit (AMD64)]",
+  "environment": {
+    "SOFTMCC_RESULTS_DIR": "${PROJECT_ROOT}\\03_experiments\\results_logged_20260622-030552",
+    "SOFTMCC_FIGS_DIR": "${PROJECT_ROOT}\\manuscript\\figs",
+    "SOFTMCC_TABLES_DIR": "${PROJECT_ROOT}\\manuscript\\tables"
+  },
+  "artifacts_before": {
+    ".\\03_experiments\\results_logged_20260622-030552\\cost_sweep_summary.csv": "c4f428a0e1a577881609a8ac728a4cf246eecd5bed377bea238ebd687c732562",
+    ".\\03_experiments\\results_logged_20260622-030552\\cost_sweep_stats.txt": null,
+    ".\\manuscript\\figs\\fig4_cost_ratio_sweep.png": "ede776cbd8ee571710fa031ae353a14c9637135422615823771f82af574004ff"
+  },
+  "ended_utc": "2026-06-22T01:24:32.934863+00:00",
+  "duration_seconds": 3.787606,
+  "exit_code": 0,
+  "stdout_log": "03_experiments\\logs\\q1_apply_20260622-042422\\SWEEP-ANALYSIS-LABELS-20260622-042422.stdout.txt",
+  "stderr_log": "03_experiments\\logs\\q1_apply_20260622-042422\\SWEEP-ANALYSIS-LABELS-20260622-042422.stderr.txt",
+  "artifacts_after": {
+    ".\\03_experiments\\results_logged_20260622-030552\\cost_sweep_summary.csv": "c4f428a0e1a577881609a8ac728a4cf246eecd5bed377bea238ebd687c732562",
+    ".\\03_experiments\\results_logged_20260622-030552\\cost_sweep_stats.txt": null,
+    ".\\manuscript\\figs\\fig4_cost_ratio_sweep.png": "c21d9727087b36e6e56d62fd44218d52d367c466e2f097a7b7f2a63a828318a6"
+  }
+}

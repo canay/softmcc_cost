@@ -1,0 +1,40 @@
+{
+  "run_id": "ANALYSIS-DATASETLEVEL-20260622-042422",
+  "command": [
+    "python",
+    ".\\03_experiments\\scripts\\cost_analysis.py"
+  ],
+  "cwd": "${PROJECT_ROOT}",
+  "started_utc": "2026-06-22T01:24:22.575230+00:00",
+  "host": "local-workstation",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "python": "3.12.12 | packaged by conda-forge | (main, Oct 22 2025, 23:13:34) [MSC v.1944 64 bit (AMD64)]",
+  "environment": {
+    "SOFTMCC_RESULTS_DIR": "${PROJECT_ROOT}\\03_experiments\\results_logged_20260622-030552",
+    "SOFTMCC_FIGS_DIR": "${PROJECT_ROOT}\\manuscript\\figs",
+    "SOFTMCC_TABLES_DIR": "${PROJECT_ROOT}\\manuscript\\tables"
+  },
+  "artifacts_before": {
+    ".\\03_experiments\\results_logged_20260622-030552\\cost_A_summary.csv": "4de14d270e1e6a4b9097ba4c2891dbf024be3992461b18f7f6f4afbfd4db25c9",
+    ".\\03_experiments\\results_logged_20260622-030552\\cost_B_summary.csv": "1ed9ad98d034de282da6eebde06fdb476a2d295c030bfbb0dc2b3d97443fb2c4",
+    ".\\03_experiments\\results_logged_20260622-030552\\cost_A_friedman.txt": "751cfaa5ea2d796cdb8d61820a61d0e2821862baa632eca5fafea360d4a6ff0d",
+    ".\\03_experiments\\results_logged_20260622-030552\\cost_B_friedman.txt": "132f7181266b302e201b95e2fb9510502f6ff9b57e68949ad70b153575a70fba",
+    ".\\manuscript\\figs\\fig1_cost_selection.png": "ad437f6fbe7f87cb686157150d8d5b5d5e8016224359662d4e4605c72f2a6ed0",
+    ".\\manuscript\\figs\\fig2_prevalence_stability.png": "f3e23c451db2c2982063f975bac0e15515988c1ec7a9a814e87ecfbfbc9315c9",
+    ".\\manuscript\\figs\\fig3_critical_difference.png": "c590b91a47c73d37122f8cc54c1d8297bb5d9a63b873972c1a8ec7412d2ce4cb"
+  },
+  "ended_utc": "2026-06-22T01:24:28.902383+00:00",
+  "duration_seconds": 6.327153,
+  "exit_code": 0,
+  "stdout_log": "03_experiments\\logs\\q1_apply_20260622-042422\\ANALYSIS-DATASETLEVEL-20260622-042422.stdout.txt",
+  "stderr_log": "03_experiments\\logs\\q1_apply_20260622-042422\\ANALYSIS-DATASETLEVEL-20260622-042422.stderr.txt",
+  "artifacts_after": {
+    ".\\03_experiments\\results_logged_20260622-030552\\cost_A_summary.csv": "78a6ca1b097143a59082a32fc9799a9a801268edf60bf865e0a65d1e8546f5e1",
+    ".\\03_experiments\\results_logged_20260622-030552\\cost_B_summary.csv": "aa1d2063fe6efea8945a08cd2802b02e102fe569d0a1cbf37bf86f5f58d71297",
+    ".\\03_experiments\\results_logged_20260622-030552\\cost_A_friedman.txt": "b75c95450ac832b05909c042b48e74698c96352b3e09c6109f555a704ec506d8",
+    ".\\03_experiments\\results_logged_20260622-030552\\cost_B_friedman.txt": "72ac367ab64720d8f85ca1fbd6f49dd698270677da2891ad4400ad1551cb99dd",
+    ".\\manuscript\\figs\\fig1_cost_selection.png": "d20b5ccf20c6efe7ac88a1bd96a50def049ba8ca8dd04f815e7971109b6dedfa",
+    ".\\manuscript\\figs\\fig2_prevalence_stability.png": "6d25a8a449543ee4176ea038b3330a16a3190a46e8d6df7cdcb42ef64db774c4",
+    ".\\manuscript\\figs\\fig3_critical_difference.png": "41415920e80d060a34f39c4a35c41c01b6528af5a905608275abe98f5ba02a14"
+  }
+}

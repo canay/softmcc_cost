@@ -1,0 +1,1297 @@
+dataset_key,dataset,family,repeat,selector,selector_label,c_fp,c_fn,t_star,selected,selected_nb,oracle_nb,regret
+bc,breast_cancer(37%),breast_cancer,0,csSoftMCC,cs-SoftMCC,1.0,5.0,0.16666666666666666,logreg_C1.0,1.7482517482517483,1.8111888111888113,0.06293706293706292
+bc,breast_cancer(37%),breast_cancer,0,piMCC,pi-MCC,1.0,5.0,0.16666666666666666,logreg_C1.0,1.7482517482517483,1.8111888111888113,0.06293706293706292
+bc,breast_cancer(37%),breast_cancer,0,SoftMCC,SoftMCC,1.0,5.0,0.16666666666666666,logreg_C1.0,1.7482517482517483,1.8111888111888113,0.06293706293706292
+bc,breast_cancer(37%),breast_cancer,0,MCC_05,MCC@0.5,1.0,5.0,0.16666666666666666,logreg_C1.0,1.7482517482517483,1.8111888111888113,0.06293706293706292
+bc,breast_cancer(37%),breast_cancer,0,F1_05,F1@0.5,1.0,5.0,0.16666666666666666,logreg_C1.0,1.7482517482517483,1.8111888111888113,0.06293706293706292
+bc,breast_cancer(37%),breast_cancer,0,AUROC,AUROC,1.0,5.0,0.16666666666666666,logreg_C1.0,1.7482517482517483,1.8111888111888113,0.06293706293706292
+bc,breast_cancer(37%),breast_cancer,0,AUPRC,AUPRC,1.0,5.0,0.16666666666666666,logreg_C1.0,1.7482517482517483,1.8111888111888113,0.06293706293706292
+bc,breast_cancer(37%),breast_cancer,0,Brier_neg,Brier,1.0,5.0,0.16666666666666666,logreg_C1.0,1.7482517482517483,1.8111888111888113,0.06293706293706292
+bc,breast_cancer(37%),breast_cancer,0,HardCostMCC_05,hard weighted MCC@0.5,1.0,5.0,0.16666666666666666,logreg_C1.0,1.7482517482517483,1.8111888111888113,0.06293706293706292
+bc,breast_cancer(37%),breast_cancer,0,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,5.0,0.16666666666666666,logreg_C1.0,1.7482517482517483,1.8111888111888113,0.06293706293706292
+bc,breast_cancer(37%),breast_cancer,0,CostNB,validation cost-net-benefit selector,1.0,5.0,0.16666666666666666,logreg_C1.0,1.7482517482517483,1.8111888111888113,0.06293706293706292
+bc,breast_cancer(37%),breast_cancer,0,OptNB,threshold-optimized validation net-benefit selector,1.0,5.0,0.16666666666666666,logreg_C1.0,1.7482517482517483,1.8111888111888113,0.06293706293706292
+bc,breast_cancer(37%),breast_cancer,1,csSoftMCC,cs-SoftMCC,1.0,5.0,0.16666666666666666,logreg_C0.1,1.7622377622377623,1.7622377622377623,0.0
+bc,breast_cancer(37%),breast_cancer,1,piMCC,pi-MCC,1.0,5.0,0.16666666666666666,logreg_C0.1,1.7622377622377623,1.7622377622377623,0.0
+bc,breast_cancer(37%),breast_cancer,1,SoftMCC,SoftMCC,1.0,5.0,0.16666666666666666,logreg_C0.1,1.7622377622377623,1.7622377622377623,0.0
+bc,breast_cancer(37%),breast_cancer,1,MCC_05,MCC@0.5,1.0,5.0,0.16666666666666666,logreg_C0.1,1.7622377622377623,1.7622377622377623,0.0
+bc,breast_cancer(37%),breast_cancer,1,F1_05,F1@0.5,1.0,5.0,0.16666666666666666,logreg_C0.1,1.7622377622377623,1.7622377622377623,0.0
+bc,breast_cancer(37%),breast_cancer,1,AUROC,AUROC,1.0,5.0,0.16666666666666666,logreg_C0.1,1.7622377622377623,1.7622377622377623,0.0
+bc,breast_cancer(37%),breast_cancer,1,AUPRC,AUPRC,1.0,5.0,0.16666666666666666,logreg_C0.1,1.7622377622377623,1.7622377622377623,0.0
+bc,breast_cancer(37%),breast_cancer,1,Brier_neg,Brier,1.0,5.0,0.16666666666666666,logreg_C0.1,1.7622377622377623,1.7622377622377623,0.0
+bc,breast_cancer(37%),breast_cancer,1,HardCostMCC_05,hard weighted MCC@0.5,1.0,5.0,0.16666666666666666,logreg_C1.0,1.7342657342657342,1.7622377622377623,0.027972027972028135
+bc,breast_cancer(37%),breast_cancer,1,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,5.0,0.16666666666666666,logreg_C0.1,1.7622377622377623,1.7622377622377623,0.0
+bc,breast_cancer(37%),breast_cancer,1,CostNB,validation cost-net-benefit selector,1.0,5.0,0.16666666666666666,logreg_C1.0,1.7342657342657342,1.7622377622377623,0.027972027972028135
+bc,breast_cancer(37%),breast_cancer,1,OptNB,threshold-optimized validation net-benefit selector,1.0,5.0,0.16666666666666666,logreg_C1.0,1.7342657342657342,1.7622377622377623,0.027972027972028135
+bc,breast_cancer(37%),breast_cancer,2,csSoftMCC,cs-SoftMCC,1.0,5.0,0.16666666666666666,logreg_C1.0,1.7552447552447552,1.7552447552447552,0.0
+bc,breast_cancer(37%),breast_cancer,2,piMCC,pi-MCC,1.0,5.0,0.16666666666666666,logreg_C1.0,1.7552447552447552,1.7552447552447552,0.0
+bc,breast_cancer(37%),breast_cancer,2,SoftMCC,SoftMCC,1.0,5.0,0.16666666666666666,logreg_C1.0,1.7552447552447552,1.7552447552447552,0.0
+bc,breast_cancer(37%),breast_cancer,2,MCC_05,MCC@0.5,1.0,5.0,0.16666666666666666,logreg_C1.0,1.7552447552447552,1.7552447552447552,0.0
+bc,breast_cancer(37%),breast_cancer,2,F1_05,F1@0.5,1.0,5.0,0.16666666666666666,logreg_C1.0,1.7552447552447552,1.7552447552447552,0.0
+bc,breast_cancer(37%),breast_cancer,2,AUROC,AUROC,1.0,5.0,0.16666666666666666,logreg_C1.0,1.7552447552447552,1.7552447552447552,0.0
+bc,breast_cancer(37%),breast_cancer,2,AUPRC,AUPRC,1.0,5.0,0.16666666666666666,logreg_C1.0,1.7552447552447552,1.7552447552447552,0.0
+bc,breast_cancer(37%),breast_cancer,2,Brier_neg,Brier,1.0,5.0,0.16666666666666666,logreg_C1.0,1.7552447552447552,1.7552447552447552,0.0
+bc,breast_cancer(37%),breast_cancer,2,HardCostMCC_05,hard weighted MCC@0.5,1.0,5.0,0.16666666666666666,logreg_C1.0,1.7552447552447552,1.7552447552447552,0.0
+bc,breast_cancer(37%),breast_cancer,2,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,5.0,0.16666666666666666,logreg_C1.0,1.7552447552447552,1.7552447552447552,0.0
+bc,breast_cancer(37%),breast_cancer,2,CostNB,validation cost-net-benefit selector,1.0,5.0,0.16666666666666666,logreg_C1.0,1.7552447552447552,1.7552447552447552,0.0
+bc,breast_cancer(37%),breast_cancer,2,OptNB,threshold-optimized validation net-benefit selector,1.0,5.0,0.16666666666666666,logreg_C1.0,1.7552447552447552,1.7552447552447552,0.0
+bc,breast_cancer(37%),breast_cancer,3,csSoftMCC,cs-SoftMCC,1.0,5.0,0.16666666666666666,logreg_C0.1,1.7412587412587412,1.7412587412587412,0.0
+bc,breast_cancer(37%),breast_cancer,3,piMCC,pi-MCC,1.0,5.0,0.16666666666666666,logreg_C1.0,1.7412587412587412,1.7412587412587412,0.0
+bc,breast_cancer(37%),breast_cancer,3,SoftMCC,SoftMCC,1.0,5.0,0.16666666666666666,logreg_C1.0,1.7412587412587412,1.7412587412587412,0.0
+bc,breast_cancer(37%),breast_cancer,3,MCC_05,MCC@0.5,1.0,5.0,0.16666666666666666,logreg_C1.0,1.7412587412587412,1.7412587412587412,0.0
+bc,breast_cancer(37%),breast_cancer,3,F1_05,F1@0.5,1.0,5.0,0.16666666666666666,logreg_C1.0,1.7412587412587412,1.7412587412587412,0.0
+bc,breast_cancer(37%),breast_cancer,3,AUROC,AUROC,1.0,5.0,0.16666666666666666,logreg_C1.0,1.7412587412587412,1.7412587412587412,0.0
+bc,breast_cancer(37%),breast_cancer,3,AUPRC,AUPRC,1.0,5.0,0.16666666666666666,logreg_C1.0,1.7412587412587412,1.7412587412587412,0.0
+bc,breast_cancer(37%),breast_cancer,3,Brier_neg,Brier,1.0,5.0,0.16666666666666666,logreg_C1.0,1.7412587412587412,1.7412587412587412,0.0
+bc,breast_cancer(37%),breast_cancer,3,HardCostMCC_05,hard weighted MCC@0.5,1.0,5.0,0.16666666666666666,logreg_C1.0,1.7412587412587412,1.7412587412587412,0.0
+bc,breast_cancer(37%),breast_cancer,3,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,5.0,0.16666666666666666,logreg_C1.0,1.7412587412587412,1.7412587412587412,0.0
+bc,breast_cancer(37%),breast_cancer,3,CostNB,validation cost-net-benefit selector,1.0,5.0,0.16666666666666666,logreg_C0.1,1.7412587412587412,1.7412587412587412,0.0
+bc,breast_cancer(37%),breast_cancer,3,OptNB,threshold-optimized validation net-benefit selector,1.0,5.0,0.16666666666666666,logreg_C1.0,1.7412587412587412,1.7412587412587412,0.0
+bc,breast_cancer(37%),breast_cancer,4,csSoftMCC,cs-SoftMCC,1.0,5.0,0.16666666666666666,logreg_C0.1,1.7972027972027973,1.8041958041958042,0.006993006993006867
+bc,breast_cancer(37%),breast_cancer,4,piMCC,pi-MCC,1.0,5.0,0.16666666666666666,logreg_C0.1,1.7972027972027973,1.8041958041958042,0.006993006993006867
+bc,breast_cancer(37%),breast_cancer,4,SoftMCC,SoftMCC,1.0,5.0,0.16666666666666666,logreg_C0.1,1.7972027972027973,1.8041958041958042,0.006993006993006867
+bc,breast_cancer(37%),breast_cancer,4,MCC_05,MCC@0.5,1.0,5.0,0.16666666666666666,logreg_C1.0,1.8041958041958042,1.8041958041958042,0.0
+bc,breast_cancer(37%),breast_cancer,4,F1_05,F1@0.5,1.0,5.0,0.16666666666666666,logreg_C1.0,1.8041958041958042,1.8041958041958042,0.0
+bc,breast_cancer(37%),breast_cancer,4,AUROC,AUROC,1.0,5.0,0.16666666666666666,logreg_C1.0,1.8041958041958042,1.8041958041958042,0.0
+bc,breast_cancer(37%),breast_cancer,4,AUPRC,AUPRC,1.0,5.0,0.16666666666666666,logreg_C1.0,1.8041958041958042,1.8041958041958042,0.0
+bc,breast_cancer(37%),breast_cancer,4,Brier_neg,Brier,1.0,5.0,0.16666666666666666,logreg_C1.0,1.8041958041958042,1.8041958041958042,0.0
+bc,breast_cancer(37%),breast_cancer,4,HardCostMCC_05,hard weighted MCC@0.5,1.0,5.0,0.16666666666666666,logreg_C1.0,1.8041958041958042,1.8041958041958042,0.0
+bc,breast_cancer(37%),breast_cancer,4,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,5.0,0.16666666666666666,logreg_C1.0,1.8041958041958042,1.8041958041958042,0.0
+bc,breast_cancer(37%),breast_cancer,4,CostNB,validation cost-net-benefit selector,1.0,5.0,0.16666666666666666,logreg_C1.0,1.8041958041958042,1.8041958041958042,0.0
+bc,breast_cancer(37%),breast_cancer,4,OptNB,threshold-optimized validation net-benefit selector,1.0,5.0,0.16666666666666666,logreg_C1.0,1.8041958041958042,1.8041958041958042,0.0
+bc,breast_cancer(37%),breast_cancer,5,csSoftMCC,cs-SoftMCC,1.0,5.0,0.16666666666666666,logreg_C1.0,1.7202797202797202,1.7622377622377623,0.04195804195804209
+bc,breast_cancer(37%),breast_cancer,5,piMCC,pi-MCC,1.0,5.0,0.16666666666666666,logreg_C1.0,1.7202797202797202,1.7622377622377623,0.04195804195804209
+bc,breast_cancer(37%),breast_cancer,5,SoftMCC,SoftMCC,1.0,5.0,0.16666666666666666,logreg_C1.0,1.7202797202797202,1.7622377622377623,0.04195804195804209
+bc,breast_cancer(37%),breast_cancer,5,MCC_05,MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d3,1.6923076923076923,1.7622377622377623,0.06993006993007
+bc,breast_cancer(37%),breast_cancer,5,F1_05,F1@0.5,1.0,5.0,0.16666666666666666,hgb_d3,1.6923076923076923,1.7622377622377623,0.06993006993007
+bc,breast_cancer(37%),breast_cancer,5,AUROC,AUROC,1.0,5.0,0.16666666666666666,logreg_C0.1,1.6993006993006994,1.7622377622377623,0.06293706293706292
+bc,breast_cancer(37%),breast_cancer,5,AUPRC,AUPRC,1.0,5.0,0.16666666666666666,logreg_C0.1,1.6993006993006994,1.7622377622377623,0.06293706293706292
+bc,breast_cancer(37%),breast_cancer,5,Brier_neg,Brier,1.0,5.0,0.16666666666666666,logreg_C1.0,1.7202797202797202,1.7622377622377623,0.04195804195804209
+bc,breast_cancer(37%),breast_cancer,5,HardCostMCC_05,hard weighted MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d3,1.6923076923076923,1.7622377622377623,0.06993006993007
+bc,breast_cancer(37%),breast_cancer,5,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d3,1.6923076923076923,1.7622377622377623,0.06993006993007
+bc,breast_cancer(37%),breast_cancer,5,CostNB,validation cost-net-benefit selector,1.0,5.0,0.16666666666666666,logreg_C1.0,1.7202797202797202,1.7622377622377623,0.04195804195804209
+bc,breast_cancer(37%),breast_cancer,5,OptNB,threshold-optimized validation net-benefit selector,1.0,5.0,0.16666666666666666,logreg_C0.1,1.6993006993006994,1.7622377622377623,0.06293706293706292
+bc,breast_cancer(37%),breast_cancer,6,csSoftMCC,cs-SoftMCC,1.0,5.0,0.16666666666666666,logreg_C0.1,1.7062937062937062,1.7062937062937062,0.0
+bc,breast_cancer(37%),breast_cancer,6,piMCC,pi-MCC,1.0,5.0,0.16666666666666666,logreg_C1.0,1.6993006993006994,1.7062937062937062,0.006993006993006867
+bc,breast_cancer(37%),breast_cancer,6,SoftMCC,SoftMCC,1.0,5.0,0.16666666666666666,logreg_C1.0,1.6993006993006994,1.7062937062937062,0.006993006993006867
+bc,breast_cancer(37%),breast_cancer,6,MCC_05,MCC@0.5,1.0,5.0,0.16666666666666666,logreg_C0.1,1.7062937062937062,1.7062937062937062,0.0
+bc,breast_cancer(37%),breast_cancer,6,F1_05,F1@0.5,1.0,5.0,0.16666666666666666,logreg_C0.1,1.7062937062937062,1.7062937062937062,0.0
+bc,breast_cancer(37%),breast_cancer,6,AUROC,AUROC,1.0,5.0,0.16666666666666666,logreg_C0.1,1.7062937062937062,1.7062937062937062,0.0
+bc,breast_cancer(37%),breast_cancer,6,AUPRC,AUPRC,1.0,5.0,0.16666666666666666,logreg_C0.1,1.7062937062937062,1.7062937062937062,0.0
+bc,breast_cancer(37%),breast_cancer,6,Brier_neg,Brier,1.0,5.0,0.16666666666666666,logreg_C0.1,1.7062937062937062,1.7062937062937062,0.0
+bc,breast_cancer(37%),breast_cancer,6,HardCostMCC_05,hard weighted MCC@0.5,1.0,5.0,0.16666666666666666,logreg_C0.1,1.7062937062937062,1.7062937062937062,0.0
+bc,breast_cancer(37%),breast_cancer,6,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,5.0,0.16666666666666666,logreg_C0.1,1.7062937062937062,1.7062937062937062,0.0
+bc,breast_cancer(37%),breast_cancer,6,CostNB,validation cost-net-benefit selector,1.0,5.0,0.16666666666666666,hgb_d3,1.6783216783216783,1.7062937062937062,0.027972027972027913
+bc,breast_cancer(37%),breast_cancer,6,OptNB,threshold-optimized validation net-benefit selector,1.0,5.0,0.16666666666666666,logreg_C0.1,1.7062937062937062,1.7062937062937062,0.0
+bc,breast_cancer(37%),breast_cancer,7,csSoftMCC,cs-SoftMCC,1.0,5.0,0.16666666666666666,logreg_C1.0,1.8391608391608392,1.8391608391608392,0.0
+bc,breast_cancer(37%),breast_cancer,7,piMCC,pi-MCC,1.0,5.0,0.16666666666666666,logreg_C1.0,1.8391608391608392,1.8391608391608392,0.0
+bc,breast_cancer(37%),breast_cancer,7,SoftMCC,SoftMCC,1.0,5.0,0.16666666666666666,logreg_C1.0,1.8391608391608392,1.8391608391608392,0.0
+bc,breast_cancer(37%),breast_cancer,7,MCC_05,MCC@0.5,1.0,5.0,0.16666666666666666,logreg_C10.0,1.8181818181818181,1.8391608391608392,0.020979020979021046
+bc,breast_cancer(37%),breast_cancer,7,F1_05,F1@0.5,1.0,5.0,0.16666666666666666,logreg_C1.0,1.8391608391608392,1.8391608391608392,0.0
+bc,breast_cancer(37%),breast_cancer,7,AUROC,AUROC,1.0,5.0,0.16666666666666666,logreg_C10.0,1.8181818181818181,1.8391608391608392,0.020979020979021046
+bc,breast_cancer(37%),breast_cancer,7,AUPRC,AUPRC,1.0,5.0,0.16666666666666666,logreg_C10.0,1.8181818181818181,1.8391608391608392,0.020979020979021046
+bc,breast_cancer(37%),breast_cancer,7,Brier_neg,Brier,1.0,5.0,0.16666666666666666,logreg_C1.0,1.8391608391608392,1.8391608391608392,0.0
+bc,breast_cancer(37%),breast_cancer,7,HardCostMCC_05,hard weighted MCC@0.5,1.0,5.0,0.16666666666666666,logreg_C1.0,1.8391608391608392,1.8391608391608392,0.0
+bc,breast_cancer(37%),breast_cancer,7,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,5.0,0.16666666666666666,logreg_C1.0,1.8391608391608392,1.8391608391608392,0.0
+bc,breast_cancer(37%),breast_cancer,7,CostNB,validation cost-net-benefit selector,1.0,5.0,0.16666666666666666,logreg_C1.0,1.8391608391608392,1.8391608391608392,0.0
+bc,breast_cancer(37%),breast_cancer,7,OptNB,threshold-optimized validation net-benefit selector,1.0,5.0,0.16666666666666666,hgb_d3,1.7902097902097902,1.8391608391608392,0.04895104895104896
+bc,breast_cancer(37%),breast_cancer,8,csSoftMCC,cs-SoftMCC,1.0,5.0,0.16666666666666666,logreg_C0.1,1.7762237762237763,1.7762237762237763,0.0
+bc,breast_cancer(37%),breast_cancer,8,piMCC,pi-MCC,1.0,5.0,0.16666666666666666,logreg_C0.1,1.7762237762237763,1.7762237762237763,0.0
+bc,breast_cancer(37%),breast_cancer,8,SoftMCC,SoftMCC,1.0,5.0,0.16666666666666666,logreg_C0.1,1.7762237762237763,1.7762237762237763,0.0
+bc,breast_cancer(37%),breast_cancer,8,MCC_05,MCC@0.5,1.0,5.0,0.16666666666666666,logreg_C0.1,1.7762237762237763,1.7762237762237763,0.0
+bc,breast_cancer(37%),breast_cancer,8,F1_05,F1@0.5,1.0,5.0,0.16666666666666666,logreg_C0.1,1.7762237762237763,1.7762237762237763,0.0
+bc,breast_cancer(37%),breast_cancer,8,AUROC,AUROC,1.0,5.0,0.16666666666666666,logreg_C0.1,1.7762237762237763,1.7762237762237763,0.0
+bc,breast_cancer(37%),breast_cancer,8,AUPRC,AUPRC,1.0,5.0,0.16666666666666666,logreg_C0.1,1.7762237762237763,1.7762237762237763,0.0
+bc,breast_cancer(37%),breast_cancer,8,Brier_neg,Brier,1.0,5.0,0.16666666666666666,logreg_C0.1,1.7762237762237763,1.7762237762237763,0.0
+bc,breast_cancer(37%),breast_cancer,8,HardCostMCC_05,hard weighted MCC@0.5,1.0,5.0,0.16666666666666666,logreg_C0.1,1.7762237762237763,1.7762237762237763,0.0
+bc,breast_cancer(37%),breast_cancer,8,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,5.0,0.16666666666666666,logreg_C0.1,1.7762237762237763,1.7762237762237763,0.0
+bc,breast_cancer(37%),breast_cancer,8,CostNB,validation cost-net-benefit selector,1.0,5.0,0.16666666666666666,logreg_C0.1,1.7762237762237763,1.7762237762237763,0.0
+bc,breast_cancer(37%),breast_cancer,8,OptNB,threshold-optimized validation net-benefit selector,1.0,5.0,0.16666666666666666,logreg_C0.1,1.7762237762237763,1.7762237762237763,0.0
+bc,breast_cancer(37%),breast_cancer,9,csSoftMCC,cs-SoftMCC,1.0,5.0,0.16666666666666666,logreg_C1.0,1.8181818181818181,1.8181818181818181,0.0
+bc,breast_cancer(37%),breast_cancer,9,piMCC,pi-MCC,1.0,5.0,0.16666666666666666,logreg_C1.0,1.8181818181818181,1.8181818181818181,0.0
+bc,breast_cancer(37%),breast_cancer,9,SoftMCC,SoftMCC,1.0,5.0,0.16666666666666666,logreg_C1.0,1.8181818181818181,1.8181818181818181,0.0
+bc,breast_cancer(37%),breast_cancer,9,MCC_05,MCC@0.5,1.0,5.0,0.16666666666666666,logreg_C1.0,1.8181818181818181,1.8181818181818181,0.0
+bc,breast_cancer(37%),breast_cancer,9,F1_05,F1@0.5,1.0,5.0,0.16666666666666666,logreg_C1.0,1.8181818181818181,1.8181818181818181,0.0
+bc,breast_cancer(37%),breast_cancer,9,AUROC,AUROC,1.0,5.0,0.16666666666666666,logreg_C0.1,1.8181818181818181,1.8181818181818181,0.0
+bc,breast_cancer(37%),breast_cancer,9,AUPRC,AUPRC,1.0,5.0,0.16666666666666666,logreg_C0.1,1.8181818181818181,1.8181818181818181,0.0
+bc,breast_cancer(37%),breast_cancer,9,Brier_neg,Brier,1.0,5.0,0.16666666666666666,logreg_C1.0,1.8181818181818181,1.8181818181818181,0.0
+bc,breast_cancer(37%),breast_cancer,9,HardCostMCC_05,hard weighted MCC@0.5,1.0,5.0,0.16666666666666666,logreg_C1.0,1.8181818181818181,1.8181818181818181,0.0
+bc,breast_cancer(37%),breast_cancer,9,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,5.0,0.16666666666666666,logreg_C1.0,1.8181818181818181,1.8181818181818181,0.0
+bc,breast_cancer(37%),breast_cancer,9,CostNB,validation cost-net-benefit selector,1.0,5.0,0.16666666666666666,logreg_C0.1,1.8181818181818181,1.8181818181818181,0.0
+bc,breast_cancer(37%),breast_cancer,9,OptNB,threshold-optimized validation net-benefit selector,1.0,5.0,0.16666666666666666,logreg_C1.0,1.8181818181818181,1.8181818181818181,0.0
+bc,breast_cancer(37%),breast_cancer,10,csSoftMCC,cs-SoftMCC,1.0,5.0,0.16666666666666666,logreg_C1.0,1.7972027972027973,1.832167832167832,0.03496503496503478
+bc,breast_cancer(37%),breast_cancer,10,piMCC,pi-MCC,1.0,5.0,0.16666666666666666,logreg_C1.0,1.7972027972027973,1.832167832167832,0.03496503496503478
+bc,breast_cancer(37%),breast_cancer,10,SoftMCC,SoftMCC,1.0,5.0,0.16666666666666666,logreg_C1.0,1.7972027972027973,1.832167832167832,0.03496503496503478
+bc,breast_cancer(37%),breast_cancer,10,MCC_05,MCC@0.5,1.0,5.0,0.16666666666666666,logreg_C1.0,1.7972027972027973,1.832167832167832,0.03496503496503478
+bc,breast_cancer(37%),breast_cancer,10,F1_05,F1@0.5,1.0,5.0,0.16666666666666666,logreg_C1.0,1.7972027972027973,1.832167832167832,0.03496503496503478
+bc,breast_cancer(37%),breast_cancer,10,AUROC,AUROC,1.0,5.0,0.16666666666666666,logreg_C1.0,1.7972027972027973,1.832167832167832,0.03496503496503478
+bc,breast_cancer(37%),breast_cancer,10,AUPRC,AUPRC,1.0,5.0,0.16666666666666666,logreg_C1.0,1.7972027972027973,1.832167832167832,0.03496503496503478
+bc,breast_cancer(37%),breast_cancer,10,Brier_neg,Brier,1.0,5.0,0.16666666666666666,logreg_C1.0,1.7972027972027973,1.832167832167832,0.03496503496503478
+bc,breast_cancer(37%),breast_cancer,10,HardCostMCC_05,hard weighted MCC@0.5,1.0,5.0,0.16666666666666666,logreg_C10.0,1.832167832167832,1.832167832167832,0.0
+bc,breast_cancer(37%),breast_cancer,10,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,5.0,0.16666666666666666,logreg_C1.0,1.7972027972027973,1.832167832167832,0.03496503496503478
+bc,breast_cancer(37%),breast_cancer,10,CostNB,validation cost-net-benefit selector,1.0,5.0,0.16666666666666666,logreg_C10.0,1.832167832167832,1.832167832167832,0.0
+bc,breast_cancer(37%),breast_cancer,10,OptNB,threshold-optimized validation net-benefit selector,1.0,5.0,0.16666666666666666,logreg_C0.1,1.8041958041958042,1.832167832167832,0.027972027972027913
+bc,breast_cancer(37%),breast_cancer,11,csSoftMCC,cs-SoftMCC,1.0,5.0,0.16666666666666666,logreg_C0.1,1.7412587412587412,1.7412587412587412,0.0
+bc,breast_cancer(37%),breast_cancer,11,piMCC,pi-MCC,1.0,5.0,0.16666666666666666,logreg_C0.1,1.7412587412587412,1.7412587412587412,0.0
+bc,breast_cancer(37%),breast_cancer,11,SoftMCC,SoftMCC,1.0,5.0,0.16666666666666666,logreg_C0.1,1.7412587412587412,1.7412587412587412,0.0
+bc,breast_cancer(37%),breast_cancer,11,MCC_05,MCC@0.5,1.0,5.0,0.16666666666666666,logreg_C0.1,1.7412587412587412,1.7412587412587412,0.0
+bc,breast_cancer(37%),breast_cancer,11,F1_05,F1@0.5,1.0,5.0,0.16666666666666666,logreg_C0.1,1.7412587412587412,1.7412587412587412,0.0
+bc,breast_cancer(37%),breast_cancer,11,AUROC,AUROC,1.0,5.0,0.16666666666666666,logreg_C1.0,1.7342657342657342,1.7412587412587412,0.006993006993007089
+bc,breast_cancer(37%),breast_cancer,11,AUPRC,AUPRC,1.0,5.0,0.16666666666666666,logreg_C1.0,1.7342657342657342,1.7412587412587412,0.006993006993007089
+bc,breast_cancer(37%),breast_cancer,11,Brier_neg,Brier,1.0,5.0,0.16666666666666666,logreg_C0.1,1.7412587412587412,1.7412587412587412,0.0
+bc,breast_cancer(37%),breast_cancer,11,HardCostMCC_05,hard weighted MCC@0.5,1.0,5.0,0.16666666666666666,logreg_C0.1,1.7412587412587412,1.7412587412587412,0.0
+bc,breast_cancer(37%),breast_cancer,11,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,5.0,0.16666666666666666,logreg_C0.1,1.7412587412587412,1.7412587412587412,0.0
+bc,breast_cancer(37%),breast_cancer,11,CostNB,validation cost-net-benefit selector,1.0,5.0,0.16666666666666666,logreg_C1.0,1.7342657342657342,1.7412587412587412,0.006993006993007089
+bc,breast_cancer(37%),breast_cancer,11,OptNB,threshold-optimized validation net-benefit selector,1.0,5.0,0.16666666666666666,logreg_C0.1,1.7412587412587412,1.7412587412587412,0.0
+synth5,synth(5%),synthetic,0,csSoftMCC,cs-SoftMCC,1.0,5.0,0.16666666666666666,hgb_d6,0.121,0.121,0.0
+synth5,synth(5%),synthetic,0,piMCC,pi-MCC,1.0,5.0,0.16666666666666666,hgb_d6,0.121,0.121,0.0
+synth5,synth(5%),synthetic,0,SoftMCC,SoftMCC,1.0,5.0,0.16666666666666666,hgb_d6,0.121,0.121,0.0
+synth5,synth(5%),synthetic,0,MCC_05,MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.121,0.121,0.0
+synth5,synth(5%),synthetic,0,F1_05,F1@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.121,0.121,0.0
+synth5,synth(5%),synthetic,0,AUROC,AUROC,1.0,5.0,0.16666666666666666,hgb_d6,0.121,0.121,0.0
+synth5,synth(5%),synthetic,0,AUPRC,AUPRC,1.0,5.0,0.16666666666666666,hgb_d6,0.121,0.121,0.0
+synth5,synth(5%),synthetic,0,Brier_neg,Brier,1.0,5.0,0.16666666666666666,hgb_d6,0.121,0.121,0.0
+synth5,synth(5%),synthetic,0,HardCostMCC_05,hard weighted MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.121,0.121,0.0
+synth5,synth(5%),synthetic,0,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.121,0.121,0.0
+synth5,synth(5%),synthetic,0,CostNB,validation cost-net-benefit selector,1.0,5.0,0.16666666666666666,hgb_d3,0.114,0.121,0.006999999999999992
+synth5,synth(5%),synthetic,0,OptNB,threshold-optimized validation net-benefit selector,1.0,5.0,0.16666666666666666,hgb_d6,0.121,0.121,0.0
+synth5,synth(5%),synthetic,1,csSoftMCC,cs-SoftMCC,1.0,5.0,0.16666666666666666,hgb_d6,0.094,0.109,0.015
+synth5,synth(5%),synthetic,1,piMCC,pi-MCC,1.0,5.0,0.16666666666666666,hgb_d3,0.109,0.109,0.0
+synth5,synth(5%),synthetic,1,SoftMCC,SoftMCC,1.0,5.0,0.16666666666666666,hgb_d6,0.094,0.109,0.015
+synth5,synth(5%),synthetic,1,MCC_05,MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d3,0.109,0.109,0.0
+synth5,synth(5%),synthetic,1,F1_05,F1@0.5,1.0,5.0,0.16666666666666666,hgb_d3,0.109,0.109,0.0
+synth5,synth(5%),synthetic,1,AUROC,AUROC,1.0,5.0,0.16666666666666666,hgb_d6,0.094,0.109,0.015
+synth5,synth(5%),synthetic,1,AUPRC,AUPRC,1.0,5.0,0.16666666666666666,hgb_d3,0.109,0.109,0.0
+synth5,synth(5%),synthetic,1,Brier_neg,Brier,1.0,5.0,0.16666666666666666,hgb_d3,0.109,0.109,0.0
+synth5,synth(5%),synthetic,1,HardCostMCC_05,hard weighted MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d3,0.109,0.109,0.0
+synth5,synth(5%),synthetic,1,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d3,0.109,0.109,0.0
+synth5,synth(5%),synthetic,1,CostNB,validation cost-net-benefit selector,1.0,5.0,0.16666666666666666,hgb_d3,0.109,0.109,0.0
+synth5,synth(5%),synthetic,1,OptNB,threshold-optimized validation net-benefit selector,1.0,5.0,0.16666666666666666,hgb_d6,0.094,0.109,0.015
+synth5,synth(5%),synthetic,2,csSoftMCC,cs-SoftMCC,1.0,5.0,0.16666666666666666,hgb_d6,0.115,0.115,0.0
+synth5,synth(5%),synthetic,2,piMCC,pi-MCC,1.0,5.0,0.16666666666666666,hgb_d6,0.115,0.115,0.0
+synth5,synth(5%),synthetic,2,SoftMCC,SoftMCC,1.0,5.0,0.16666666666666666,hgb_d6,0.115,0.115,0.0
+synth5,synth(5%),synthetic,2,MCC_05,MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d3,0.109,0.115,0.006000000000000005
+synth5,synth(5%),synthetic,2,F1_05,F1@0.5,1.0,5.0,0.16666666666666666,hgb_d3,0.109,0.115,0.006000000000000005
+synth5,synth(5%),synthetic,2,AUROC,AUROC,1.0,5.0,0.16666666666666666,hgb_d3,0.109,0.115,0.006000000000000005
+synth5,synth(5%),synthetic,2,AUPRC,AUPRC,1.0,5.0,0.16666666666666666,hgb_d6,0.115,0.115,0.0
+synth5,synth(5%),synthetic,2,Brier_neg,Brier,1.0,5.0,0.16666666666666666,hgb_d6,0.115,0.115,0.0
+synth5,synth(5%),synthetic,2,HardCostMCC_05,hard weighted MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d3,0.109,0.115,0.006000000000000005
+synth5,synth(5%),synthetic,2,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d3,0.109,0.115,0.006000000000000005
+synth5,synth(5%),synthetic,2,CostNB,validation cost-net-benefit selector,1.0,5.0,0.16666666666666666,hgb_d3,0.109,0.115,0.006000000000000005
+synth5,synth(5%),synthetic,2,OptNB,threshold-optimized validation net-benefit selector,1.0,5.0,0.16666666666666666,hgb_d3,0.109,0.115,0.006000000000000005
+synth5,synth(5%),synthetic,3,csSoftMCC,cs-SoftMCC,1.0,5.0,0.16666666666666666,hgb_d6,0.093,0.093,0.0
+synth5,synth(5%),synthetic,3,piMCC,pi-MCC,1.0,5.0,0.16666666666666666,hgb_d3,0.084,0.093,0.008999999999999994
+synth5,synth(5%),synthetic,3,SoftMCC,SoftMCC,1.0,5.0,0.16666666666666666,hgb_d6,0.093,0.093,0.0
+synth5,synth(5%),synthetic,3,MCC_05,MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d3,0.084,0.093,0.008999999999999994
+synth5,synth(5%),synthetic,3,F1_05,F1@0.5,1.0,5.0,0.16666666666666666,hgb_d3,0.084,0.093,0.008999999999999994
+synth5,synth(5%),synthetic,3,AUROC,AUROC,1.0,5.0,0.16666666666666666,hgb_d3,0.084,0.093,0.008999999999999994
+synth5,synth(5%),synthetic,3,AUPRC,AUPRC,1.0,5.0,0.16666666666666666,hgb_d3,0.084,0.093,0.008999999999999994
+synth5,synth(5%),synthetic,3,Brier_neg,Brier,1.0,5.0,0.16666666666666666,hgb_d3,0.084,0.093,0.008999999999999994
+synth5,synth(5%),synthetic,3,HardCostMCC_05,hard weighted MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d3,0.084,0.093,0.008999999999999994
+synth5,synth(5%),synthetic,3,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d3,0.084,0.093,0.008999999999999994
+synth5,synth(5%),synthetic,3,CostNB,validation cost-net-benefit selector,1.0,5.0,0.16666666666666666,hgb_d6,0.093,0.093,0.0
+synth5,synth(5%),synthetic,3,OptNB,threshold-optimized validation net-benefit selector,1.0,5.0,0.16666666666666666,logreg_C10.0,0.058,0.093,0.034999999999999996
+synth5,synth(5%),synthetic,4,csSoftMCC,cs-SoftMCC,1.0,5.0,0.16666666666666666,hgb_d6,0.097,0.116,0.019000000000000003
+synth5,synth(5%),synthetic,4,piMCC,pi-MCC,1.0,5.0,0.16666666666666666,hgb_d6,0.097,0.116,0.019000000000000003
+synth5,synth(5%),synthetic,4,SoftMCC,SoftMCC,1.0,5.0,0.16666666666666666,hgb_d6,0.097,0.116,0.019000000000000003
+synth5,synth(5%),synthetic,4,MCC_05,MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.097,0.116,0.019000000000000003
+synth5,synth(5%),synthetic,4,F1_05,F1@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.097,0.116,0.019000000000000003
+synth5,synth(5%),synthetic,4,AUROC,AUROC,1.0,5.0,0.16666666666666666,hgb_d6,0.097,0.116,0.019000000000000003
+synth5,synth(5%),synthetic,4,AUPRC,AUPRC,1.0,5.0,0.16666666666666666,hgb_d6,0.097,0.116,0.019000000000000003
+synth5,synth(5%),synthetic,4,Brier_neg,Brier,1.0,5.0,0.16666666666666666,hgb_d6,0.097,0.116,0.019000000000000003
+synth5,synth(5%),synthetic,4,HardCostMCC_05,hard weighted MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.097,0.116,0.019000000000000003
+synth5,synth(5%),synthetic,4,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.097,0.116,0.019000000000000003
+synth5,synth(5%),synthetic,4,CostNB,validation cost-net-benefit selector,1.0,5.0,0.16666666666666666,hgb_d6,0.097,0.116,0.019000000000000003
+synth5,synth(5%),synthetic,4,OptNB,threshold-optimized validation net-benefit selector,1.0,5.0,0.16666666666666666,logreg_C0.1,0.067,0.116,0.049
+synth5,synth(5%),synthetic,5,csSoftMCC,cs-SoftMCC,1.0,5.0,0.16666666666666666,hgb_d6,0.124,0.124,0.0
+synth5,synth(5%),synthetic,5,piMCC,pi-MCC,1.0,5.0,0.16666666666666666,hgb_d6,0.124,0.124,0.0
+synth5,synth(5%),synthetic,5,SoftMCC,SoftMCC,1.0,5.0,0.16666666666666666,hgb_d6,0.124,0.124,0.0
+synth5,synth(5%),synthetic,5,MCC_05,MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.124,0.124,0.0
+synth5,synth(5%),synthetic,5,F1_05,F1@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.124,0.124,0.0
+synth5,synth(5%),synthetic,5,AUROC,AUROC,1.0,5.0,0.16666666666666666,hgb_d6,0.124,0.124,0.0
+synth5,synth(5%),synthetic,5,AUPRC,AUPRC,1.0,5.0,0.16666666666666666,hgb_d6,0.124,0.124,0.0
+synth5,synth(5%),synthetic,5,Brier_neg,Brier,1.0,5.0,0.16666666666666666,hgb_d6,0.124,0.124,0.0
+synth5,synth(5%),synthetic,5,HardCostMCC_05,hard weighted MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.124,0.124,0.0
+synth5,synth(5%),synthetic,5,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.124,0.124,0.0
+synth5,synth(5%),synthetic,5,CostNB,validation cost-net-benefit selector,1.0,5.0,0.16666666666666666,hgb_d6,0.124,0.124,0.0
+synth5,synth(5%),synthetic,5,OptNB,threshold-optimized validation net-benefit selector,1.0,5.0,0.16666666666666666,logreg_C1.0,0.01,0.124,0.114
+synth5,synth(5%),synthetic,6,csSoftMCC,cs-SoftMCC,1.0,5.0,0.16666666666666666,hgb_d6,0.13,0.133,0.0030000000000000027
+synth5,synth(5%),synthetic,6,piMCC,pi-MCC,1.0,5.0,0.16666666666666666,hgb_d6,0.13,0.133,0.0030000000000000027
+synth5,synth(5%),synthetic,6,SoftMCC,SoftMCC,1.0,5.0,0.16666666666666666,hgb_d6,0.13,0.133,0.0030000000000000027
+synth5,synth(5%),synthetic,6,MCC_05,MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.13,0.133,0.0030000000000000027
+synth5,synth(5%),synthetic,6,F1_05,F1@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.13,0.133,0.0030000000000000027
+synth5,synth(5%),synthetic,6,AUROC,AUROC,1.0,5.0,0.16666666666666666,hgb_d3,0.133,0.133,0.0
+synth5,synth(5%),synthetic,6,AUPRC,AUPRC,1.0,5.0,0.16666666666666666,hgb_d6,0.13,0.133,0.0030000000000000027
+synth5,synth(5%),synthetic,6,Brier_neg,Brier,1.0,5.0,0.16666666666666666,hgb_d6,0.13,0.133,0.0030000000000000027
+synth5,synth(5%),synthetic,6,HardCostMCC_05,hard weighted MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.13,0.133,0.0030000000000000027
+synth5,synth(5%),synthetic,6,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.13,0.133,0.0030000000000000027
+synth5,synth(5%),synthetic,6,CostNB,validation cost-net-benefit selector,1.0,5.0,0.16666666666666666,hgb_d6,0.13,0.133,0.0030000000000000027
+synth5,synth(5%),synthetic,6,OptNB,threshold-optimized validation net-benefit selector,1.0,5.0,0.16666666666666666,logreg_C1.0,0.08,0.133,0.053000000000000005
+synth5,synth(5%),synthetic,7,csSoftMCC,cs-SoftMCC,1.0,5.0,0.16666666666666666,hgb_d6,0.11,0.11,0.0
+synth5,synth(5%),synthetic,7,piMCC,pi-MCC,1.0,5.0,0.16666666666666666,hgb_d6,0.11,0.11,0.0
+synth5,synth(5%),synthetic,7,SoftMCC,SoftMCC,1.0,5.0,0.16666666666666666,hgb_d6,0.11,0.11,0.0
+synth5,synth(5%),synthetic,7,MCC_05,MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.11,0.11,0.0
+synth5,synth(5%),synthetic,7,F1_05,F1@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.11,0.11,0.0
+synth5,synth(5%),synthetic,7,AUROC,AUROC,1.0,5.0,0.16666666666666666,hgb_d6,0.11,0.11,0.0
+synth5,synth(5%),synthetic,7,AUPRC,AUPRC,1.0,5.0,0.16666666666666666,hgb_d6,0.11,0.11,0.0
+synth5,synth(5%),synthetic,7,Brier_neg,Brier,1.0,5.0,0.16666666666666666,hgb_d6,0.11,0.11,0.0
+synth5,synth(5%),synthetic,7,HardCostMCC_05,hard weighted MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.11,0.11,0.0
+synth5,synth(5%),synthetic,7,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.11,0.11,0.0
+synth5,synth(5%),synthetic,7,CostNB,validation cost-net-benefit selector,1.0,5.0,0.16666666666666666,hgb_d6,0.11,0.11,0.0
+synth5,synth(5%),synthetic,7,OptNB,threshold-optimized validation net-benefit selector,1.0,5.0,0.16666666666666666,hgb_d6,0.11,0.11,0.0
+synth5,synth(5%),synthetic,8,csSoftMCC,cs-SoftMCC,1.0,5.0,0.16666666666666666,hgb_d6,0.114,0.119,0.0049999999999999906
+synth5,synth(5%),synthetic,8,piMCC,pi-MCC,1.0,5.0,0.16666666666666666,hgb_d6,0.114,0.119,0.0049999999999999906
+synth5,synth(5%),synthetic,8,SoftMCC,SoftMCC,1.0,5.0,0.16666666666666666,hgb_d6,0.114,0.119,0.0049999999999999906
+synth5,synth(5%),synthetic,8,MCC_05,MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.114,0.119,0.0049999999999999906
+synth5,synth(5%),synthetic,8,F1_05,F1@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.114,0.119,0.0049999999999999906
+synth5,synth(5%),synthetic,8,AUROC,AUROC,1.0,5.0,0.16666666666666666,hgb_d3,0.119,0.119,0.0
+synth5,synth(5%),synthetic,8,AUPRC,AUPRC,1.0,5.0,0.16666666666666666,hgb_d6,0.114,0.119,0.0049999999999999906
+synth5,synth(5%),synthetic,8,Brier_neg,Brier,1.0,5.0,0.16666666666666666,hgb_d6,0.114,0.119,0.0049999999999999906
+synth5,synth(5%),synthetic,8,HardCostMCC_05,hard weighted MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.114,0.119,0.0049999999999999906
+synth5,synth(5%),synthetic,8,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.114,0.119,0.0049999999999999906
+synth5,synth(5%),synthetic,8,CostNB,validation cost-net-benefit selector,1.0,5.0,0.16666666666666666,hgb_d6,0.114,0.119,0.0049999999999999906
+synth5,synth(5%),synthetic,8,OptNB,threshold-optimized validation net-benefit selector,1.0,5.0,0.16666666666666666,hgb_d6,0.114,0.119,0.0049999999999999906
+synth5,synth(5%),synthetic,9,csSoftMCC,cs-SoftMCC,1.0,5.0,0.16666666666666666,hgb_d6,0.121,0.121,0.0
+synth5,synth(5%),synthetic,9,piMCC,pi-MCC,1.0,5.0,0.16666666666666666,hgb_d6,0.121,0.121,0.0
+synth5,synth(5%),synthetic,9,SoftMCC,SoftMCC,1.0,5.0,0.16666666666666666,hgb_d6,0.121,0.121,0.0
+synth5,synth(5%),synthetic,9,MCC_05,MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.121,0.121,0.0
+synth5,synth(5%),synthetic,9,F1_05,F1@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.121,0.121,0.0
+synth5,synth(5%),synthetic,9,AUROC,AUROC,1.0,5.0,0.16666666666666666,hgb_d6,0.121,0.121,0.0
+synth5,synth(5%),synthetic,9,AUPRC,AUPRC,1.0,5.0,0.16666666666666666,hgb_d6,0.121,0.121,0.0
+synth5,synth(5%),synthetic,9,Brier_neg,Brier,1.0,5.0,0.16666666666666666,hgb_d6,0.121,0.121,0.0
+synth5,synth(5%),synthetic,9,HardCostMCC_05,hard weighted MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.121,0.121,0.0
+synth5,synth(5%),synthetic,9,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.121,0.121,0.0
+synth5,synth(5%),synthetic,9,CostNB,validation cost-net-benefit selector,1.0,5.0,0.16666666666666666,hgb_d6,0.121,0.121,0.0
+synth5,synth(5%),synthetic,9,OptNB,threshold-optimized validation net-benefit selector,1.0,5.0,0.16666666666666666,hgb_d3,0.102,0.121,0.019000000000000003
+synth5,synth(5%),synthetic,10,csSoftMCC,cs-SoftMCC,1.0,5.0,0.16666666666666666,hgb_d6,0.124,0.124,0.0
+synth5,synth(5%),synthetic,10,piMCC,pi-MCC,1.0,5.0,0.16666666666666666,hgb_d6,0.124,0.124,0.0
+synth5,synth(5%),synthetic,10,SoftMCC,SoftMCC,1.0,5.0,0.16666666666666666,hgb_d6,0.124,0.124,0.0
+synth5,synth(5%),synthetic,10,MCC_05,MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.124,0.124,0.0
+synth5,synth(5%),synthetic,10,F1_05,F1@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.124,0.124,0.0
+synth5,synth(5%),synthetic,10,AUROC,AUROC,1.0,5.0,0.16666666666666666,hgb_d6,0.124,0.124,0.0
+synth5,synth(5%),synthetic,10,AUPRC,AUPRC,1.0,5.0,0.16666666666666666,hgb_d6,0.124,0.124,0.0
+synth5,synth(5%),synthetic,10,Brier_neg,Brier,1.0,5.0,0.16666666666666666,hgb_d6,0.124,0.124,0.0
+synth5,synth(5%),synthetic,10,HardCostMCC_05,hard weighted MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.124,0.124,0.0
+synth5,synth(5%),synthetic,10,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.124,0.124,0.0
+synth5,synth(5%),synthetic,10,CostNB,validation cost-net-benefit selector,1.0,5.0,0.16666666666666666,hgb_d6,0.124,0.124,0.0
+synth5,synth(5%),synthetic,10,OptNB,threshold-optimized validation net-benefit selector,1.0,5.0,0.16666666666666666,logreg_C10.0,0.073,0.124,0.051000000000000004
+synth5,synth(5%),synthetic,11,csSoftMCC,cs-SoftMCC,1.0,5.0,0.16666666666666666,hgb_d6,0.108,0.108,0.0
+synth5,synth(5%),synthetic,11,piMCC,pi-MCC,1.0,5.0,0.16666666666666666,hgb_d6,0.108,0.108,0.0
+synth5,synth(5%),synthetic,11,SoftMCC,SoftMCC,1.0,5.0,0.16666666666666666,hgb_d6,0.108,0.108,0.0
+synth5,synth(5%),synthetic,11,MCC_05,MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.108,0.108,0.0
+synth5,synth(5%),synthetic,11,F1_05,F1@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.108,0.108,0.0
+synth5,synth(5%),synthetic,11,AUROC,AUROC,1.0,5.0,0.16666666666666666,hgb_d6,0.108,0.108,0.0
+synth5,synth(5%),synthetic,11,AUPRC,AUPRC,1.0,5.0,0.16666666666666666,hgb_d3,0.099,0.108,0.008999999999999994
+synth5,synth(5%),synthetic,11,Brier_neg,Brier,1.0,5.0,0.16666666666666666,hgb_d3,0.099,0.108,0.008999999999999994
+synth5,synth(5%),synthetic,11,HardCostMCC_05,hard weighted MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.108,0.108,0.0
+synth5,synth(5%),synthetic,11,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.108,0.108,0.0
+synth5,synth(5%),synthetic,11,CostNB,validation cost-net-benefit selector,1.0,5.0,0.16666666666666666,hgb_d6,0.108,0.108,0.0
+synth5,synth(5%),synthetic,11,OptNB,threshold-optimized validation net-benefit selector,1.0,5.0,0.16666666666666666,logreg_C0.1,0.068,0.108,0.039999999999999994
+synth1,synth(1%),synthetic,0,csSoftMCC,cs-SoftMCC,1.0,10.0,0.09090909090909091,hgb_d6,0.031,0.033,0.0020000000000000018
+synth1,synth(1%),synthetic,0,piMCC,pi-MCC,1.0,10.0,0.09090909090909091,hgb_d6,0.031,0.033,0.0020000000000000018
+synth1,synth(1%),synthetic,0,SoftMCC,SoftMCC,1.0,10.0,0.09090909090909091,hgb_d6,0.031,0.033,0.0020000000000000018
+synth1,synth(1%),synthetic,0,MCC_05,MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d6,0.031,0.033,0.0020000000000000018
+synth1,synth(1%),synthetic,0,F1_05,F1@0.5,1.0,10.0,0.09090909090909091,hgb_d6,0.031,0.033,0.0020000000000000018
+synth1,synth(1%),synthetic,0,AUROC,AUROC,1.0,10.0,0.09090909090909091,hgb_d6,0.031,0.033,0.0020000000000000018
+synth1,synth(1%),synthetic,0,AUPRC,AUPRC,1.0,10.0,0.09090909090909091,hgb_d6,0.031,0.033,0.0020000000000000018
+synth1,synth(1%),synthetic,0,Brier_neg,Brier,1.0,10.0,0.09090909090909091,hgb_d6,0.031,0.033,0.0020000000000000018
+synth1,synth(1%),synthetic,0,HardCostMCC_05,hard weighted MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d6,0.031,0.033,0.0020000000000000018
+synth1,synth(1%),synthetic,0,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d6,0.031,0.033,0.0020000000000000018
+synth1,synth(1%),synthetic,0,CostNB,validation cost-net-benefit selector,1.0,10.0,0.09090909090909091,hgb_d6,0.031,0.033,0.0020000000000000018
+synth1,synth(1%),synthetic,0,OptNB,threshold-optimized validation net-benefit selector,1.0,10.0,0.09090909090909091,hgb_d3,0.033,0.033,0.0
+synth1,synth(1%),synthetic,1,csSoftMCC,cs-SoftMCC,1.0,10.0,0.09090909090909091,hgb_d6,0.006,0.006,0.0
+synth1,synth(1%),synthetic,1,piMCC,pi-MCC,1.0,10.0,0.09090909090909091,hgb_d6,0.006,0.006,0.0
+synth1,synth(1%),synthetic,1,SoftMCC,SoftMCC,1.0,10.0,0.09090909090909091,hgb_d6,0.006,0.006,0.0
+synth1,synth(1%),synthetic,1,MCC_05,MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d6,0.006,0.006,0.0
+synth1,synth(1%),synthetic,1,F1_05,F1@0.5,1.0,10.0,0.09090909090909091,hgb_d6,0.006,0.006,0.0
+synth1,synth(1%),synthetic,1,AUROC,AUROC,1.0,10.0,0.09090909090909091,hgb_d6,0.006,0.006,0.0
+synth1,synth(1%),synthetic,1,AUPRC,AUPRC,1.0,10.0,0.09090909090909091,hgb_d6,0.006,0.006,0.0
+synth1,synth(1%),synthetic,1,Brier_neg,Brier,1.0,10.0,0.09090909090909091,hgb_d6,0.006,0.006,0.0
+synth1,synth(1%),synthetic,1,HardCostMCC_05,hard weighted MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d6,0.006,0.006,0.0
+synth1,synth(1%),synthetic,1,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d6,0.006,0.006,0.0
+synth1,synth(1%),synthetic,1,CostNB,validation cost-net-benefit selector,1.0,10.0,0.09090909090909091,hgb_d6,0.006,0.006,0.0
+synth1,synth(1%),synthetic,1,OptNB,threshold-optimized validation net-benefit selector,1.0,10.0,0.09090909090909091,hgb_d6,0.006,0.006,0.0
+synth1,synth(1%),synthetic,2,csSoftMCC,cs-SoftMCC,1.0,10.0,0.09090909090909091,hgb_d3,0.01,0.01,0.0
+synth1,synth(1%),synthetic,2,piMCC,pi-MCC,1.0,10.0,0.09090909090909091,hgb_d3,0.01,0.01,0.0
+synth1,synth(1%),synthetic,2,SoftMCC,SoftMCC,1.0,10.0,0.09090909090909091,hgb_d3,0.01,0.01,0.0
+synth1,synth(1%),synthetic,2,MCC_05,MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d3,0.01,0.01,0.0
+synth1,synth(1%),synthetic,2,F1_05,F1@0.5,1.0,10.0,0.09090909090909091,logreg_C0.1,0.007,0.01,0.003
+synth1,synth(1%),synthetic,2,AUROC,AUROC,1.0,10.0,0.09090909090909091,hgb_d6,0.005,0.01,0.005
+synth1,synth(1%),synthetic,2,AUPRC,AUPRC,1.0,10.0,0.09090909090909091,hgb_d6,0.005,0.01,0.005
+synth1,synth(1%),synthetic,2,Brier_neg,Brier,1.0,10.0,0.09090909090909091,hgb_d3,0.01,0.01,0.0
+synth1,synth(1%),synthetic,2,HardCostMCC_05,hard weighted MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d3,0.01,0.01,0.0
+synth1,synth(1%),synthetic,2,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d3,0.01,0.01,0.0
+synth1,synth(1%),synthetic,2,CostNB,validation cost-net-benefit selector,1.0,10.0,0.09090909090909091,hgb_d3,0.01,0.01,0.0
+synth1,synth(1%),synthetic,2,OptNB,threshold-optimized validation net-benefit selector,1.0,10.0,0.09090909090909091,hgb_d6,0.005,0.01,0.005
+synth1,synth(1%),synthetic,3,csSoftMCC,cs-SoftMCC,1.0,10.0,0.09090909090909091,hgb_d6,0.008,0.008,0.0
+synth1,synth(1%),synthetic,3,piMCC,pi-MCC,1.0,10.0,0.09090909090909091,hgb_d6,0.008,0.008,0.0
+synth1,synth(1%),synthetic,3,SoftMCC,SoftMCC,1.0,10.0,0.09090909090909091,hgb_d6,0.008,0.008,0.0
+synth1,synth(1%),synthetic,3,MCC_05,MCC@0.5,1.0,10.0,0.09090909090909091,logreg_C0.1,0.004,0.008,0.004
+synth1,synth(1%),synthetic,3,F1_05,F1@0.5,1.0,10.0,0.09090909090909091,logreg_C0.1,0.004,0.008,0.004
+synth1,synth(1%),synthetic,3,AUROC,AUROC,1.0,10.0,0.09090909090909091,hgb_d3,0.0,0.008,0.008
+synth1,synth(1%),synthetic,3,AUPRC,AUPRC,1.0,10.0,0.09090909090909091,hgb_d3,0.0,0.008,0.008
+synth1,synth(1%),synthetic,3,Brier_neg,Brier,1.0,10.0,0.09090909090909091,hgb_d3,0.0,0.008,0.008
+synth1,synth(1%),synthetic,3,HardCostMCC_05,hard weighted MCC@0.5,1.0,10.0,0.09090909090909091,logreg_C0.1,0.004,0.008,0.004
+synth1,synth(1%),synthetic,3,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,10.0,0.09090909090909091,logreg_C0.1,0.004,0.008,0.004
+synth1,synth(1%),synthetic,3,CostNB,validation cost-net-benefit selector,1.0,10.0,0.09090909090909091,hgb_d6,0.008,0.008,0.0
+synth1,synth(1%),synthetic,3,OptNB,threshold-optimized validation net-benefit selector,1.0,10.0,0.09090909090909091,hgb_d3,0.0,0.008,0.008
+synth1,synth(1%),synthetic,4,csSoftMCC,cs-SoftMCC,1.0,10.0,0.09090909090909091,hgb_d3,0.026,0.026,0.0
+synth1,synth(1%),synthetic,4,piMCC,pi-MCC,1.0,10.0,0.09090909090909091,hgb_d3,0.026,0.026,0.0
+synth1,synth(1%),synthetic,4,SoftMCC,SoftMCC,1.0,10.0,0.09090909090909091,hgb_d3,0.026,0.026,0.0
+synth1,synth(1%),synthetic,4,MCC_05,MCC@0.5,1.0,10.0,0.09090909090909091,logreg_C0.1,-0.003,0.026,0.028999999999999998
+synth1,synth(1%),synthetic,4,F1_05,F1@0.5,1.0,10.0,0.09090909090909091,logreg_C0.1,-0.003,0.026,0.028999999999999998
+synth1,synth(1%),synthetic,4,AUROC,AUROC,1.0,10.0,0.09090909090909091,hgb_d3,0.026,0.026,0.0
+synth1,synth(1%),synthetic,4,AUPRC,AUPRC,1.0,10.0,0.09090909090909091,hgb_d3,0.026,0.026,0.0
+synth1,synth(1%),synthetic,4,Brier_neg,Brier,1.0,10.0,0.09090909090909091,hgb_d3,0.026,0.026,0.0
+synth1,synth(1%),synthetic,4,HardCostMCC_05,hard weighted MCC@0.5,1.0,10.0,0.09090909090909091,logreg_C0.1,-0.003,0.026,0.028999999999999998
+synth1,synth(1%),synthetic,4,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,10.0,0.09090909090909091,logreg_C0.1,-0.003,0.026,0.028999999999999998
+synth1,synth(1%),synthetic,4,CostNB,validation cost-net-benefit selector,1.0,10.0,0.09090909090909091,hgb_d3,0.026,0.026,0.0
+synth1,synth(1%),synthetic,4,OptNB,threshold-optimized validation net-benefit selector,1.0,10.0,0.09090909090909091,hgb_d3,0.026,0.026,0.0
+synth1,synth(1%),synthetic,5,csSoftMCC,cs-SoftMCC,1.0,10.0,0.09090909090909091,hgb_d6,0.016,0.029,0.013000000000000001
+synth1,synth(1%),synthetic,5,piMCC,pi-MCC,1.0,10.0,0.09090909090909091,hgb_d6,0.016,0.029,0.013000000000000001
+synth1,synth(1%),synthetic,5,SoftMCC,SoftMCC,1.0,10.0,0.09090909090909091,hgb_d6,0.016,0.029,0.013000000000000001
+synth1,synth(1%),synthetic,5,MCC_05,MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d6,0.016,0.029,0.013000000000000001
+synth1,synth(1%),synthetic,5,F1_05,F1@0.5,1.0,10.0,0.09090909090909091,hgb_d6,0.016,0.029,0.013000000000000001
+synth1,synth(1%),synthetic,5,AUROC,AUROC,1.0,10.0,0.09090909090909091,hgb_d6,0.016,0.029,0.013000000000000001
+synth1,synth(1%),synthetic,5,AUPRC,AUPRC,1.0,10.0,0.09090909090909091,hgb_d6,0.016,0.029,0.013000000000000001
+synth1,synth(1%),synthetic,5,Brier_neg,Brier,1.0,10.0,0.09090909090909091,hgb_d6,0.016,0.029,0.013000000000000001
+synth1,synth(1%),synthetic,5,HardCostMCC_05,hard weighted MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d6,0.016,0.029,0.013000000000000001
+synth1,synth(1%),synthetic,5,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d6,0.016,0.029,0.013000000000000001
+synth1,synth(1%),synthetic,5,CostNB,validation cost-net-benefit selector,1.0,10.0,0.09090909090909091,hgb_d6,0.016,0.029,0.013000000000000001
+synth1,synth(1%),synthetic,5,OptNB,threshold-optimized validation net-benefit selector,1.0,10.0,0.09090909090909091,hgb_d3,0.026,0.029,0.0030000000000000027
+synth1,synth(1%),synthetic,6,csSoftMCC,cs-SoftMCC,1.0,10.0,0.09090909090909091,hgb_d3,-0.021,0.009,0.03
+synth1,synth(1%),synthetic,6,piMCC,pi-MCC,1.0,10.0,0.09090909090909091,hgb_d3,-0.021,0.009,0.03
+synth1,synth(1%),synthetic,6,SoftMCC,SoftMCC,1.0,10.0,0.09090909090909091,hgb_d3,-0.021,0.009,0.03
+synth1,synth(1%),synthetic,6,MCC_05,MCC@0.5,1.0,10.0,0.09090909090909091,logreg_C0.1,0.009,0.009,0.0
+synth1,synth(1%),synthetic,6,F1_05,F1@0.5,1.0,10.0,0.09090909090909091,logreg_C0.1,0.009,0.009,0.0
+synth1,synth(1%),synthetic,6,AUROC,AUROC,1.0,10.0,0.09090909090909091,logreg_C10.0,0.007,0.009,0.001999999999999999
+synth1,synth(1%),synthetic,6,AUPRC,AUPRC,1.0,10.0,0.09090909090909091,logreg_C10.0,0.007,0.009,0.001999999999999999
+synth1,synth(1%),synthetic,6,Brier_neg,Brier,1.0,10.0,0.09090909090909091,logreg_C0.1,0.009,0.009,0.0
+synth1,synth(1%),synthetic,6,HardCostMCC_05,hard weighted MCC@0.5,1.0,10.0,0.09090909090909091,logreg_C0.1,0.009,0.009,0.0
+synth1,synth(1%),synthetic,6,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,10.0,0.09090909090909091,logreg_C0.1,0.009,0.009,0.0
+synth1,synth(1%),synthetic,6,CostNB,validation cost-net-benefit selector,1.0,10.0,0.09090909090909091,logreg_C0.1,0.009,0.009,0.0
+synth1,synth(1%),synthetic,6,OptNB,threshold-optimized validation net-benefit selector,1.0,10.0,0.09090909090909091,logreg_C1.0,0.007,0.009,0.001999999999999999
+synth1,synth(1%),synthetic,7,csSoftMCC,cs-SoftMCC,1.0,10.0,0.09090909090909091,hgb_d3,0.007,0.026,0.019
+synth1,synth(1%),synthetic,7,piMCC,pi-MCC,1.0,10.0,0.09090909090909091,hgb_d3,0.007,0.026,0.019
+synth1,synth(1%),synthetic,7,SoftMCC,SoftMCC,1.0,10.0,0.09090909090909091,hgb_d3,0.007,0.026,0.019
+synth1,synth(1%),synthetic,7,MCC_05,MCC@0.5,1.0,10.0,0.09090909090909091,logreg_C10.0,-0.004,0.026,0.03
+synth1,synth(1%),synthetic,7,F1_05,F1@0.5,1.0,10.0,0.09090909090909091,hgb_d3,0.007,0.026,0.019
+synth1,synth(1%),synthetic,7,AUROC,AUROC,1.0,10.0,0.09090909090909091,hgb_d6,0.026,0.026,0.0
+synth1,synth(1%),synthetic,7,AUPRC,AUPRC,1.0,10.0,0.09090909090909091,logreg_C10.0,-0.004,0.026,0.03
+synth1,synth(1%),synthetic,7,Brier_neg,Brier,1.0,10.0,0.09090909090909091,logreg_C10.0,-0.004,0.026,0.03
+synth1,synth(1%),synthetic,7,HardCostMCC_05,hard weighted MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d3,0.007,0.026,0.019
+synth1,synth(1%),synthetic,7,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d3,0.007,0.026,0.019
+synth1,synth(1%),synthetic,7,CostNB,validation cost-net-benefit selector,1.0,10.0,0.09090909090909091,logreg_C1.0,-0.004,0.026,0.03
+synth1,synth(1%),synthetic,7,OptNB,threshold-optimized validation net-benefit selector,1.0,10.0,0.09090909090909091,hgb_d3,0.007,0.026,0.019
+synth1,synth(1%),synthetic,8,csSoftMCC,cs-SoftMCC,1.0,10.0,0.09090909090909091,hgb_d6,0.005,0.005,0.0
+synth1,synth(1%),synthetic,8,piMCC,pi-MCC,1.0,10.0,0.09090909090909091,hgb_d6,0.005,0.005,0.0
+synth1,synth(1%),synthetic,8,SoftMCC,SoftMCC,1.0,10.0,0.09090909090909091,hgb_d6,0.005,0.005,0.0
+synth1,synth(1%),synthetic,8,MCC_05,MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d6,0.005,0.005,0.0
+synth1,synth(1%),synthetic,8,F1_05,F1@0.5,1.0,10.0,0.09090909090909091,hgb_d6,0.005,0.005,0.0
+synth1,synth(1%),synthetic,8,AUROC,AUROC,1.0,10.0,0.09090909090909091,hgb_d6,0.005,0.005,0.0
+synth1,synth(1%),synthetic,8,AUPRC,AUPRC,1.0,10.0,0.09090909090909091,hgb_d6,0.005,0.005,0.0
+synth1,synth(1%),synthetic,8,Brier_neg,Brier,1.0,10.0,0.09090909090909091,hgb_d6,0.005,0.005,0.0
+synth1,synth(1%),synthetic,8,HardCostMCC_05,hard weighted MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d6,0.005,0.005,0.0
+synth1,synth(1%),synthetic,8,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d6,0.005,0.005,0.0
+synth1,synth(1%),synthetic,8,CostNB,validation cost-net-benefit selector,1.0,10.0,0.09090909090909091,hgb_d6,0.005,0.005,0.0
+synth1,synth(1%),synthetic,8,OptNB,threshold-optimized validation net-benefit selector,1.0,10.0,0.09090909090909091,hgb_d6,0.005,0.005,0.0
+synth1,synth(1%),synthetic,9,csSoftMCC,cs-SoftMCC,1.0,10.0,0.09090909090909091,hgb_d6,0.005,0.016,0.011
+synth1,synth(1%),synthetic,9,piMCC,pi-MCC,1.0,10.0,0.09090909090909091,hgb_d6,0.005,0.016,0.011
+synth1,synth(1%),synthetic,9,SoftMCC,SoftMCC,1.0,10.0,0.09090909090909091,hgb_d6,0.005,0.016,0.011
+synth1,synth(1%),synthetic,9,MCC_05,MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d6,0.005,0.016,0.011
+synth1,synth(1%),synthetic,9,F1_05,F1@0.5,1.0,10.0,0.09090909090909091,hgb_d6,0.005,0.016,0.011
+synth1,synth(1%),synthetic,9,AUROC,AUROC,1.0,10.0,0.09090909090909091,logreg_C10.0,0.014,0.016,0.002
+synth1,synth(1%),synthetic,9,AUPRC,AUPRC,1.0,10.0,0.09090909090909091,logreg_C0.1,0.015,0.016,0.0010000000000000009
+synth1,synth(1%),synthetic,9,Brier_neg,Brier,1.0,10.0,0.09090909090909091,logreg_C0.1,0.015,0.016,0.0010000000000000009
+synth1,synth(1%),synthetic,9,HardCostMCC_05,hard weighted MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d6,0.005,0.016,0.011
+synth1,synth(1%),synthetic,9,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d6,0.005,0.016,0.011
+synth1,synth(1%),synthetic,9,CostNB,validation cost-net-benefit selector,1.0,10.0,0.09090909090909091,logreg_C0.1,0.015,0.016,0.0010000000000000009
+synth1,synth(1%),synthetic,9,OptNB,threshold-optimized validation net-benefit selector,1.0,10.0,0.09090909090909091,logreg_C0.1,0.015,0.016,0.0010000000000000009
+synth1,synth(1%),synthetic,10,csSoftMCC,cs-SoftMCC,1.0,10.0,0.09090909090909091,hgb_d6,0.012,0.012,0.0
+synth1,synth(1%),synthetic,10,piMCC,pi-MCC,1.0,10.0,0.09090909090909091,hgb_d6,0.012,0.012,0.0
+synth1,synth(1%),synthetic,10,SoftMCC,SoftMCC,1.0,10.0,0.09090909090909091,hgb_d6,0.012,0.012,0.0
+synth1,synth(1%),synthetic,10,MCC_05,MCC@0.5,1.0,10.0,0.09090909090909091,logreg_C0.1,-0.006,0.012,0.018000000000000002
+synth1,synth(1%),synthetic,10,F1_05,F1@0.5,1.0,10.0,0.09090909090909091,logreg_C0.1,-0.006,0.012,0.018000000000000002
+synth1,synth(1%),synthetic,10,AUROC,AUROC,1.0,10.0,0.09090909090909091,logreg_C0.1,-0.006,0.012,0.018000000000000002
+synth1,synth(1%),synthetic,10,AUPRC,AUPRC,1.0,10.0,0.09090909090909091,hgb_d6,0.012,0.012,0.0
+synth1,synth(1%),synthetic,10,Brier_neg,Brier,1.0,10.0,0.09090909090909091,hgb_d6,0.012,0.012,0.0
+synth1,synth(1%),synthetic,10,HardCostMCC_05,hard weighted MCC@0.5,1.0,10.0,0.09090909090909091,logreg_C0.1,-0.006,0.012,0.018000000000000002
+synth1,synth(1%),synthetic,10,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,10.0,0.09090909090909091,logreg_C0.1,-0.006,0.012,0.018000000000000002
+synth1,synth(1%),synthetic,10,CostNB,validation cost-net-benefit selector,1.0,10.0,0.09090909090909091,hgb_d6,0.012,0.012,0.0
+synth1,synth(1%),synthetic,10,OptNB,threshold-optimized validation net-benefit selector,1.0,10.0,0.09090909090909091,logreg_C0.1,-0.006,0.012,0.018000000000000002
+synth1,synth(1%),synthetic,11,csSoftMCC,cs-SoftMCC,1.0,10.0,0.09090909090909091,hgb_d3,0.008,0.031,0.023
+synth1,synth(1%),synthetic,11,piMCC,pi-MCC,1.0,10.0,0.09090909090909091,hgb_d3,0.008,0.031,0.023
+synth1,synth(1%),synthetic,11,SoftMCC,SoftMCC,1.0,10.0,0.09090909090909091,hgb_d3,0.008,0.031,0.023
+synth1,synth(1%),synthetic,11,MCC_05,MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d3,0.008,0.031,0.023
+synth1,synth(1%),synthetic,11,F1_05,F1@0.5,1.0,10.0,0.09090909090909091,hgb_d3,0.008,0.031,0.023
+synth1,synth(1%),synthetic,11,AUROC,AUROC,1.0,10.0,0.09090909090909091,hgb_d6,0.031,0.031,0.0
+synth1,synth(1%),synthetic,11,AUPRC,AUPRC,1.0,10.0,0.09090909090909091,hgb_d3,0.008,0.031,0.023
+synth1,synth(1%),synthetic,11,Brier_neg,Brier,1.0,10.0,0.09090909090909091,hgb_d3,0.008,0.031,0.023
+synth1,synth(1%),synthetic,11,HardCostMCC_05,hard weighted MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d3,0.008,0.031,0.023
+synth1,synth(1%),synthetic,11,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d3,0.008,0.031,0.023
+synth1,synth(1%),synthetic,11,CostNB,validation cost-net-benefit selector,1.0,10.0,0.09090909090909091,hgb_d3,0.008,0.031,0.023
+synth1,synth(1%),synthetic,11,OptNB,threshold-optimized validation net-benefit selector,1.0,10.0,0.09090909090909091,hgb_d6,0.031,0.031,0.0
+cc10,creditcard(1%),creditcard,0,csSoftMCC,cs-SoftMCC,1.0,10.0,0.09090909090909091,hgb_d6,0.07609756097560975,0.07609756097560975,0.0
+cc10,creditcard(1%),creditcard,0,piMCC,pi-MCC,1.0,10.0,0.09090909090909091,hgb_d6,0.07609756097560975,0.07609756097560975,0.0
+cc10,creditcard(1%),creditcard,0,SoftMCC,SoftMCC,1.0,10.0,0.09090909090909091,hgb_d6,0.07609756097560975,0.07609756097560975,0.0
+cc10,creditcard(1%),creditcard,0,MCC_05,MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d6,0.07609756097560975,0.07609756097560975,0.0
+cc10,creditcard(1%),creditcard,0,F1_05,F1@0.5,1.0,10.0,0.09090909090909091,hgb_d6,0.07609756097560975,0.07609756097560975,0.0
+cc10,creditcard(1%),creditcard,0,AUROC,AUROC,1.0,10.0,0.09090909090909091,logreg_C10.0,0.07422764227642277,0.07609756097560975,0.0018699186991869843
+cc10,creditcard(1%),creditcard,0,AUPRC,AUPRC,1.0,10.0,0.09090909090909091,hgb_d3,0.07544715447154472,0.07609756097560975,0.000650406504065032
+cc10,creditcard(1%),creditcard,0,Brier_neg,Brier,1.0,10.0,0.09090909090909091,hgb_d6,0.07609756097560975,0.07609756097560975,0.0
+cc10,creditcard(1%),creditcard,0,HardCostMCC_05,hard weighted MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d6,0.07609756097560975,0.07609756097560975,0.0
+cc10,creditcard(1%),creditcard,0,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d6,0.07609756097560975,0.07609756097560975,0.0
+cc10,creditcard(1%),creditcard,0,CostNB,validation cost-net-benefit selector,1.0,10.0,0.09090909090909091,logreg_C10.0,0.07422764227642277,0.07609756097560975,0.0018699186991869843
+cc10,creditcard(1%),creditcard,0,OptNB,threshold-optimized validation net-benefit selector,1.0,10.0,0.09090909090909091,hgb_d3,0.07544715447154472,0.07609756097560975,0.000650406504065032
+cc10,creditcard(1%),creditcard,1,csSoftMCC,cs-SoftMCC,1.0,10.0,0.09090909090909091,hgb_d6,0.0851219512195122,0.0851219512195122,0.0
+cc10,creditcard(1%),creditcard,1,piMCC,pi-MCC,1.0,10.0,0.09090909090909091,logreg_C10.0,0.08455284552845528,0.0851219512195122,0.0005691056910569203
+cc10,creditcard(1%),creditcard,1,SoftMCC,SoftMCC,1.0,10.0,0.09090909090909091,hgb_d6,0.0851219512195122,0.0851219512195122,0.0
+cc10,creditcard(1%),creditcard,1,MCC_05,MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d3,0.08504065040650406,0.0851219512195122,8.13008130081394e-05
+cc10,creditcard(1%),creditcard,1,F1_05,F1@0.5,1.0,10.0,0.09090909090909091,hgb_d3,0.08504065040650406,0.0851219512195122,8.13008130081394e-05
+cc10,creditcard(1%),creditcard,1,AUROC,AUROC,1.0,10.0,0.09090909090909091,hgb_d3,0.08504065040650406,0.0851219512195122,8.13008130081394e-05
+cc10,creditcard(1%),creditcard,1,AUPRC,AUPRC,1.0,10.0,0.09090909090909091,hgb_d3,0.08504065040650406,0.0851219512195122,8.13008130081394e-05
+cc10,creditcard(1%),creditcard,1,Brier_neg,Brier,1.0,10.0,0.09090909090909091,hgb_d3,0.08504065040650406,0.0851219512195122,8.13008130081394e-05
+cc10,creditcard(1%),creditcard,1,HardCostMCC_05,hard weighted MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d3,0.08504065040650406,0.0851219512195122,8.13008130081394e-05
+cc10,creditcard(1%),creditcard,1,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d3,0.08504065040650406,0.0851219512195122,8.13008130081394e-05
+cc10,creditcard(1%),creditcard,1,CostNB,validation cost-net-benefit selector,1.0,10.0,0.09090909090909091,logreg_C1.0,0.08333333333333333,0.0851219512195122,0.0017886178861788726
+cc10,creditcard(1%),creditcard,1,OptNB,threshold-optimized validation net-benefit selector,1.0,10.0,0.09090909090909091,logreg_C1.0,0.08333333333333333,0.0851219512195122,0.0017886178861788726
+cc10,creditcard(1%),creditcard,2,csSoftMCC,cs-SoftMCC,1.0,10.0,0.09090909090909091,hgb_d6,0.0816260162601626,0.0816260162601626,0.0
+cc10,creditcard(1%),creditcard,2,piMCC,pi-MCC,1.0,10.0,0.09090909090909091,hgb_d6,0.0816260162601626,0.0816260162601626,0.0
+cc10,creditcard(1%),creditcard,2,SoftMCC,SoftMCC,1.0,10.0,0.09090909090909091,hgb_d6,0.0816260162601626,0.0816260162601626,0.0
+cc10,creditcard(1%),creditcard,2,MCC_05,MCC@0.5,1.0,10.0,0.09090909090909091,logreg_C10.0,0.07926829268292683,0.0816260162601626,0.002357723577235765
+cc10,creditcard(1%),creditcard,2,F1_05,F1@0.5,1.0,10.0,0.09090909090909091,logreg_C10.0,0.07926829268292683,0.0816260162601626,0.002357723577235765
+cc10,creditcard(1%),creditcard,2,AUROC,AUROC,1.0,10.0,0.09090909090909091,logreg_C10.0,0.07926829268292683,0.0816260162601626,0.002357723577235765
+cc10,creditcard(1%),creditcard,2,AUPRC,AUPRC,1.0,10.0,0.09090909090909091,hgb_d6,0.0816260162601626,0.0816260162601626,0.0
+cc10,creditcard(1%),creditcard,2,Brier_neg,Brier,1.0,10.0,0.09090909090909091,hgb_d6,0.0816260162601626,0.0816260162601626,0.0
+cc10,creditcard(1%),creditcard,2,HardCostMCC_05,hard weighted MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d3,0.08097560975609756,0.0816260162601626,0.000650406504065032
+cc10,creditcard(1%),creditcard,2,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d3,0.08097560975609756,0.0816260162601626,0.000650406504065032
+cc10,creditcard(1%),creditcard,2,CostNB,validation cost-net-benefit selector,1.0,10.0,0.09090909090909091,hgb_d3,0.08097560975609756,0.0816260162601626,0.000650406504065032
+cc10,creditcard(1%),creditcard,2,OptNB,threshold-optimized validation net-benefit selector,1.0,10.0,0.09090909090909091,hgb_d3,0.08097560975609756,0.0816260162601626,0.000650406504065032
+cc10,creditcard(1%),creditcard,3,csSoftMCC,cs-SoftMCC,1.0,10.0,0.09090909090909091,hgb_d6,0.08504065040650406,0.08617886178861789,0.0011382113821138268
+cc10,creditcard(1%),creditcard,3,piMCC,pi-MCC,1.0,10.0,0.09090909090909091,hgb_d6,0.08504065040650406,0.08617886178861789,0.0011382113821138268
+cc10,creditcard(1%),creditcard,3,SoftMCC,SoftMCC,1.0,10.0,0.09090909090909091,hgb_d6,0.08504065040650406,0.08617886178861789,0.0011382113821138268
+cc10,creditcard(1%),creditcard,3,MCC_05,MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d6,0.08504065040650406,0.08617886178861789,0.0011382113821138268
+cc10,creditcard(1%),creditcard,3,F1_05,F1@0.5,1.0,10.0,0.09090909090909091,hgb_d6,0.08504065040650406,0.08617886178861789,0.0011382113821138268
+cc10,creditcard(1%),creditcard,3,AUROC,AUROC,1.0,10.0,0.09090909090909091,logreg_C0.1,0.08333333333333333,0.08617886178861789,0.00284552845528456
+cc10,creditcard(1%),creditcard,3,AUPRC,AUPRC,1.0,10.0,0.09090909090909091,hgb_d3,0.08617886178861789,0.08617886178861789,0.0
+cc10,creditcard(1%),creditcard,3,Brier_neg,Brier,1.0,10.0,0.09090909090909091,hgb_d6,0.08504065040650406,0.08617886178861789,0.0011382113821138268
+cc10,creditcard(1%),creditcard,3,HardCostMCC_05,hard weighted MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d6,0.08504065040650406,0.08617886178861789,0.0011382113821138268
+cc10,creditcard(1%),creditcard,3,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d6,0.08504065040650406,0.08617886178861789,0.0011382113821138268
+cc10,creditcard(1%),creditcard,3,CostNB,validation cost-net-benefit selector,1.0,10.0,0.09090909090909091,hgb_d3,0.08617886178861789,0.08617886178861789,0.0
+cc10,creditcard(1%),creditcard,3,OptNB,threshold-optimized validation net-benefit selector,1.0,10.0,0.09090909090909091,logreg_C10.0,0.08439024390243903,0.08617886178861789,0.0017886178861788588
+cc10,creditcard(1%),creditcard,4,csSoftMCC,cs-SoftMCC,1.0,10.0,0.09090909090909091,hgb_d3,0.08560975609756098,0.08577235772357723,0.00016260162601625106
+cc10,creditcard(1%),creditcard,4,piMCC,pi-MCC,1.0,10.0,0.09090909090909091,hgb_d3,0.08560975609756098,0.08577235772357723,0.00016260162601625106
+cc10,creditcard(1%),creditcard,4,SoftMCC,SoftMCC,1.0,10.0,0.09090909090909091,hgb_d3,0.08560975609756098,0.08577235772357723,0.00016260162601625106
+cc10,creditcard(1%),creditcard,4,MCC_05,MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d6,0.08577235772357723,0.08577235772357723,0.0
+cc10,creditcard(1%),creditcard,4,F1_05,F1@0.5,1.0,10.0,0.09090909090909091,hgb_d6,0.08577235772357723,0.08577235772357723,0.0
+cc10,creditcard(1%),creditcard,4,AUROC,AUROC,1.0,10.0,0.09090909090909091,hgb_d3,0.08560975609756098,0.08577235772357723,0.00016260162601625106
+cc10,creditcard(1%),creditcard,4,AUPRC,AUPRC,1.0,10.0,0.09090909090909091,logreg_C0.1,0.08577235772357723,0.08577235772357723,0.0
+cc10,creditcard(1%),creditcard,4,Brier_neg,Brier,1.0,10.0,0.09090909090909091,hgb_d3,0.08560975609756098,0.08577235772357723,0.00016260162601625106
+cc10,creditcard(1%),creditcard,4,HardCostMCC_05,hard weighted MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d6,0.08577235772357723,0.08577235772357723,0.0
+cc10,creditcard(1%),creditcard,4,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d6,0.08577235772357723,0.08577235772357723,0.0
+cc10,creditcard(1%),creditcard,4,CostNB,validation cost-net-benefit selector,1.0,10.0,0.09090909090909091,hgb_d3,0.08560975609756098,0.08577235772357723,0.00016260162601625106
+cc10,creditcard(1%),creditcard,4,OptNB,threshold-optimized validation net-benefit selector,1.0,10.0,0.09090909090909091,logreg_C10.0,0.08317073170731708,0.08577235772357723,0.0026016260162601557
+cc10,creditcard(1%),creditcard,5,csSoftMCC,cs-SoftMCC,1.0,10.0,0.09090909090909091,hgb_d6,0.07959349593495935,0.08024390243902439,0.0006504065040650459
+cc10,creditcard(1%),creditcard,5,piMCC,pi-MCC,1.0,10.0,0.09090909090909091,hgb_d6,0.07959349593495935,0.08024390243902439,0.0006504065040650459
+cc10,creditcard(1%),creditcard,5,SoftMCC,SoftMCC,1.0,10.0,0.09090909090909091,hgb_d6,0.07959349593495935,0.08024390243902439,0.0006504065040650459
+cc10,creditcard(1%),creditcard,5,MCC_05,MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d6,0.07959349593495935,0.08024390243902439,0.0006504065040650459
+cc10,creditcard(1%),creditcard,5,F1_05,F1@0.5,1.0,10.0,0.09090909090909091,hgb_d6,0.07959349593495935,0.08024390243902439,0.0006504065040650459
+cc10,creditcard(1%),creditcard,5,AUROC,AUROC,1.0,10.0,0.09090909090909091,hgb_d3,0.0794308943089431,0.08024390243902439,0.0008130081300812969
+cc10,creditcard(1%),creditcard,5,AUPRC,AUPRC,1.0,10.0,0.09090909090909091,hgb_d6,0.07959349593495935,0.08024390243902439,0.0006504065040650459
+cc10,creditcard(1%),creditcard,5,Brier_neg,Brier,1.0,10.0,0.09090909090909091,hgb_d6,0.07959349593495935,0.08024390243902439,0.0006504065040650459
+cc10,creditcard(1%),creditcard,5,HardCostMCC_05,hard weighted MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d3,0.0794308943089431,0.08024390243902439,0.0008130081300812969
+cc10,creditcard(1%),creditcard,5,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d3,0.0794308943089431,0.08024390243902439,0.0008130081300812969
+cc10,creditcard(1%),creditcard,5,CostNB,validation cost-net-benefit selector,1.0,10.0,0.09090909090909091,hgb_d3,0.0794308943089431,0.08024390243902439,0.0008130081300812969
+cc10,creditcard(1%),creditcard,5,OptNB,threshold-optimized validation net-benefit selector,1.0,10.0,0.09090909090909091,logreg_C1.0,0.08024390243902439,0.08024390243902439,0.0
+cc10,creditcard(1%),creditcard,6,csSoftMCC,cs-SoftMCC,1.0,10.0,0.09090909090909091,hgb_d3,0.08,0.0816260162601626,0.0016260162601625938
+cc10,creditcard(1%),creditcard,6,piMCC,pi-MCC,1.0,10.0,0.09090909090909091,hgb_d3,0.08,0.0816260162601626,0.0016260162601625938
+cc10,creditcard(1%),creditcard,6,SoftMCC,SoftMCC,1.0,10.0,0.09090909090909091,hgb_d6,0.0816260162601626,0.0816260162601626,0.0
+cc10,creditcard(1%),creditcard,6,MCC_05,MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d3,0.08,0.0816260162601626,0.0016260162601625938
+cc10,creditcard(1%),creditcard,6,F1_05,F1@0.5,1.0,10.0,0.09090909090909091,hgb_d3,0.08,0.0816260162601626,0.0016260162601625938
+cc10,creditcard(1%),creditcard,6,AUROC,AUROC,1.0,10.0,0.09090909090909091,hgb_d3,0.08,0.0816260162601626,0.0016260162601625938
+cc10,creditcard(1%),creditcard,6,AUPRC,AUPRC,1.0,10.0,0.09090909090909091,logreg_C1.0,0.07926829268292683,0.0816260162601626,0.002357723577235765
+cc10,creditcard(1%),creditcard,6,Brier_neg,Brier,1.0,10.0,0.09090909090909091,hgb_d6,0.0816260162601626,0.0816260162601626,0.0
+cc10,creditcard(1%),creditcard,6,HardCostMCC_05,hard weighted MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d3,0.08,0.0816260162601626,0.0016260162601625938
+cc10,creditcard(1%),creditcard,6,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d3,0.08,0.0816260162601626,0.0016260162601625938
+cc10,creditcard(1%),creditcard,6,CostNB,validation cost-net-benefit selector,1.0,10.0,0.09090909090909091,hgb_d3,0.08,0.0816260162601626,0.0016260162601625938
+cc10,creditcard(1%),creditcard,6,OptNB,threshold-optimized validation net-benefit selector,1.0,10.0,0.09090909090909091,hgb_d3,0.08,0.0816260162601626,0.0016260162601625938
+cc10,creditcard(1%),creditcard,7,csSoftMCC,cs-SoftMCC,1.0,10.0,0.09090909090909091,hgb_d6,0.08178861788617886,0.08227642276422764,0.0004878048780487809
+cc10,creditcard(1%),creditcard,7,piMCC,pi-MCC,1.0,10.0,0.09090909090909091,hgb_d6,0.08178861788617886,0.08227642276422764,0.0004878048780487809
+cc10,creditcard(1%),creditcard,7,SoftMCC,SoftMCC,1.0,10.0,0.09090909090909091,hgb_d6,0.08178861788617886,0.08227642276422764,0.0004878048780487809
+cc10,creditcard(1%),creditcard,7,MCC_05,MCC@0.5,1.0,10.0,0.09090909090909091,logreg_C1.0,0.0813821138211382,0.08227642276422764,0.0008943089430894363
+cc10,creditcard(1%),creditcard,7,F1_05,F1@0.5,1.0,10.0,0.09090909090909091,logreg_C1.0,0.0813821138211382,0.08227642276422764,0.0008943089430894363
+cc10,creditcard(1%),creditcard,7,AUROC,AUROC,1.0,10.0,0.09090909090909091,hgb_d3,0.08154471544715447,0.08227642276422764,0.0007317073170731714
+cc10,creditcard(1%),creditcard,7,AUPRC,AUPRC,1.0,10.0,0.09090909090909091,hgb_d6,0.08178861788617886,0.08227642276422764,0.0004878048780487809
+cc10,creditcard(1%),creditcard,7,Brier_neg,Brier,1.0,10.0,0.09090909090909091,hgb_d3,0.08154471544715447,0.08227642276422764,0.0007317073170731714
+cc10,creditcard(1%),creditcard,7,HardCostMCC_05,hard weighted MCC@0.5,1.0,10.0,0.09090909090909091,logreg_C1.0,0.0813821138211382,0.08227642276422764,0.0008943089430894363
+cc10,creditcard(1%),creditcard,7,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,10.0,0.09090909090909091,logreg_C1.0,0.0813821138211382,0.08227642276422764,0.0008943089430894363
+cc10,creditcard(1%),creditcard,7,CostNB,validation cost-net-benefit selector,1.0,10.0,0.09090909090909091,hgb_d3,0.08154471544715447,0.08227642276422764,0.0007317073170731714
+cc10,creditcard(1%),creditcard,7,OptNB,threshold-optimized validation net-benefit selector,1.0,10.0,0.09090909090909091,logreg_C0.1,0.08227642276422764,0.08227642276422764,0.0
+cc10,creditcard(1%),creditcard,8,csSoftMCC,cs-SoftMCC,1.0,10.0,0.09090909090909091,hgb_d6,0.08317073170731708,0.08317073170731708,0.0
+cc10,creditcard(1%),creditcard,8,piMCC,pi-MCC,1.0,10.0,0.09090909090909091,hgb_d6,0.08317073170731708,0.08317073170731708,0.0
+cc10,creditcard(1%),creditcard,8,SoftMCC,SoftMCC,1.0,10.0,0.09090909090909091,hgb_d6,0.08317073170731708,0.08317073170731708,0.0
+cc10,creditcard(1%),creditcard,8,MCC_05,MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d6,0.08317073170731708,0.08317073170731708,0.0
+cc10,creditcard(1%),creditcard,8,F1_05,F1@0.5,1.0,10.0,0.09090909090909091,hgb_d6,0.08317073170731708,0.08317073170731708,0.0
+cc10,creditcard(1%),creditcard,8,AUROC,AUROC,1.0,10.0,0.09090909090909091,logreg_C0.1,0.08154471544715447,0.08317073170731708,0.0016260162601626077
+cc10,creditcard(1%),creditcard,8,AUPRC,AUPRC,1.0,10.0,0.09090909090909091,hgb_d6,0.08317073170731708,0.08317073170731708,0.0
+cc10,creditcard(1%),creditcard,8,Brier_neg,Brier,1.0,10.0,0.09090909090909091,hgb_d6,0.08317073170731708,0.08317073170731708,0.0
+cc10,creditcard(1%),creditcard,8,HardCostMCC_05,hard weighted MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d3,0.0826829268292683,0.08317073170731708,0.0004878048780487809
+cc10,creditcard(1%),creditcard,8,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d3,0.0826829268292683,0.08317073170731708,0.0004878048780487809
+cc10,creditcard(1%),creditcard,8,CostNB,validation cost-net-benefit selector,1.0,10.0,0.09090909090909091,hgb_d6,0.08317073170731708,0.08317073170731708,0.0
+cc10,creditcard(1%),creditcard,8,OptNB,threshold-optimized validation net-benefit selector,1.0,10.0,0.09090909090909091,logreg_C1.0,0.08105691056910569,0.08317073170731708,0.0021138211382113886
+cc10,creditcard(1%),creditcard,9,csSoftMCC,cs-SoftMCC,1.0,10.0,0.09090909090909091,hgb_d6,0.08260162601626016,0.08260162601626016,0.0
+cc10,creditcard(1%),creditcard,9,piMCC,pi-MCC,1.0,10.0,0.09090909090909091,hgb_d3,0.08186991869918699,0.08260162601626016,0.0007317073170731714
+cc10,creditcard(1%),creditcard,9,SoftMCC,SoftMCC,1.0,10.0,0.09090909090909091,hgb_d6,0.08260162601626016,0.08260162601626016,0.0
+cc10,creditcard(1%),creditcard,9,MCC_05,MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d6,0.08260162601626016,0.08260162601626016,0.0
+cc10,creditcard(1%),creditcard,9,F1_05,F1@0.5,1.0,10.0,0.09090909090909091,hgb_d6,0.08260162601626016,0.08260162601626016,0.0
+cc10,creditcard(1%),creditcard,9,AUROC,AUROC,1.0,10.0,0.09090909090909091,logreg_C0.1,0.08065040650406505,0.08260162601626016,0.0019512195121951098
+cc10,creditcard(1%),creditcard,9,AUPRC,AUPRC,1.0,10.0,0.09090909090909091,logreg_C10.0,0.08219512195121952,0.08260162601626016,0.0004065040650406415
+cc10,creditcard(1%),creditcard,9,Brier_neg,Brier,1.0,10.0,0.09090909090909091,hgb_d6,0.08260162601626016,0.08260162601626016,0.0
+cc10,creditcard(1%),creditcard,9,HardCostMCC_05,hard weighted MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d6,0.08260162601626016,0.08260162601626016,0.0
+cc10,creditcard(1%),creditcard,9,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d6,0.08260162601626016,0.08260162601626016,0.0
+cc10,creditcard(1%),creditcard,9,CostNB,validation cost-net-benefit selector,1.0,10.0,0.09090909090909091,logreg_C0.1,0.08065040650406505,0.08260162601626016,0.0019512195121951098
+cc10,creditcard(1%),creditcard,9,OptNB,threshold-optimized validation net-benefit selector,1.0,10.0,0.09090909090909091,logreg_C10.0,0.08219512195121952,0.08260162601626016,0.0004065040650406415
+cc10,creditcard(1%),creditcard,10,csSoftMCC,cs-SoftMCC,1.0,10.0,0.09090909090909091,hgb_d6,0.08585365853658537,0.08585365853658537,0.0
+cc10,creditcard(1%),creditcard,10,piMCC,pi-MCC,1.0,10.0,0.09090909090909091,hgb_d6,0.08585365853658537,0.08585365853658537,0.0
+cc10,creditcard(1%),creditcard,10,SoftMCC,SoftMCC,1.0,10.0,0.09090909090909091,hgb_d6,0.08585365853658537,0.08585365853658537,0.0
+cc10,creditcard(1%),creditcard,10,MCC_05,MCC@0.5,1.0,10.0,0.09090909090909091,logreg_C10.0,0.08544715447154472,0.08585365853658537,0.0004065040650406554
+cc10,creditcard(1%),creditcard,10,F1_05,F1@0.5,1.0,10.0,0.09090909090909091,logreg_C10.0,0.08544715447154472,0.08585365853658537,0.0004065040650406554
+cc10,creditcard(1%),creditcard,10,AUROC,AUROC,1.0,10.0,0.09090909090909091,hgb_d6,0.08585365853658537,0.08585365853658537,0.0
+cc10,creditcard(1%),creditcard,10,AUPRC,AUPRC,1.0,10.0,0.09090909090909091,hgb_d6,0.08585365853658537,0.08585365853658537,0.0
+cc10,creditcard(1%),creditcard,10,Brier_neg,Brier,1.0,10.0,0.09090909090909091,hgb_d6,0.08585365853658537,0.08585365853658537,0.0
+cc10,creditcard(1%),creditcard,10,HardCostMCC_05,hard weighted MCC@0.5,1.0,10.0,0.09090909090909091,logreg_C10.0,0.08544715447154472,0.08585365853658537,0.0004065040650406554
+cc10,creditcard(1%),creditcard,10,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,10.0,0.09090909090909091,logreg_C10.0,0.08544715447154472,0.08585365853658537,0.0004065040650406554
+cc10,creditcard(1%),creditcard,10,CostNB,validation cost-net-benefit selector,1.0,10.0,0.09090909090909091,hgb_d6,0.08585365853658537,0.08585365853658537,0.0
+cc10,creditcard(1%),creditcard,10,OptNB,threshold-optimized validation net-benefit selector,1.0,10.0,0.09090909090909091,hgb_d6,0.08585365853658537,0.08585365853658537,0.0
+cc10,creditcard(1%),creditcard,11,csSoftMCC,cs-SoftMCC,1.0,10.0,0.09090909090909091,hgb_d6,0.08235772357723577,0.08284552845528455,0.0004878048780487809
+cc10,creditcard(1%),creditcard,11,piMCC,pi-MCC,1.0,10.0,0.09090909090909091,hgb_d6,0.08235772357723577,0.08284552845528455,0.0004878048780487809
+cc10,creditcard(1%),creditcard,11,SoftMCC,SoftMCC,1.0,10.0,0.09090909090909091,hgb_d6,0.08235772357723577,0.08284552845528455,0.0004878048780487809
+cc10,creditcard(1%),creditcard,11,MCC_05,MCC@0.5,1.0,10.0,0.09090909090909091,logreg_C1.0,0.0794308943089431,0.08284552845528455,0.0034146341463414526
+cc10,creditcard(1%),creditcard,11,F1_05,F1@0.5,1.0,10.0,0.09090909090909091,logreg_C1.0,0.0794308943089431,0.08284552845528455,0.0034146341463414526
+cc10,creditcard(1%),creditcard,11,AUROC,AUROC,1.0,10.0,0.09090909090909091,hgb_d3,0.08284552845528455,0.08284552845528455,0.0
+cc10,creditcard(1%),creditcard,11,AUPRC,AUPRC,1.0,10.0,0.09090909090909091,hgb_d3,0.08284552845528455,0.08284552845528455,0.0
+cc10,creditcard(1%),creditcard,11,Brier_neg,Brier,1.0,10.0,0.09090909090909091,hgb_d6,0.08235772357723577,0.08284552845528455,0.0004878048780487809
+cc10,creditcard(1%),creditcard,11,HardCostMCC_05,hard weighted MCC@0.5,1.0,10.0,0.09090909090909091,logreg_C1.0,0.0794308943089431,0.08284552845528455,0.0034146341463414526
+cc10,creditcard(1%),creditcard,11,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,10.0,0.09090909090909091,logreg_C1.0,0.0794308943089431,0.08284552845528455,0.0034146341463414526
+cc10,creditcard(1%),creditcard,11,CostNB,validation cost-net-benefit selector,1.0,10.0,0.09090909090909091,hgb_d6,0.08235772357723577,0.08284552845528455,0.0004878048780487809
+cc10,creditcard(1%),creditcard,11,OptNB,threshold-optimized validation net-benefit selector,1.0,10.0,0.09090909090909091,logreg_C10.0,0.07886178861788617,0.08284552845528455,0.003983739837398373
+cc5,creditcard(0.5%),creditcard,0,csSoftMCC,cs-SoftMCC,1.0,10.0,0.09090909090909091,logreg_C10.0,0.0408130081300813,0.0408130081300813,0.0
+cc5,creditcard(0.5%),creditcard,0,piMCC,pi-MCC,1.0,10.0,0.09090909090909091,logreg_C10.0,0.0408130081300813,0.0408130081300813,0.0
+cc5,creditcard(0.5%),creditcard,0,SoftMCC,SoftMCC,1.0,10.0,0.09090909090909091,logreg_C10.0,0.0408130081300813,0.0408130081300813,0.0
+cc5,creditcard(0.5%),creditcard,0,MCC_05,MCC@0.5,1.0,10.0,0.09090909090909091,logreg_C0.1,0.0406910569105691,0.0408130081300813,0.00012195121951219523
+cc5,creditcard(0.5%),creditcard,0,F1_05,F1@0.5,1.0,10.0,0.09090909090909091,logreg_C0.1,0.0406910569105691,0.0408130081300813,0.00012195121951219523
+cc5,creditcard(0.5%),creditcard,0,AUROC,AUROC,1.0,10.0,0.09090909090909091,logreg_C0.1,0.0406910569105691,0.0408130081300813,0.00012195121951219523
+cc5,creditcard(0.5%),creditcard,0,AUPRC,AUPRC,1.0,10.0,0.09090909090909091,hgb_d6,0.04024390243902439,0.0408130081300813,0.0005691056910569064
+cc5,creditcard(0.5%),creditcard,0,Brier_neg,Brier,1.0,10.0,0.09090909090909091,logreg_C10.0,0.0408130081300813,0.0408130081300813,0.0
+cc5,creditcard(0.5%),creditcard,0,HardCostMCC_05,hard weighted MCC@0.5,1.0,10.0,0.09090909090909091,logreg_C0.1,0.0406910569105691,0.0408130081300813,0.00012195121951219523
+cc5,creditcard(0.5%),creditcard,0,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,10.0,0.09090909090909091,logreg_C0.1,0.0406910569105691,0.0408130081300813,0.00012195121951219523
+cc5,creditcard(0.5%),creditcard,0,CostNB,validation cost-net-benefit selector,1.0,10.0,0.09090909090909091,hgb_d6,0.04024390243902439,0.0408130081300813,0.0005691056910569064
+cc5,creditcard(0.5%),creditcard,0,OptNB,threshold-optimized validation net-benefit selector,1.0,10.0,0.09090909090909091,logreg_C1.0,0.04073170731707317,0.0408130081300813,8.130081300812553e-05
+cc5,creditcard(0.5%),creditcard,1,csSoftMCC,cs-SoftMCC,1.0,10.0,0.09090909090909091,logreg_C10.0,0.040772357723577235,0.04093495934959349,0.000162601626016258
+cc5,creditcard(0.5%),creditcard,1,piMCC,pi-MCC,1.0,10.0,0.09090909090909091,logreg_C0.1,0.04,0.04093495934959349,0.0009349593495934921
+cc5,creditcard(0.5%),creditcard,1,SoftMCC,SoftMCC,1.0,10.0,0.09090909090909091,logreg_C10.0,0.040772357723577235,0.04093495934959349,0.000162601626016258
+cc5,creditcard(0.5%),creditcard,1,MCC_05,MCC@0.5,1.0,10.0,0.09090909090909091,logreg_C10.0,0.040772357723577235,0.04093495934959349,0.000162601626016258
+cc5,creditcard(0.5%),creditcard,1,F1_05,F1@0.5,1.0,10.0,0.09090909090909091,logreg_C10.0,0.040772357723577235,0.04093495934959349,0.000162601626016258
+cc5,creditcard(0.5%),creditcard,1,AUROC,AUROC,1.0,10.0,0.09090909090909091,logreg_C0.1,0.04,0.04093495934959349,0.0009349593495934921
+cc5,creditcard(0.5%),creditcard,1,AUPRC,AUPRC,1.0,10.0,0.09090909090909091,logreg_C0.1,0.04,0.04093495934959349,0.0009349593495934921
+cc5,creditcard(0.5%),creditcard,1,Brier_neg,Brier,1.0,10.0,0.09090909090909091,logreg_C0.1,0.04,0.04093495934959349,0.0009349593495934921
+cc5,creditcard(0.5%),creditcard,1,HardCostMCC_05,hard weighted MCC@0.5,1.0,10.0,0.09090909090909091,logreg_C10.0,0.040772357723577235,0.04093495934959349,0.000162601626016258
+cc5,creditcard(0.5%),creditcard,1,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,10.0,0.09090909090909091,logreg_C10.0,0.040772357723577235,0.04093495934959349,0.000162601626016258
+cc5,creditcard(0.5%),creditcard,1,CostNB,validation cost-net-benefit selector,1.0,10.0,0.09090909090909091,logreg_C1.0,0.04093495934959349,0.04093495934959349,0.0
+cc5,creditcard(0.5%),creditcard,1,OptNB,threshold-optimized validation net-benefit selector,1.0,10.0,0.09090909090909091,logreg_C10.0,0.040772357723577235,0.04093495934959349,0.000162601626016258
+cc5,creditcard(0.5%),creditcard,2,csSoftMCC,cs-SoftMCC,1.0,10.0,0.09090909090909091,logreg_C10.0,0.04121951219512195,0.04121951219512195,0.0
+cc5,creditcard(0.5%),creditcard,2,piMCC,pi-MCC,1.0,10.0,0.09090909090909091,logreg_C10.0,0.04121951219512195,0.04121951219512195,0.0
+cc5,creditcard(0.5%),creditcard,2,SoftMCC,SoftMCC,1.0,10.0,0.09090909090909091,logreg_C10.0,0.04121951219512195,0.04121951219512195,0.0
+cc5,creditcard(0.5%),creditcard,2,MCC_05,MCC@0.5,1.0,10.0,0.09090909090909091,logreg_C10.0,0.04121951219512195,0.04121951219512195,0.0
+cc5,creditcard(0.5%),creditcard,2,F1_05,F1@0.5,1.0,10.0,0.09090909090909091,logreg_C10.0,0.04121951219512195,0.04121951219512195,0.0
+cc5,creditcard(0.5%),creditcard,2,AUROC,AUROC,1.0,10.0,0.09090909090909091,hgb_d6,0.04020325203252033,0.04121951219512195,0.0010162601626016246
+cc5,creditcard(0.5%),creditcard,2,AUPRC,AUPRC,1.0,10.0,0.09090909090909091,hgb_d6,0.04020325203252033,0.04121951219512195,0.0010162601626016246
+cc5,creditcard(0.5%),creditcard,2,Brier_neg,Brier,1.0,10.0,0.09090909090909091,hgb_d3,0.04105691056910569,0.04121951219512195,0.00016260162601626493
+cc5,creditcard(0.5%),creditcard,2,HardCostMCC_05,hard weighted MCC@0.5,1.0,10.0,0.09090909090909091,logreg_C10.0,0.04121951219512195,0.04121951219512195,0.0
+cc5,creditcard(0.5%),creditcard,2,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,10.0,0.09090909090909091,logreg_C10.0,0.04121951219512195,0.04121951219512195,0.0
+cc5,creditcard(0.5%),creditcard,2,CostNB,validation cost-net-benefit selector,1.0,10.0,0.09090909090909091,logreg_C1.0,0.0406910569105691,0.04121951219512195,0.0005284552845528506
+cc5,creditcard(0.5%),creditcard,2,OptNB,threshold-optimized validation net-benefit selector,1.0,10.0,0.09090909090909091,logreg_C10.0,0.04121951219512195,0.04121951219512195,0.0
+cc5,creditcard(0.5%),creditcard,3,csSoftMCC,cs-SoftMCC,1.0,10.0,0.09090909090909091,logreg_C10.0,0.03930894308943089,0.03930894308943089,0.0
+cc5,creditcard(0.5%),creditcard,3,piMCC,pi-MCC,1.0,10.0,0.09090909090909091,logreg_C10.0,0.03930894308943089,0.03930894308943089,0.0
+cc5,creditcard(0.5%),creditcard,3,SoftMCC,SoftMCC,1.0,10.0,0.09090909090909091,logreg_C10.0,0.03930894308943089,0.03930894308943089,0.0
+cc5,creditcard(0.5%),creditcard,3,MCC_05,MCC@0.5,1.0,10.0,0.09090909090909091,logreg_C0.1,0.038943089430894307,0.03930894308943089,0.0003658536585365857
+cc5,creditcard(0.5%),creditcard,3,F1_05,F1@0.5,1.0,10.0,0.09090909090909091,logreg_C0.1,0.038943089430894307,0.03930894308943089,0.0003658536585365857
+cc5,creditcard(0.5%),creditcard,3,AUROC,AUROC,1.0,10.0,0.09090909090909091,logreg_C10.0,0.03930894308943089,0.03930894308943089,0.0
+cc5,creditcard(0.5%),creditcard,3,AUPRC,AUPRC,1.0,10.0,0.09090909090909091,hgb_d6,0.038699186991869916,0.03930894308943089,0.0006097560975609762
+cc5,creditcard(0.5%),creditcard,3,Brier_neg,Brier,1.0,10.0,0.09090909090909091,logreg_C10.0,0.03930894308943089,0.03930894308943089,0.0
+cc5,creditcard(0.5%),creditcard,3,HardCostMCC_05,hard weighted MCC@0.5,1.0,10.0,0.09090909090909091,logreg_C0.1,0.038943089430894307,0.03930894308943089,0.0003658536585365857
+cc5,creditcard(0.5%),creditcard,3,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,10.0,0.09090909090909091,logreg_C0.1,0.038943089430894307,0.03930894308943089,0.0003658536585365857
+cc5,creditcard(0.5%),creditcard,3,CostNB,validation cost-net-benefit selector,1.0,10.0,0.09090909090909091,hgb_d6,0.038699186991869916,0.03930894308943089,0.0006097560975609762
+cc5,creditcard(0.5%),creditcard,3,OptNB,threshold-optimized validation net-benefit selector,1.0,10.0,0.09090909090909091,hgb_d6,0.038699186991869916,0.03930894308943089,0.0006097560975609762
+cc5,creditcard(0.5%),creditcard,4,csSoftMCC,cs-SoftMCC,1.0,10.0,0.09090909090909091,logreg_C10.0,0.0390650406504065,0.03922764227642277,0.00016260162601626493
+cc5,creditcard(0.5%),creditcard,4,piMCC,pi-MCC,1.0,10.0,0.09090909090909091,logreg_C10.0,0.0390650406504065,0.03922764227642277,0.00016260162601626493
+cc5,creditcard(0.5%),creditcard,4,SoftMCC,SoftMCC,1.0,10.0,0.09090909090909091,logreg_C10.0,0.0390650406504065,0.03922764227642277,0.00016260162601626493
+cc5,creditcard(0.5%),creditcard,4,MCC_05,MCC@0.5,1.0,10.0,0.09090909090909091,logreg_C1.0,0.03922764227642277,0.03922764227642277,0.0
+cc5,creditcard(0.5%),creditcard,4,F1_05,F1@0.5,1.0,10.0,0.09090909090909091,logreg_C1.0,0.03922764227642277,0.03922764227642277,0.0
+cc5,creditcard(0.5%),creditcard,4,AUROC,AUROC,1.0,10.0,0.09090909090909091,logreg_C0.1,0.03902439024390244,0.03922764227642277,0.0002032520325203277
+cc5,creditcard(0.5%),creditcard,4,AUPRC,AUPRC,1.0,10.0,0.09090909090909091,logreg_C0.1,0.03902439024390244,0.03922764227642277,0.0002032520325203277
+cc5,creditcard(0.5%),creditcard,4,Brier_neg,Brier,1.0,10.0,0.09090909090909091,logreg_C10.0,0.0390650406504065,0.03922764227642277,0.00016260162601626493
+cc5,creditcard(0.5%),creditcard,4,HardCostMCC_05,hard weighted MCC@0.5,1.0,10.0,0.09090909090909091,logreg_C1.0,0.03922764227642277,0.03922764227642277,0.0
+cc5,creditcard(0.5%),creditcard,4,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,10.0,0.09090909090909091,logreg_C1.0,0.03922764227642277,0.03922764227642277,0.0
+cc5,creditcard(0.5%),creditcard,4,CostNB,validation cost-net-benefit selector,1.0,10.0,0.09090909090909091,logreg_C0.1,0.03902439024390244,0.03922764227642277,0.0002032520325203277
+cc5,creditcard(0.5%),creditcard,4,OptNB,threshold-optimized validation net-benefit selector,1.0,10.0,0.09090909090909091,logreg_C10.0,0.0390650406504065,0.03922764227642277,0.00016260162601626493
+cc5,creditcard(0.5%),creditcard,5,csSoftMCC,cs-SoftMCC,1.0,10.0,0.09090909090909091,logreg_C1.0,0.043048780487804875,0.043048780487804875,0.0
+cc5,creditcard(0.5%),creditcard,5,piMCC,pi-MCC,1.0,10.0,0.09090909090909091,logreg_C1.0,0.043048780487804875,0.043048780487804875,0.0
+cc5,creditcard(0.5%),creditcard,5,SoftMCC,SoftMCC,1.0,10.0,0.09090909090909091,logreg_C1.0,0.043048780487804875,0.043048780487804875,0.0
+cc5,creditcard(0.5%),creditcard,5,MCC_05,MCC@0.5,1.0,10.0,0.09090909090909091,logreg_C0.1,0.04300813008130081,0.043048780487804875,4.0650406504062764e-05
+cc5,creditcard(0.5%),creditcard,5,F1_05,F1@0.5,1.0,10.0,0.09090909090909091,logreg_C0.1,0.04300813008130081,0.043048780487804875,4.0650406504062764e-05
+cc5,creditcard(0.5%),creditcard,5,AUROC,AUROC,1.0,10.0,0.09090909090909091,logreg_C0.1,0.04300813008130081,0.043048780487804875,4.0650406504062764e-05
+cc5,creditcard(0.5%),creditcard,5,AUPRC,AUPRC,1.0,10.0,0.09090909090909091,logreg_C0.1,0.04300813008130081,0.043048780487804875,4.0650406504062764e-05
+cc5,creditcard(0.5%),creditcard,5,Brier_neg,Brier,1.0,10.0,0.09090909090909091,logreg_C1.0,0.043048780487804875,0.043048780487804875,0.0
+cc5,creditcard(0.5%),creditcard,5,HardCostMCC_05,hard weighted MCC@0.5,1.0,10.0,0.09090909090909091,logreg_C0.1,0.04300813008130081,0.043048780487804875,4.0650406504062764e-05
+cc5,creditcard(0.5%),creditcard,5,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,10.0,0.09090909090909091,logreg_C0.1,0.04300813008130081,0.043048780487804875,4.0650406504062764e-05
+cc5,creditcard(0.5%),creditcard,5,CostNB,validation cost-net-benefit selector,1.0,10.0,0.09090909090909091,logreg_C10.0,0.042845528455284554,0.043048780487804875,0.00020325203252032076
+cc5,creditcard(0.5%),creditcard,5,OptNB,threshold-optimized validation net-benefit selector,1.0,10.0,0.09090909090909091,logreg_C10.0,0.042845528455284554,0.043048780487804875,0.00020325203252032076
+cc5,creditcard(0.5%),creditcard,6,csSoftMCC,cs-SoftMCC,1.0,10.0,0.09090909090909091,logreg_C1.0,0.03955284552845528,0.03983739837398374,0.00028455284552846016
+cc5,creditcard(0.5%),creditcard,6,piMCC,pi-MCC,1.0,10.0,0.09090909090909091,logreg_C10.0,0.0390650406504065,0.03983739837398374,0.0007723577235772411
+cc5,creditcard(0.5%),creditcard,6,SoftMCC,SoftMCC,1.0,10.0,0.09090909090909091,logreg_C1.0,0.03955284552845528,0.03983739837398374,0.00028455284552846016
+cc5,creditcard(0.5%),creditcard,6,MCC_05,MCC@0.5,1.0,10.0,0.09090909090909091,logreg_C0.1,0.03983739837398374,0.03983739837398374,0.0
+cc5,creditcard(0.5%),creditcard,6,F1_05,F1@0.5,1.0,10.0,0.09090909090909091,logreg_C0.1,0.03983739837398374,0.03983739837398374,0.0
+cc5,creditcard(0.5%),creditcard,6,AUROC,AUROC,1.0,10.0,0.09090909090909091,logreg_C10.0,0.0390650406504065,0.03983739837398374,0.0007723577235772411
+cc5,creditcard(0.5%),creditcard,6,AUPRC,AUPRC,1.0,10.0,0.09090909090909091,logreg_C10.0,0.0390650406504065,0.03983739837398374,0.0007723577235772411
+cc5,creditcard(0.5%),creditcard,6,Brier_neg,Brier,1.0,10.0,0.09090909090909091,logreg_C0.1,0.03983739837398374,0.03983739837398374,0.0
+cc5,creditcard(0.5%),creditcard,6,HardCostMCC_05,hard weighted MCC@0.5,1.0,10.0,0.09090909090909091,logreg_C0.1,0.03983739837398374,0.03983739837398374,0.0
+cc5,creditcard(0.5%),creditcard,6,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,10.0,0.09090909090909091,logreg_C0.1,0.03983739837398374,0.03983739837398374,0.0
+cc5,creditcard(0.5%),creditcard,6,CostNB,validation cost-net-benefit selector,1.0,10.0,0.09090909090909091,logreg_C10.0,0.0390650406504065,0.03983739837398374,0.0007723577235772411
+cc5,creditcard(0.5%),creditcard,6,OptNB,threshold-optimized validation net-benefit selector,1.0,10.0,0.09090909090909091,logreg_C0.1,0.03983739837398374,0.03983739837398374,0.0
+cc5,creditcard(0.5%),creditcard,7,csSoftMCC,cs-SoftMCC,1.0,10.0,0.09090909090909091,logreg_C10.0,0.04065040650406504,0.04317073170731707,0.00252032520325203
+cc5,creditcard(0.5%),creditcard,7,piMCC,pi-MCC,1.0,10.0,0.09090909090909091,logreg_C10.0,0.04065040650406504,0.04317073170731707,0.00252032520325203
+cc5,creditcard(0.5%),creditcard,7,SoftMCC,SoftMCC,1.0,10.0,0.09090909090909091,logreg_C10.0,0.04065040650406504,0.04317073170731707,0.00252032520325203
+cc5,creditcard(0.5%),creditcard,7,MCC_05,MCC@0.5,1.0,10.0,0.09090909090909091,logreg_C10.0,0.04065040650406504,0.04317073170731707,0.00252032520325203
+cc5,creditcard(0.5%),creditcard,7,F1_05,F1@0.5,1.0,10.0,0.09090909090909091,logreg_C10.0,0.04065040650406504,0.04317073170731707,0.00252032520325203
+cc5,creditcard(0.5%),creditcard,7,AUROC,AUROC,1.0,10.0,0.09090909090909091,logreg_C0.1,0.04097560975609756,0.04317073170731707,0.002195121951219507
+cc5,creditcard(0.5%),creditcard,7,AUPRC,AUPRC,1.0,10.0,0.09090909090909091,hgb_d6,0.04317073170731707,0.04317073170731707,0.0
+cc5,creditcard(0.5%),creditcard,7,Brier_neg,Brier,1.0,10.0,0.09090909090909091,logreg_C10.0,0.04065040650406504,0.04317073170731707,0.00252032520325203
+cc5,creditcard(0.5%),creditcard,7,HardCostMCC_05,hard weighted MCC@0.5,1.0,10.0,0.09090909090909091,logreg_C10.0,0.04065040650406504,0.04317073170731707,0.00252032520325203
+cc5,creditcard(0.5%),creditcard,7,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,10.0,0.09090909090909091,logreg_C10.0,0.04065040650406504,0.04317073170731707,0.00252032520325203
+cc5,creditcard(0.5%),creditcard,7,CostNB,validation cost-net-benefit selector,1.0,10.0,0.09090909090909091,hgb_d6,0.04317073170731707,0.04317073170731707,0.0
+cc5,creditcard(0.5%),creditcard,7,OptNB,threshold-optimized validation net-benefit selector,1.0,10.0,0.09090909090909091,logreg_C0.1,0.04097560975609756,0.04317073170731707,0.002195121951219507
+cc5,creditcard(0.5%),creditcard,8,csSoftMCC,cs-SoftMCC,1.0,10.0,0.09090909090909091,logreg_C0.1,0.04199186991869919,0.04211382113821138,0.00012195121951219523
+cc5,creditcard(0.5%),creditcard,8,piMCC,pi-MCC,1.0,10.0,0.09090909090909091,logreg_C0.1,0.04199186991869919,0.04211382113821138,0.00012195121951219523
+cc5,creditcard(0.5%),creditcard,8,SoftMCC,SoftMCC,1.0,10.0,0.09090909090909091,logreg_C0.1,0.04199186991869919,0.04211382113821138,0.00012195121951219523
+cc5,creditcard(0.5%),creditcard,8,MCC_05,MCC@0.5,1.0,10.0,0.09090909090909091,logreg_C1.0,0.04211382113821138,0.04211382113821138,0.0
+cc5,creditcard(0.5%),creditcard,8,F1_05,F1@0.5,1.0,10.0,0.09090909090909091,logreg_C1.0,0.04211382113821138,0.04211382113821138,0.0
+cc5,creditcard(0.5%),creditcard,8,AUROC,AUROC,1.0,10.0,0.09090909090909091,logreg_C0.1,0.04199186991869919,0.04211382113821138,0.00012195121951219523
+cc5,creditcard(0.5%),creditcard,8,AUPRC,AUPRC,1.0,10.0,0.09090909090909091,logreg_C0.1,0.04199186991869919,0.04211382113821138,0.00012195121951219523
+cc5,creditcard(0.5%),creditcard,8,Brier_neg,Brier,1.0,10.0,0.09090909090909091,logreg_C0.1,0.04199186991869919,0.04211382113821138,0.00012195121951219523
+cc5,creditcard(0.5%),creditcard,8,HardCostMCC_05,hard weighted MCC@0.5,1.0,10.0,0.09090909090909091,logreg_C1.0,0.04211382113821138,0.04211382113821138,0.0
+cc5,creditcard(0.5%),creditcard,8,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,10.0,0.09090909090909091,logreg_C1.0,0.04211382113821138,0.04211382113821138,0.0
+cc5,creditcard(0.5%),creditcard,8,CostNB,validation cost-net-benefit selector,1.0,10.0,0.09090909090909091,logreg_C0.1,0.04199186991869919,0.04211382113821138,0.00012195121951219523
+cc5,creditcard(0.5%),creditcard,8,OptNB,threshold-optimized validation net-benefit selector,1.0,10.0,0.09090909090909091,logreg_C0.1,0.04199186991869919,0.04211382113821138,0.00012195121951219523
+cc5,creditcard(0.5%),creditcard,9,csSoftMCC,cs-SoftMCC,1.0,10.0,0.09090909090909091,logreg_C1.0,0.0383739837398374,0.038943089430894307,0.0005691056910569064
+cc5,creditcard(0.5%),creditcard,9,piMCC,pi-MCC,1.0,10.0,0.09090909090909091,logreg_C1.0,0.0383739837398374,0.038943089430894307,0.0005691056910569064
+cc5,creditcard(0.5%),creditcard,9,SoftMCC,SoftMCC,1.0,10.0,0.09090909090909091,logreg_C1.0,0.0383739837398374,0.038943089430894307,0.0005691056910569064
+cc5,creditcard(0.5%),creditcard,9,MCC_05,MCC@0.5,1.0,10.0,0.09090909090909091,logreg_C10.0,0.038902439024390244,0.038943089430894307,4.0650406504062764e-05
+cc5,creditcard(0.5%),creditcard,9,F1_05,F1@0.5,1.0,10.0,0.09090909090909091,logreg_C10.0,0.038902439024390244,0.038943089430894307,4.0650406504062764e-05
+cc5,creditcard(0.5%),creditcard,9,AUROC,AUROC,1.0,10.0,0.09090909090909091,logreg_C0.1,0.038943089430894307,0.038943089430894307,0.0
+cc5,creditcard(0.5%),creditcard,9,AUPRC,AUPRC,1.0,10.0,0.09090909090909091,logreg_C10.0,0.038902439024390244,0.038943089430894307,4.0650406504062764e-05
+cc5,creditcard(0.5%),creditcard,9,Brier_neg,Brier,1.0,10.0,0.09090909090909091,logreg_C10.0,0.038902439024390244,0.038943089430894307,4.0650406504062764e-05
+cc5,creditcard(0.5%),creditcard,9,HardCostMCC_05,hard weighted MCC@0.5,1.0,10.0,0.09090909090909091,logreg_C10.0,0.038902439024390244,0.038943089430894307,4.0650406504062764e-05
+cc5,creditcard(0.5%),creditcard,9,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,10.0,0.09090909090909091,logreg_C10.0,0.038902439024390244,0.038943089430894307,4.0650406504062764e-05
+cc5,creditcard(0.5%),creditcard,9,CostNB,validation cost-net-benefit selector,1.0,10.0,0.09090909090909091,logreg_C1.0,0.0383739837398374,0.038943089430894307,0.0005691056910569064
+cc5,creditcard(0.5%),creditcard,9,OptNB,threshold-optimized validation net-benefit selector,1.0,10.0,0.09090909090909091,logreg_C1.0,0.0383739837398374,0.038943089430894307,0.0005691056910569064
+cc5,creditcard(0.5%),creditcard,10,csSoftMCC,cs-SoftMCC,1.0,10.0,0.09090909090909091,logreg_C10.0,0.039390243902439025,0.039390243902439025,0.0
+cc5,creditcard(0.5%),creditcard,10,piMCC,pi-MCC,1.0,10.0,0.09090909090909091,logreg_C10.0,0.039390243902439025,0.039390243902439025,0.0
+cc5,creditcard(0.5%),creditcard,10,SoftMCC,SoftMCC,1.0,10.0,0.09090909090909091,logreg_C10.0,0.039390243902439025,0.039390243902439025,0.0
+cc5,creditcard(0.5%),creditcard,10,MCC_05,MCC@0.5,1.0,10.0,0.09090909090909091,logreg_C0.1,0.039390243902439025,0.039390243902439025,0.0
+cc5,creditcard(0.5%),creditcard,10,F1_05,F1@0.5,1.0,10.0,0.09090909090909091,logreg_C0.1,0.039390243902439025,0.039390243902439025,0.0
+cc5,creditcard(0.5%),creditcard,10,AUROC,AUROC,1.0,10.0,0.09090909090909091,logreg_C0.1,0.039390243902439025,0.039390243902439025,0.0
+cc5,creditcard(0.5%),creditcard,10,AUPRC,AUPRC,1.0,10.0,0.09090909090909091,logreg_C10.0,0.039390243902439025,0.039390243902439025,0.0
+cc5,creditcard(0.5%),creditcard,10,Brier_neg,Brier,1.0,10.0,0.09090909090909091,logreg_C10.0,0.039390243902439025,0.039390243902439025,0.0
+cc5,creditcard(0.5%),creditcard,10,HardCostMCC_05,hard weighted MCC@0.5,1.0,10.0,0.09090909090909091,logreg_C0.1,0.039390243902439025,0.039390243902439025,0.0
+cc5,creditcard(0.5%),creditcard,10,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,10.0,0.09090909090909091,logreg_C0.1,0.039390243902439025,0.039390243902439025,0.0
+cc5,creditcard(0.5%),creditcard,10,CostNB,validation cost-net-benefit selector,1.0,10.0,0.09090909090909091,logreg_C0.1,0.039390243902439025,0.039390243902439025,0.0
+cc5,creditcard(0.5%),creditcard,10,OptNB,threshold-optimized validation net-benefit selector,1.0,10.0,0.09090909090909091,logreg_C0.1,0.039390243902439025,0.039390243902439025,0.0
+cc5,creditcard(0.5%),creditcard,11,csSoftMCC,cs-SoftMCC,1.0,10.0,0.09090909090909091,logreg_C10.0,0.0408130081300813,0.04121951219512195,0.0004065040650406554
+cc5,creditcard(0.5%),creditcard,11,piMCC,pi-MCC,1.0,10.0,0.09090909090909091,logreg_C10.0,0.0408130081300813,0.04121951219512195,0.0004065040650406554
+cc5,creditcard(0.5%),creditcard,11,SoftMCC,SoftMCC,1.0,10.0,0.09090909090909091,logreg_C10.0,0.0408130081300813,0.04121951219512195,0.0004065040650406554
+cc5,creditcard(0.5%),creditcard,11,MCC_05,MCC@0.5,1.0,10.0,0.09090909090909091,logreg_C1.0,0.0406910569105691,0.04121951219512195,0.0005284552845528506
+cc5,creditcard(0.5%),creditcard,11,F1_05,F1@0.5,1.0,10.0,0.09090909090909091,logreg_C1.0,0.0406910569105691,0.04121951219512195,0.0005284552845528506
+cc5,creditcard(0.5%),creditcard,11,AUROC,AUROC,1.0,10.0,0.09090909090909091,logreg_C10.0,0.0408130081300813,0.04121951219512195,0.0004065040650406554
+cc5,creditcard(0.5%),creditcard,11,AUPRC,AUPRC,1.0,10.0,0.09090909090909091,logreg_C10.0,0.0408130081300813,0.04121951219512195,0.0004065040650406554
+cc5,creditcard(0.5%),creditcard,11,Brier_neg,Brier,1.0,10.0,0.09090909090909091,logreg_C10.0,0.0408130081300813,0.04121951219512195,0.0004065040650406554
+cc5,creditcard(0.5%),creditcard,11,HardCostMCC_05,hard weighted MCC@0.5,1.0,10.0,0.09090909090909091,logreg_C1.0,0.0406910569105691,0.04121951219512195,0.0005284552845528506
+cc5,creditcard(0.5%),creditcard,11,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,10.0,0.09090909090909091,logreg_C1.0,0.0406910569105691,0.04121951219512195,0.0005284552845528506
+cc5,creditcard(0.5%),creditcard,11,CostNB,validation cost-net-benefit selector,1.0,10.0,0.09090909090909091,hgb_d3,0.04093495934959349,0.04121951219512195,0.00028455284552846016
+cc5,creditcard(0.5%),creditcard,11,OptNB,threshold-optimized validation net-benefit selector,1.0,10.0,0.09090909090909091,logreg_C1.0,0.0406910569105691,0.04121951219512195,0.0005284552845528506
+iot,iotid20(6.4%),iotid20,0,csSoftMCC,cs-SoftMCC,1.0,5.0,0.16666666666666666,hgb_d3,0.31424,0.31424,0.0
+iot,iotid20(6.4%),iotid20,0,piMCC,pi-MCC,1.0,5.0,0.16666666666666666,hgb_d3,0.31424,0.31424,0.0
+iot,iotid20(6.4%),iotid20,0,SoftMCC,SoftMCC,1.0,5.0,0.16666666666666666,hgb_d3,0.31424,0.31424,0.0
+iot,iotid20(6.4%),iotid20,0,MCC_05,MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.314,0.31424,0.00024000000000001798
+iot,iotid20(6.4%),iotid20,0,F1_05,F1@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.314,0.31424,0.00024000000000001798
+iot,iotid20(6.4%),iotid20,0,AUROC,AUROC,1.0,5.0,0.16666666666666666,hgb_d3,0.31424,0.31424,0.0
+iot,iotid20(6.4%),iotid20,0,AUPRC,AUPRC,1.0,5.0,0.16666666666666666,hgb_d6,0.314,0.31424,0.00024000000000001798
+iot,iotid20(6.4%),iotid20,0,Brier_neg,Brier,1.0,5.0,0.16666666666666666,hgb_d6,0.314,0.31424,0.00024000000000001798
+iot,iotid20(6.4%),iotid20,0,HardCostMCC_05,hard weighted MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.314,0.31424,0.00024000000000001798
+iot,iotid20(6.4%),iotid20,0,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.314,0.31424,0.00024000000000001798
+iot,iotid20(6.4%),iotid20,0,CostNB,validation cost-net-benefit selector,1.0,5.0,0.16666666666666666,hgb_d6,0.314,0.31424,0.00024000000000001798
+iot,iotid20(6.4%),iotid20,0,OptNB,threshold-optimized validation net-benefit selector,1.0,5.0,0.16666666666666666,hgb_d3,0.31424,0.31424,0.0
+iot,iotid20(6.4%),iotid20,1,csSoftMCC,cs-SoftMCC,1.0,5.0,0.16666666666666666,hgb_d6,0.31336,0.31344,7.999999999996898e-05
+iot,iotid20(6.4%),iotid20,1,piMCC,pi-MCC,1.0,5.0,0.16666666666666666,hgb_d6,0.31336,0.31344,7.999999999996898e-05
+iot,iotid20(6.4%),iotid20,1,SoftMCC,SoftMCC,1.0,5.0,0.16666666666666666,hgb_d6,0.31336,0.31344,7.999999999996898e-05
+iot,iotid20(6.4%),iotid20,1,MCC_05,MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.31336,0.31344,7.999999999996898e-05
+iot,iotid20(6.4%),iotid20,1,F1_05,F1@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.31336,0.31344,7.999999999996898e-05
+iot,iotid20(6.4%),iotid20,1,AUROC,AUROC,1.0,5.0,0.16666666666666666,hgb_d6,0.31336,0.31344,7.999999999996898e-05
+iot,iotid20(6.4%),iotid20,1,AUPRC,AUPRC,1.0,5.0,0.16666666666666666,hgb_d6,0.31336,0.31344,7.999999999996898e-05
+iot,iotid20(6.4%),iotid20,1,Brier_neg,Brier,1.0,5.0,0.16666666666666666,hgb_d6,0.31336,0.31344,7.999999999996898e-05
+iot,iotid20(6.4%),iotid20,1,HardCostMCC_05,hard weighted MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.31336,0.31344,7.999999999996898e-05
+iot,iotid20(6.4%),iotid20,1,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.31336,0.31344,7.999999999996898e-05
+iot,iotid20(6.4%),iotid20,1,CostNB,validation cost-net-benefit selector,1.0,5.0,0.16666666666666666,hgb_d3,0.31344,0.31344,0.0
+iot,iotid20(6.4%),iotid20,1,OptNB,threshold-optimized validation net-benefit selector,1.0,5.0,0.16666666666666666,hgb_d6,0.31336,0.31344,7.999999999996898e-05
+iot,iotid20(6.4%),iotid20,2,csSoftMCC,cs-SoftMCC,1.0,5.0,0.16666666666666666,hgb_d6,0.31344,0.31344,0.0
+iot,iotid20(6.4%),iotid20,2,piMCC,pi-MCC,1.0,5.0,0.16666666666666666,hgb_d6,0.31344,0.31344,0.0
+iot,iotid20(6.4%),iotid20,2,SoftMCC,SoftMCC,1.0,5.0,0.16666666666666666,hgb_d6,0.31344,0.31344,0.0
+iot,iotid20(6.4%),iotid20,2,MCC_05,MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.31344,0.31344,0.0
+iot,iotid20(6.4%),iotid20,2,F1_05,F1@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.31344,0.31344,0.0
+iot,iotid20(6.4%),iotid20,2,AUROC,AUROC,1.0,5.0,0.16666666666666666,hgb_d6,0.31344,0.31344,0.0
+iot,iotid20(6.4%),iotid20,2,AUPRC,AUPRC,1.0,5.0,0.16666666666666666,hgb_d6,0.31344,0.31344,0.0
+iot,iotid20(6.4%),iotid20,2,Brier_neg,Brier,1.0,5.0,0.16666666666666666,hgb_d6,0.31344,0.31344,0.0
+iot,iotid20(6.4%),iotid20,2,HardCostMCC_05,hard weighted MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.31344,0.31344,0.0
+iot,iotid20(6.4%),iotid20,2,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.31344,0.31344,0.0
+iot,iotid20(6.4%),iotid20,2,CostNB,validation cost-net-benefit selector,1.0,5.0,0.16666666666666666,hgb_d6,0.31344,0.31344,0.0
+iot,iotid20(6.4%),iotid20,2,OptNB,threshold-optimized validation net-benefit selector,1.0,5.0,0.16666666666666666,hgb_d6,0.31344,0.31344,0.0
+iot,iotid20(6.4%),iotid20,3,csSoftMCC,cs-SoftMCC,1.0,5.0,0.16666666666666666,hgb_d6,0.31392,0.31456,0.0006400000000000294
+iot,iotid20(6.4%),iotid20,3,piMCC,pi-MCC,1.0,5.0,0.16666666666666666,hgb_d3,0.31456,0.31456,0.0
+iot,iotid20(6.4%),iotid20,3,SoftMCC,SoftMCC,1.0,5.0,0.16666666666666666,hgb_d6,0.31392,0.31456,0.0006400000000000294
+iot,iotid20(6.4%),iotid20,3,MCC_05,MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.31392,0.31456,0.0006400000000000294
+iot,iotid20(6.4%),iotid20,3,F1_05,F1@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.31392,0.31456,0.0006400000000000294
+iot,iotid20(6.4%),iotid20,3,AUROC,AUROC,1.0,5.0,0.16666666666666666,hgb_d6,0.31392,0.31456,0.0006400000000000294
+iot,iotid20(6.4%),iotid20,3,AUPRC,AUPRC,1.0,5.0,0.16666666666666666,hgb_d3,0.31456,0.31456,0.0
+iot,iotid20(6.4%),iotid20,3,Brier_neg,Brier,1.0,5.0,0.16666666666666666,hgb_d6,0.31392,0.31456,0.0006400000000000294
+iot,iotid20(6.4%),iotid20,3,HardCostMCC_05,hard weighted MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.31392,0.31456,0.0006400000000000294
+iot,iotid20(6.4%),iotid20,3,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.31392,0.31456,0.0006400000000000294
+iot,iotid20(6.4%),iotid20,3,CostNB,validation cost-net-benefit selector,1.0,5.0,0.16666666666666666,hgb_d6,0.31392,0.31456,0.0006400000000000294
+iot,iotid20(6.4%),iotid20,3,OptNB,threshold-optimized validation net-benefit selector,1.0,5.0,0.16666666666666666,hgb_d6,0.31392,0.31456,0.0006400000000000294
+iot,iotid20(6.4%),iotid20,4,csSoftMCC,cs-SoftMCC,1.0,5.0,0.16666666666666666,hgb_d6,0.312,0.312,0.0
+iot,iotid20(6.4%),iotid20,4,piMCC,pi-MCC,1.0,5.0,0.16666666666666666,hgb_d6,0.312,0.312,0.0
+iot,iotid20(6.4%),iotid20,4,SoftMCC,SoftMCC,1.0,5.0,0.16666666666666666,hgb_d6,0.312,0.312,0.0
+iot,iotid20(6.4%),iotid20,4,MCC_05,MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.312,0.312,0.0
+iot,iotid20(6.4%),iotid20,4,F1_05,F1@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.312,0.312,0.0
+iot,iotid20(6.4%),iotid20,4,AUROC,AUROC,1.0,5.0,0.16666666666666666,hgb_d6,0.312,0.312,0.0
+iot,iotid20(6.4%),iotid20,4,AUPRC,AUPRC,1.0,5.0,0.16666666666666666,hgb_d6,0.312,0.312,0.0
+iot,iotid20(6.4%),iotid20,4,Brier_neg,Brier,1.0,5.0,0.16666666666666666,hgb_d6,0.312,0.312,0.0
+iot,iotid20(6.4%),iotid20,4,HardCostMCC_05,hard weighted MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.312,0.312,0.0
+iot,iotid20(6.4%),iotid20,4,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.312,0.312,0.0
+iot,iotid20(6.4%),iotid20,4,CostNB,validation cost-net-benefit selector,1.0,5.0,0.16666666666666666,hgb_d6,0.312,0.312,0.0
+iot,iotid20(6.4%),iotid20,4,OptNB,threshold-optimized validation net-benefit selector,1.0,5.0,0.16666666666666666,hgb_d6,0.312,0.312,0.0
+iot,iotid20(6.4%),iotid20,5,csSoftMCC,cs-SoftMCC,1.0,5.0,0.16666666666666666,hgb_d6,0.3116,0.3116,0.0
+iot,iotid20(6.4%),iotid20,5,piMCC,pi-MCC,1.0,5.0,0.16666666666666666,hgb_d6,0.3116,0.3116,0.0
+iot,iotid20(6.4%),iotid20,5,SoftMCC,SoftMCC,1.0,5.0,0.16666666666666666,hgb_d6,0.3116,0.3116,0.0
+iot,iotid20(6.4%),iotid20,5,MCC_05,MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.3116,0.3116,0.0
+iot,iotid20(6.4%),iotid20,5,F1_05,F1@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.3116,0.3116,0.0
+iot,iotid20(6.4%),iotid20,5,AUROC,AUROC,1.0,5.0,0.16666666666666666,hgb_d6,0.3116,0.3116,0.0
+iot,iotid20(6.4%),iotid20,5,AUPRC,AUPRC,1.0,5.0,0.16666666666666666,hgb_d6,0.3116,0.3116,0.0
+iot,iotid20(6.4%),iotid20,5,Brier_neg,Brier,1.0,5.0,0.16666666666666666,hgb_d6,0.3116,0.3116,0.0
+iot,iotid20(6.4%),iotid20,5,HardCostMCC_05,hard weighted MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.3116,0.3116,0.0
+iot,iotid20(6.4%),iotid20,5,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.3116,0.3116,0.0
+iot,iotid20(6.4%),iotid20,5,CostNB,validation cost-net-benefit selector,1.0,5.0,0.16666666666666666,hgb_d6,0.3116,0.3116,0.0
+iot,iotid20(6.4%),iotid20,5,OptNB,threshold-optimized validation net-benefit selector,1.0,5.0,0.16666666666666666,hgb_d3,0.31056,0.3116,0.0010399999999999854
+iot,iotid20(6.4%),iotid20,6,csSoftMCC,cs-SoftMCC,1.0,5.0,0.16666666666666666,hgb_d6,0.31504,0.31544,0.00040000000000001146
+iot,iotid20(6.4%),iotid20,6,piMCC,pi-MCC,1.0,5.0,0.16666666666666666,hgb_d6,0.31504,0.31544,0.00040000000000001146
+iot,iotid20(6.4%),iotid20,6,SoftMCC,SoftMCC,1.0,5.0,0.16666666666666666,hgb_d3,0.31544,0.31544,0.0
+iot,iotid20(6.4%),iotid20,6,MCC_05,MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d3,0.31544,0.31544,0.0
+iot,iotid20(6.4%),iotid20,6,F1_05,F1@0.5,1.0,5.0,0.16666666666666666,hgb_d3,0.31544,0.31544,0.0
+iot,iotid20(6.4%),iotid20,6,AUROC,AUROC,1.0,5.0,0.16666666666666666,hgb_d6,0.31504,0.31544,0.00040000000000001146
+iot,iotid20(6.4%),iotid20,6,AUPRC,AUPRC,1.0,5.0,0.16666666666666666,hgb_d6,0.31504,0.31544,0.00040000000000001146
+iot,iotid20(6.4%),iotid20,6,Brier_neg,Brier,1.0,5.0,0.16666666666666666,hgb_d6,0.31504,0.31544,0.00040000000000001146
+iot,iotid20(6.4%),iotid20,6,HardCostMCC_05,hard weighted MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d3,0.31544,0.31544,0.0
+iot,iotid20(6.4%),iotid20,6,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d3,0.31544,0.31544,0.0
+iot,iotid20(6.4%),iotid20,6,CostNB,validation cost-net-benefit selector,1.0,5.0,0.16666666666666666,hgb_d6,0.31504,0.31544,0.00040000000000001146
+iot,iotid20(6.4%),iotid20,6,OptNB,threshold-optimized validation net-benefit selector,1.0,5.0,0.16666666666666666,hgb_d3,0.31544,0.31544,0.0
+iot,iotid20(6.4%),iotid20,7,csSoftMCC,cs-SoftMCC,1.0,5.0,0.16666666666666666,hgb_d3,0.31264,0.31264,0.0
+iot,iotid20(6.4%),iotid20,7,piMCC,pi-MCC,1.0,5.0,0.16666666666666666,hgb_d3,0.31264,0.31264,0.0
+iot,iotid20(6.4%),iotid20,7,SoftMCC,SoftMCC,1.0,5.0,0.16666666666666666,hgb_d3,0.31264,0.31264,0.0
+iot,iotid20(6.4%),iotid20,7,MCC_05,MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.31256,0.31264,7.999999999996898e-05
+iot,iotid20(6.4%),iotid20,7,F1_05,F1@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.31256,0.31264,7.999999999996898e-05
+iot,iotid20(6.4%),iotid20,7,AUROC,AUROC,1.0,5.0,0.16666666666666666,hgb_d3,0.31264,0.31264,0.0
+iot,iotid20(6.4%),iotid20,7,AUPRC,AUPRC,1.0,5.0,0.16666666666666666,hgb_d3,0.31264,0.31264,0.0
+iot,iotid20(6.4%),iotid20,7,Brier_neg,Brier,1.0,5.0,0.16666666666666666,hgb_d6,0.31256,0.31264,7.999999999996898e-05
+iot,iotid20(6.4%),iotid20,7,HardCostMCC_05,hard weighted MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.31256,0.31264,7.999999999996898e-05
+iot,iotid20(6.4%),iotid20,7,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.31256,0.31264,7.999999999996898e-05
+iot,iotid20(6.4%),iotid20,7,CostNB,validation cost-net-benefit selector,1.0,5.0,0.16666666666666666,hgb_d6,0.31256,0.31264,7.999999999996898e-05
+iot,iotid20(6.4%),iotid20,7,OptNB,threshold-optimized validation net-benefit selector,1.0,5.0,0.16666666666666666,hgb_d3,0.31264,0.31264,0.0
+iot,iotid20(6.4%),iotid20,8,csSoftMCC,cs-SoftMCC,1.0,5.0,0.16666666666666666,hgb_d3,0.31368,0.31424,0.0005600000000000049
+iot,iotid20(6.4%),iotid20,8,piMCC,pi-MCC,1.0,5.0,0.16666666666666666,hgb_d3,0.31368,0.31424,0.0005600000000000049
+iot,iotid20(6.4%),iotid20,8,SoftMCC,SoftMCC,1.0,5.0,0.16666666666666666,hgb_d3,0.31368,0.31424,0.0005600000000000049
+iot,iotid20(6.4%),iotid20,8,MCC_05,MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d3,0.31368,0.31424,0.0005600000000000049
+iot,iotid20(6.4%),iotid20,8,F1_05,F1@0.5,1.0,5.0,0.16666666666666666,hgb_d3,0.31368,0.31424,0.0005600000000000049
+iot,iotid20(6.4%),iotid20,8,AUROC,AUROC,1.0,5.0,0.16666666666666666,hgb_d6,0.31424,0.31424,0.0
+iot,iotid20(6.4%),iotid20,8,AUPRC,AUPRC,1.0,5.0,0.16666666666666666,hgb_d6,0.31424,0.31424,0.0
+iot,iotid20(6.4%),iotid20,8,Brier_neg,Brier,1.0,5.0,0.16666666666666666,hgb_d3,0.31368,0.31424,0.0005600000000000049
+iot,iotid20(6.4%),iotid20,8,HardCostMCC_05,hard weighted MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d3,0.31368,0.31424,0.0005600000000000049
+iot,iotid20(6.4%),iotid20,8,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d3,0.31368,0.31424,0.0005600000000000049
+iot,iotid20(6.4%),iotid20,8,CostNB,validation cost-net-benefit selector,1.0,5.0,0.16666666666666666,hgb_d3,0.31368,0.31424,0.0005600000000000049
+iot,iotid20(6.4%),iotid20,8,OptNB,threshold-optimized validation net-benefit selector,1.0,5.0,0.16666666666666666,hgb_d6,0.31424,0.31424,0.0
+iot,iotid20(6.4%),iotid20,9,csSoftMCC,cs-SoftMCC,1.0,5.0,0.16666666666666666,hgb_d6,0.31408,0.31408,0.0
+iot,iotid20(6.4%),iotid20,9,piMCC,pi-MCC,1.0,5.0,0.16666666666666666,hgb_d6,0.31408,0.31408,0.0
+iot,iotid20(6.4%),iotid20,9,SoftMCC,SoftMCC,1.0,5.0,0.16666666666666666,hgb_d6,0.31408,0.31408,0.0
+iot,iotid20(6.4%),iotid20,9,MCC_05,MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.31408,0.31408,0.0
+iot,iotid20(6.4%),iotid20,9,F1_05,F1@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.31408,0.31408,0.0
+iot,iotid20(6.4%),iotid20,9,AUROC,AUROC,1.0,5.0,0.16666666666666666,hgb_d3,0.3124,0.31408,0.0016800000000000148
+iot,iotid20(6.4%),iotid20,9,AUPRC,AUPRC,1.0,5.0,0.16666666666666666,hgb_d6,0.31408,0.31408,0.0
+iot,iotid20(6.4%),iotid20,9,Brier_neg,Brier,1.0,5.0,0.16666666666666666,hgb_d6,0.31408,0.31408,0.0
+iot,iotid20(6.4%),iotid20,9,HardCostMCC_05,hard weighted MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.31408,0.31408,0.0
+iot,iotid20(6.4%),iotid20,9,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.31408,0.31408,0.0
+iot,iotid20(6.4%),iotid20,9,CostNB,validation cost-net-benefit selector,1.0,5.0,0.16666666666666666,hgb_d6,0.31408,0.31408,0.0
+iot,iotid20(6.4%),iotid20,9,OptNB,threshold-optimized validation net-benefit selector,1.0,5.0,0.16666666666666666,hgb_d3,0.3124,0.31408,0.0016800000000000148
+iot,iotid20(6.4%),iotid20,10,csSoftMCC,cs-SoftMCC,1.0,5.0,0.16666666666666666,hgb_d6,0.31328,0.31408,0.0008000000000000229
+iot,iotid20(6.4%),iotid20,10,piMCC,pi-MCC,1.0,5.0,0.16666666666666666,hgb_d6,0.31328,0.31408,0.0008000000000000229
+iot,iotid20(6.4%),iotid20,10,SoftMCC,SoftMCC,1.0,5.0,0.16666666666666666,hgb_d6,0.31328,0.31408,0.0008000000000000229
+iot,iotid20(6.4%),iotid20,10,MCC_05,MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.31328,0.31408,0.0008000000000000229
+iot,iotid20(6.4%),iotid20,10,F1_05,F1@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.31328,0.31408,0.0008000000000000229
+iot,iotid20(6.4%),iotid20,10,AUROC,AUROC,1.0,5.0,0.16666666666666666,hgb_d3,0.31408,0.31408,0.0
+iot,iotid20(6.4%),iotid20,10,AUPRC,AUPRC,1.0,5.0,0.16666666666666666,hgb_d3,0.31408,0.31408,0.0
+iot,iotid20(6.4%),iotid20,10,Brier_neg,Brier,1.0,5.0,0.16666666666666666,hgb_d6,0.31328,0.31408,0.0008000000000000229
+iot,iotid20(6.4%),iotid20,10,HardCostMCC_05,hard weighted MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.31328,0.31408,0.0008000000000000229
+iot,iotid20(6.4%),iotid20,10,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.31328,0.31408,0.0008000000000000229
+iot,iotid20(6.4%),iotid20,10,CostNB,validation cost-net-benefit selector,1.0,5.0,0.16666666666666666,hgb_d6,0.31328,0.31408,0.0008000000000000229
+iot,iotid20(6.4%),iotid20,10,OptNB,threshold-optimized validation net-benefit selector,1.0,5.0,0.16666666666666666,hgb_d6,0.31328,0.31408,0.0008000000000000229
+iot,iotid20(6.4%),iotid20,11,csSoftMCC,cs-SoftMCC,1.0,5.0,0.16666666666666666,hgb_d6,0.31288,0.31288,0.0
+iot,iotid20(6.4%),iotid20,11,piMCC,pi-MCC,1.0,5.0,0.16666666666666666,hgb_d6,0.31288,0.31288,0.0
+iot,iotid20(6.4%),iotid20,11,SoftMCC,SoftMCC,1.0,5.0,0.16666666666666666,hgb_d6,0.31288,0.31288,0.0
+iot,iotid20(6.4%),iotid20,11,MCC_05,MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.31288,0.31288,0.0
+iot,iotid20(6.4%),iotid20,11,F1_05,F1@0.5,1.0,5.0,0.16666666666666666,hgb_d3,0.31288,0.31288,0.0
+iot,iotid20(6.4%),iotid20,11,AUROC,AUROC,1.0,5.0,0.16666666666666666,hgb_d6,0.31288,0.31288,0.0
+iot,iotid20(6.4%),iotid20,11,AUPRC,AUPRC,1.0,5.0,0.16666666666666666,hgb_d6,0.31288,0.31288,0.0
+iot,iotid20(6.4%),iotid20,11,Brier_neg,Brier,1.0,5.0,0.16666666666666666,hgb_d3,0.31288,0.31288,0.0
+iot,iotid20(6.4%),iotid20,11,HardCostMCC_05,hard weighted MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d3,0.31288,0.31288,0.0
+iot,iotid20(6.4%),iotid20,11,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d3,0.31288,0.31288,0.0
+iot,iotid20(6.4%),iotid20,11,CostNB,validation cost-net-benefit selector,1.0,5.0,0.16666666666666666,hgb_d3,0.31288,0.31288,0.0
+iot,iotid20(6.4%),iotid20,11,OptNB,threshold-optimized validation net-benefit selector,1.0,5.0,0.16666666666666666,hgb_d6,0.31288,0.31288,0.0
+cc2,creditcard(2%),creditcard,0,csSoftMCC,cs-SoftMCC,1.0,10.0,0.09090909090909091,hgb_d6,0.1746341463414634,0.17528455284552846,0.0006504065040650597
+cc2,creditcard(2%),creditcard,0,piMCC,pi-MCC,1.0,10.0,0.09090909090909091,hgb_d6,0.1746341463414634,0.17528455284552846,0.0006504065040650597
+cc2,creditcard(2%),creditcard,0,SoftMCC,SoftMCC,1.0,10.0,0.09090909090909091,hgb_d3,0.17528455284552846,0.17528455284552846,0.0
+cc2,creditcard(2%),creditcard,0,MCC_05,MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d6,0.1746341463414634,0.17528455284552846,0.0006504065040650597
+cc2,creditcard(2%),creditcard,0,F1_05,F1@0.5,1.0,10.0,0.09090909090909091,hgb_d6,0.1746341463414634,0.17528455284552846,0.0006504065040650597
+cc2,creditcard(2%),creditcard,0,AUROC,AUROC,1.0,10.0,0.09090909090909091,hgb_d6,0.1746341463414634,0.17528455284552846,0.0006504065040650597
+cc2,creditcard(2%),creditcard,0,AUPRC,AUPRC,1.0,10.0,0.09090909090909091,hgb_d3,0.17528455284552846,0.17528455284552846,0.0
+cc2,creditcard(2%),creditcard,0,Brier_neg,Brier,1.0,10.0,0.09090909090909091,hgb_d6,0.1746341463414634,0.17528455284552846,0.0006504065040650597
+cc2,creditcard(2%),creditcard,0,HardCostMCC_05,hard weighted MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d6,0.1746341463414634,0.17528455284552846,0.0006504065040650597
+cc2,creditcard(2%),creditcard,0,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d6,0.1746341463414634,0.17528455284552846,0.0006504065040650597
+cc2,creditcard(2%),creditcard,0,CostNB,validation cost-net-benefit selector,1.0,10.0,0.09090909090909091,hgb_d3,0.17528455284552846,0.17528455284552846,0.0
+cc2,creditcard(2%),creditcard,0,OptNB,threshold-optimized validation net-benefit selector,1.0,10.0,0.09090909090909091,logreg_C10.0,0.16975609756097562,0.17528455284552846,0.005528455284552841
+cc2,creditcard(2%),creditcard,1,csSoftMCC,cs-SoftMCC,1.0,10.0,0.09090909090909091,hgb_d6,0.17528455284552846,0.17528455284552846,0.0
+cc2,creditcard(2%),creditcard,1,piMCC,pi-MCC,1.0,10.0,0.09090909090909091,hgb_d6,0.17528455284552846,0.17528455284552846,0.0
+cc2,creditcard(2%),creditcard,1,SoftMCC,SoftMCC,1.0,10.0,0.09090909090909091,hgb_d6,0.17528455284552846,0.17528455284552846,0.0
+cc2,creditcard(2%),creditcard,1,MCC_05,MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d6,0.17528455284552846,0.17528455284552846,0.0
+cc2,creditcard(2%),creditcard,1,F1_05,F1@0.5,1.0,10.0,0.09090909090909091,hgb_d6,0.17528455284552846,0.17528455284552846,0.0
+cc2,creditcard(2%),creditcard,1,AUROC,AUROC,1.0,10.0,0.09090909090909091,hgb_d6,0.17528455284552846,0.17528455284552846,0.0
+cc2,creditcard(2%),creditcard,1,AUPRC,AUPRC,1.0,10.0,0.09090909090909091,hgb_d3,0.1746341463414634,0.17528455284552846,0.0006504065040650597
+cc2,creditcard(2%),creditcard,1,Brier_neg,Brier,1.0,10.0,0.09090909090909091,hgb_d6,0.17528455284552846,0.17528455284552846,0.0
+cc2,creditcard(2%),creditcard,1,HardCostMCC_05,hard weighted MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d6,0.17528455284552846,0.17528455284552846,0.0
+cc2,creditcard(2%),creditcard,1,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d6,0.17528455284552846,0.17528455284552846,0.0
+cc2,creditcard(2%),creditcard,1,CostNB,validation cost-net-benefit selector,1.0,10.0,0.09090909090909091,hgb_d6,0.17528455284552846,0.17528455284552846,0.0
+cc2,creditcard(2%),creditcard,1,OptNB,threshold-optimized validation net-benefit selector,1.0,10.0,0.09090909090909091,hgb_d6,0.17528455284552846,0.17528455284552846,0.0
+cc2,creditcard(2%),creditcard,2,csSoftMCC,cs-SoftMCC,1.0,10.0,0.09090909090909091,hgb_d6,0.16926829268292684,0.16926829268292684,0.0
+cc2,creditcard(2%),creditcard,2,piMCC,pi-MCC,1.0,10.0,0.09090909090909091,hgb_d6,0.16926829268292684,0.16926829268292684,0.0
+cc2,creditcard(2%),creditcard,2,SoftMCC,SoftMCC,1.0,10.0,0.09090909090909091,hgb_d6,0.16926829268292684,0.16926829268292684,0.0
+cc2,creditcard(2%),creditcard,2,MCC_05,MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d3,0.16764227642276422,0.16926829268292684,0.0016260162601626216
+cc2,creditcard(2%),creditcard,2,F1_05,F1@0.5,1.0,10.0,0.09090909090909091,hgb_d3,0.16764227642276422,0.16926829268292684,0.0016260162601626216
+cc2,creditcard(2%),creditcard,2,AUROC,AUROC,1.0,10.0,0.09090909090909091,logreg_C0.1,0.16195121951219513,0.16926829268292684,0.007317073170731714
+cc2,creditcard(2%),creditcard,2,AUPRC,AUPRC,1.0,10.0,0.09090909090909091,hgb_d6,0.16926829268292684,0.16926829268292684,0.0
+cc2,creditcard(2%),creditcard,2,Brier_neg,Brier,1.0,10.0,0.09090909090909091,hgb_d3,0.16764227642276422,0.16926829268292684,0.0016260162601626216
+cc2,creditcard(2%),creditcard,2,HardCostMCC_05,hard weighted MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d3,0.16764227642276422,0.16926829268292684,0.0016260162601626216
+cc2,creditcard(2%),creditcard,2,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d3,0.16764227642276422,0.16926829268292684,0.0016260162601626216
+cc2,creditcard(2%),creditcard,2,CostNB,validation cost-net-benefit selector,1.0,10.0,0.09090909090909091,hgb_d6,0.16926829268292684,0.16926829268292684,0.0
+cc2,creditcard(2%),creditcard,2,OptNB,threshold-optimized validation net-benefit selector,1.0,10.0,0.09090909090909091,logreg_C0.1,0.16195121951219513,0.16926829268292684,0.007317073170731714
+cc2,creditcard(2%),creditcard,3,csSoftMCC,cs-SoftMCC,1.0,10.0,0.09090909090909091,hgb_d6,0.16991869918699187,0.16991869918699187,0.0
+cc2,creditcard(2%),creditcard,3,piMCC,pi-MCC,1.0,10.0,0.09090909090909091,hgb_d6,0.16991869918699187,0.16991869918699187,0.0
+cc2,creditcard(2%),creditcard,3,SoftMCC,SoftMCC,1.0,10.0,0.09090909090909091,hgb_d6,0.16991869918699187,0.16991869918699187,0.0
+cc2,creditcard(2%),creditcard,3,MCC_05,MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d3,0.168130081300813,0.16991869918699187,0.0017886178861788726
+cc2,creditcard(2%),creditcard,3,F1_05,F1@0.5,1.0,10.0,0.09090909090909091,hgb_d3,0.168130081300813,0.16991869918699187,0.0017886178861788726
+cc2,creditcard(2%),creditcard,3,AUROC,AUROC,1.0,10.0,0.09090909090909091,logreg_C0.1,0.16422764227642275,0.16991869918699187,0.00569105691056912
+cc2,creditcard(2%),creditcard,3,AUPRC,AUPRC,1.0,10.0,0.09090909090909091,hgb_d6,0.16991869918699187,0.16991869918699187,0.0
+cc2,creditcard(2%),creditcard,3,Brier_neg,Brier,1.0,10.0,0.09090909090909091,hgb_d3,0.168130081300813,0.16991869918699187,0.0017886178861788726
+cc2,creditcard(2%),creditcard,3,HardCostMCC_05,hard weighted MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d3,0.168130081300813,0.16991869918699187,0.0017886178861788726
+cc2,creditcard(2%),creditcard,3,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d3,0.168130081300813,0.16991869918699187,0.0017886178861788726
+cc2,creditcard(2%),creditcard,3,CostNB,validation cost-net-benefit selector,1.0,10.0,0.09090909090909091,hgb_d3,0.168130081300813,0.16991869918699187,0.0017886178861788726
+cc2,creditcard(2%),creditcard,3,OptNB,threshold-optimized validation net-benefit selector,1.0,10.0,0.09090909090909091,logreg_C10.0,0.16439024390243903,0.16991869918699187,0.005528455284552841
+cc2,creditcard(2%),creditcard,4,csSoftMCC,cs-SoftMCC,1.0,10.0,0.09090909090909091,hgb_d6,0.16585365853658537,0.16585365853658537,0.0
+cc2,creditcard(2%),creditcard,4,piMCC,pi-MCC,1.0,10.0,0.09090909090909091,hgb_d6,0.16585365853658537,0.16585365853658537,0.0
+cc2,creditcard(2%),creditcard,4,SoftMCC,SoftMCC,1.0,10.0,0.09090909090909091,hgb_d6,0.16585365853658537,0.16585365853658537,0.0
+cc2,creditcard(2%),creditcard,4,MCC_05,MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d6,0.16585365853658537,0.16585365853658537,0.0
+cc2,creditcard(2%),creditcard,4,F1_05,F1@0.5,1.0,10.0,0.09090909090909091,hgb_d6,0.16585365853658537,0.16585365853658537,0.0
+cc2,creditcard(2%),creditcard,4,AUROC,AUROC,1.0,10.0,0.09090909090909091,logreg_C0.1,0.16341463414634147,0.16585365853658537,0.0024390243902439046
+cc2,creditcard(2%),creditcard,4,AUPRC,AUPRC,1.0,10.0,0.09090909090909091,logreg_C10.0,0.1583739837398374,0.16585365853658537,0.007479674796747965
+cc2,creditcard(2%),creditcard,4,Brier_neg,Brier,1.0,10.0,0.09090909090909091,hgb_d6,0.16585365853658537,0.16585365853658537,0.0
+cc2,creditcard(2%),creditcard,4,HardCostMCC_05,hard weighted MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d6,0.16585365853658537,0.16585365853658537,0.0
+cc2,creditcard(2%),creditcard,4,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d6,0.16585365853658537,0.16585365853658537,0.0
+cc2,creditcard(2%),creditcard,4,CostNB,validation cost-net-benefit selector,1.0,10.0,0.09090909090909091,hgb_d6,0.16585365853658537,0.16585365853658537,0.0
+cc2,creditcard(2%),creditcard,4,OptNB,threshold-optimized validation net-benefit selector,1.0,10.0,0.09090909090909091,logreg_C1.0,0.16504065040650406,0.16585365853658537,0.0008130081300813108
+cc2,creditcard(2%),creditcard,5,csSoftMCC,cs-SoftMCC,1.0,10.0,0.09090909090909091,hgb_d6,0.17544715447154471,0.17544715447154471,0.0
+cc2,creditcard(2%),creditcard,5,piMCC,pi-MCC,1.0,10.0,0.09090909090909091,hgb_d6,0.17544715447154471,0.17544715447154471,0.0
+cc2,creditcard(2%),creditcard,5,SoftMCC,SoftMCC,1.0,10.0,0.09090909090909091,hgb_d6,0.17544715447154471,0.17544715447154471,0.0
+cc2,creditcard(2%),creditcard,5,MCC_05,MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d6,0.17544715447154471,0.17544715447154471,0.0
+cc2,creditcard(2%),creditcard,5,F1_05,F1@0.5,1.0,10.0,0.09090909090909091,hgb_d6,0.17544715447154471,0.17544715447154471,0.0
+cc2,creditcard(2%),creditcard,5,AUROC,AUROC,1.0,10.0,0.09090909090909091,logreg_C1.0,0.1721951219512195,0.17544715447154471,0.0032520325203252154
+cc2,creditcard(2%),creditcard,5,AUPRC,AUPRC,1.0,10.0,0.09090909090909091,hgb_d3,0.17382113821138212,0.17544715447154471,0.0016260162601625938
+cc2,creditcard(2%),creditcard,5,Brier_neg,Brier,1.0,10.0,0.09090909090909091,hgb_d6,0.17544715447154471,0.17544715447154471,0.0
+cc2,creditcard(2%),creditcard,5,HardCostMCC_05,hard weighted MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d6,0.17544715447154471,0.17544715447154471,0.0
+cc2,creditcard(2%),creditcard,5,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d6,0.17544715447154471,0.17544715447154471,0.0
+cc2,creditcard(2%),creditcard,5,CostNB,validation cost-net-benefit selector,1.0,10.0,0.09090909090909091,hgb_d3,0.17382113821138212,0.17544715447154471,0.0016260162601625938
+cc2,creditcard(2%),creditcard,5,OptNB,threshold-optimized validation net-benefit selector,1.0,10.0,0.09090909090909091,hgb_d3,0.17382113821138212,0.17544715447154471,0.0016260162601625938
+cc2,creditcard(2%),creditcard,6,csSoftMCC,cs-SoftMCC,1.0,10.0,0.09090909090909091,hgb_d3,0.16341463414634147,0.16341463414634147,0.0
+cc2,creditcard(2%),creditcard,6,piMCC,pi-MCC,1.0,10.0,0.09090909090909091,hgb_d3,0.16341463414634147,0.16341463414634147,0.0
+cc2,creditcard(2%),creditcard,6,SoftMCC,SoftMCC,1.0,10.0,0.09090909090909091,hgb_d3,0.16341463414634147,0.16341463414634147,0.0
+cc2,creditcard(2%),creditcard,6,MCC_05,MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d3,0.16341463414634147,0.16341463414634147,0.0
+cc2,creditcard(2%),creditcard,6,F1_05,F1@0.5,1.0,10.0,0.09090909090909091,hgb_d3,0.16341463414634147,0.16341463414634147,0.0
+cc2,creditcard(2%),creditcard,6,AUROC,AUROC,1.0,10.0,0.09090909090909091,hgb_d6,0.16308943089430894,0.16341463414634147,0.00032520325203252987
+cc2,creditcard(2%),creditcard,6,AUPRC,AUPRC,1.0,10.0,0.09090909090909091,logreg_C10.0,0.15934959349593497,0.16341463414634147,0.004065040650406498
+cc2,creditcard(2%),creditcard,6,Brier_neg,Brier,1.0,10.0,0.09090909090909091,hgb_d3,0.16341463414634147,0.16341463414634147,0.0
+cc2,creditcard(2%),creditcard,6,HardCostMCC_05,hard weighted MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d3,0.16341463414634147,0.16341463414634147,0.0
+cc2,creditcard(2%),creditcard,6,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d3,0.16341463414634147,0.16341463414634147,0.0
+cc2,creditcard(2%),creditcard,6,CostNB,validation cost-net-benefit selector,1.0,10.0,0.09090909090909091,hgb_d3,0.16341463414634147,0.16341463414634147,0.0
+cc2,creditcard(2%),creditcard,6,OptNB,threshold-optimized validation net-benefit selector,1.0,10.0,0.09090909090909091,logreg_C10.0,0.15934959349593497,0.16341463414634147,0.004065040650406498
+cc2,creditcard(2%),creditcard,7,csSoftMCC,cs-SoftMCC,1.0,10.0,0.09090909090909091,hgb_d6,0.16731707317073172,0.16796747967479675,0.000650406504065032
+cc2,creditcard(2%),creditcard,7,piMCC,pi-MCC,1.0,10.0,0.09090909090909091,hgb_d6,0.16731707317073172,0.16796747967479675,0.000650406504065032
+cc2,creditcard(2%),creditcard,7,SoftMCC,SoftMCC,1.0,10.0,0.09090909090909091,hgb_d3,0.16796747967479675,0.16796747967479675,0.0
+cc2,creditcard(2%),creditcard,7,MCC_05,MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d3,0.16796747967479675,0.16796747967479675,0.0
+cc2,creditcard(2%),creditcard,7,F1_05,F1@0.5,1.0,10.0,0.09090909090909091,hgb_d3,0.16796747967479675,0.16796747967479675,0.0
+cc2,creditcard(2%),creditcard,7,AUROC,AUROC,1.0,10.0,0.09090909090909091,hgb_d6,0.16731707317073172,0.16796747967479675,0.000650406504065032
+cc2,creditcard(2%),creditcard,7,AUPRC,AUPRC,1.0,10.0,0.09090909090909091,hgb_d6,0.16731707317073172,0.16796747967479675,0.000650406504065032
+cc2,creditcard(2%),creditcard,7,Brier_neg,Brier,1.0,10.0,0.09090909090909091,hgb_d3,0.16796747967479675,0.16796747967479675,0.0
+cc2,creditcard(2%),creditcard,7,HardCostMCC_05,hard weighted MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d3,0.16796747967479675,0.16796747967479675,0.0
+cc2,creditcard(2%),creditcard,7,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d3,0.16796747967479675,0.16796747967479675,0.0
+cc2,creditcard(2%),creditcard,7,CostNB,validation cost-net-benefit selector,1.0,10.0,0.09090909090909091,hgb_d3,0.16796747967479675,0.16796747967479675,0.0
+cc2,creditcard(2%),creditcard,7,OptNB,threshold-optimized validation net-benefit selector,1.0,10.0,0.09090909090909091,hgb_d3,0.16796747967479675,0.16796747967479675,0.0
+cc2,creditcard(2%),creditcard,8,csSoftMCC,cs-SoftMCC,1.0,10.0,0.09090909090909091,hgb_d3,0.17577235772357724,0.17609756097560975,0.0003252032520325021
+cc2,creditcard(2%),creditcard,8,piMCC,pi-MCC,1.0,10.0,0.09090909090909091,hgb_d3,0.17577235772357724,0.17609756097560975,0.0003252032520325021
+cc2,creditcard(2%),creditcard,8,SoftMCC,SoftMCC,1.0,10.0,0.09090909090909091,hgb_d3,0.17577235772357724,0.17609756097560975,0.0003252032520325021
+cc2,creditcard(2%),creditcard,8,MCC_05,MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d3,0.17577235772357724,0.17609756097560975,0.0003252032520325021
+cc2,creditcard(2%),creditcard,8,F1_05,F1@0.5,1.0,10.0,0.09090909090909091,hgb_d3,0.17577235772357724,0.17609756097560975,0.0003252032520325021
+cc2,creditcard(2%),creditcard,8,AUROC,AUROC,1.0,10.0,0.09090909090909091,hgb_d6,0.17609756097560975,0.17609756097560975,0.0
+cc2,creditcard(2%),creditcard,8,AUPRC,AUPRC,1.0,10.0,0.09090909090909091,hgb_d6,0.17609756097560975,0.17609756097560975,0.0
+cc2,creditcard(2%),creditcard,8,Brier_neg,Brier,1.0,10.0,0.09090909090909091,hgb_d3,0.17577235772357724,0.17609756097560975,0.0003252032520325021
+cc2,creditcard(2%),creditcard,8,HardCostMCC_05,hard weighted MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d3,0.17577235772357724,0.17609756097560975,0.0003252032520325021
+cc2,creditcard(2%),creditcard,8,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d3,0.17577235772357724,0.17609756097560975,0.0003252032520325021
+cc2,creditcard(2%),creditcard,8,CostNB,validation cost-net-benefit selector,1.0,10.0,0.09090909090909091,hgb_d3,0.17577235772357724,0.17609756097560975,0.0003252032520325021
+cc2,creditcard(2%),creditcard,8,OptNB,threshold-optimized validation net-benefit selector,1.0,10.0,0.09090909090909091,logreg_C0.1,0.17382113821138212,0.17609756097560975,0.002276422764227626
+cc2,creditcard(2%),creditcard,9,csSoftMCC,cs-SoftMCC,1.0,10.0,0.09090909090909091,hgb_d6,0.171869918699187,0.1734959349593496,0.0016260162601625938
+cc2,creditcard(2%),creditcard,9,piMCC,pi-MCC,1.0,10.0,0.09090909090909091,hgb_d6,0.171869918699187,0.1734959349593496,0.0016260162601625938
+cc2,creditcard(2%),creditcard,9,SoftMCC,SoftMCC,1.0,10.0,0.09090909090909091,hgb_d6,0.171869918699187,0.1734959349593496,0.0016260162601625938
+cc2,creditcard(2%),creditcard,9,MCC_05,MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d3,0.1734959349593496,0.1734959349593496,0.0
+cc2,creditcard(2%),creditcard,9,F1_05,F1@0.5,1.0,10.0,0.09090909090909091,hgb_d3,0.1734959349593496,0.1734959349593496,0.0
+cc2,creditcard(2%),creditcard,9,AUROC,AUROC,1.0,10.0,0.09090909090909091,hgb_d6,0.171869918699187,0.1734959349593496,0.0016260162601625938
+cc2,creditcard(2%),creditcard,9,AUPRC,AUPRC,1.0,10.0,0.09090909090909091,hgb_d3,0.1734959349593496,0.1734959349593496,0.0
+cc2,creditcard(2%),creditcard,9,Brier_neg,Brier,1.0,10.0,0.09090909090909091,hgb_d6,0.171869918699187,0.1734959349593496,0.0016260162601625938
+cc2,creditcard(2%),creditcard,9,HardCostMCC_05,hard weighted MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d3,0.1734959349593496,0.1734959349593496,0.0
+cc2,creditcard(2%),creditcard,9,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d3,0.1734959349593496,0.1734959349593496,0.0
+cc2,creditcard(2%),creditcard,9,CostNB,validation cost-net-benefit selector,1.0,10.0,0.09090909090909091,hgb_d6,0.171869918699187,0.1734959349593496,0.0016260162601625938
+cc2,creditcard(2%),creditcard,9,OptNB,threshold-optimized validation net-benefit selector,1.0,10.0,0.09090909090909091,hgb_d6,0.171869918699187,0.1734959349593496,0.0016260162601625938
+cc2,creditcard(2%),creditcard,10,csSoftMCC,cs-SoftMCC,1.0,10.0,0.09090909090909091,hgb_d6,0.17203252032520325,0.1730081300813008,0.0009756097560975618
+cc2,creditcard(2%),creditcard,10,piMCC,pi-MCC,1.0,10.0,0.09090909090909091,hgb_d6,0.17203252032520325,0.1730081300813008,0.0009756097560975618
+cc2,creditcard(2%),creditcard,10,SoftMCC,SoftMCC,1.0,10.0,0.09090909090909091,hgb_d6,0.17203252032520325,0.1730081300813008,0.0009756097560975618
+cc2,creditcard(2%),creditcard,10,MCC_05,MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d3,0.17284552845528456,0.1730081300813008,0.00016260162601625106
+cc2,creditcard(2%),creditcard,10,F1_05,F1@0.5,1.0,10.0,0.09090909090909091,hgb_d3,0.17284552845528456,0.1730081300813008,0.00016260162601625106
+cc2,creditcard(2%),creditcard,10,AUROC,AUROC,1.0,10.0,0.09090909090909091,hgb_d3,0.17284552845528456,0.1730081300813008,0.00016260162601625106
+cc2,creditcard(2%),creditcard,10,AUPRC,AUPRC,1.0,10.0,0.09090909090909091,hgb_d3,0.17284552845528456,0.1730081300813008,0.00016260162601625106
+cc2,creditcard(2%),creditcard,10,Brier_neg,Brier,1.0,10.0,0.09090909090909091,hgb_d6,0.17203252032520325,0.1730081300813008,0.0009756097560975618
+cc2,creditcard(2%),creditcard,10,HardCostMCC_05,hard weighted MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d3,0.17284552845528456,0.1730081300813008,0.00016260162601625106
+cc2,creditcard(2%),creditcard,10,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d3,0.17284552845528456,0.1730081300813008,0.00016260162601625106
+cc2,creditcard(2%),creditcard,10,CostNB,validation cost-net-benefit selector,1.0,10.0,0.09090909090909091,hgb_d6,0.17203252032520325,0.1730081300813008,0.0009756097560975618
+cc2,creditcard(2%),creditcard,10,OptNB,threshold-optimized validation net-benefit selector,1.0,10.0,0.09090909090909091,hgb_d3,0.17284552845528456,0.1730081300813008,0.00016260162601625106
+cc2,creditcard(2%),creditcard,11,csSoftMCC,cs-SoftMCC,1.0,10.0,0.09090909090909091,hgb_d3,0.1653658536585366,0.16926829268292684,0.0039024390243902474
+cc2,creditcard(2%),creditcard,11,piMCC,pi-MCC,1.0,10.0,0.09090909090909091,hgb_d3,0.1653658536585366,0.16926829268292684,0.0039024390243902474
+cc2,creditcard(2%),creditcard,11,SoftMCC,SoftMCC,1.0,10.0,0.09090909090909091,logreg_C0.1,0.1678048780487805,0.16926829268292684,0.0014634146341463428
+cc2,creditcard(2%),creditcard,11,MCC_05,MCC@0.5,1.0,10.0,0.09090909090909091,logreg_C0.1,0.1678048780487805,0.16926829268292684,0.0014634146341463428
+cc2,creditcard(2%),creditcard,11,F1_05,F1@0.5,1.0,10.0,0.09090909090909091,logreg_C0.1,0.1678048780487805,0.16926829268292684,0.0014634146341463428
+cc2,creditcard(2%),creditcard,11,AUROC,AUROC,1.0,10.0,0.09090909090909091,hgb_d3,0.1653658536585366,0.16926829268292684,0.0039024390243902474
+cc2,creditcard(2%),creditcard,11,AUPRC,AUPRC,1.0,10.0,0.09090909090909091,logreg_C1.0,0.16341463414634147,0.16926829268292684,0.005853658536585371
+cc2,creditcard(2%),creditcard,11,Brier_neg,Brier,1.0,10.0,0.09090909090909091,hgb_d6,0.16926829268292684,0.16926829268292684,0.0
+cc2,creditcard(2%),creditcard,11,HardCostMCC_05,hard weighted MCC@0.5,1.0,10.0,0.09090909090909091,logreg_C0.1,0.1678048780487805,0.16926829268292684,0.0014634146341463428
+cc2,creditcard(2%),creditcard,11,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,10.0,0.09090909090909091,logreg_C0.1,0.1678048780487805,0.16926829268292684,0.0014634146341463428
+cc2,creditcard(2%),creditcard,11,CostNB,validation cost-net-benefit selector,1.0,10.0,0.09090909090909091,hgb_d3,0.1653658536585366,0.16926829268292684,0.0039024390243902474
+cc2,creditcard(2%),creditcard,11,OptNB,threshold-optimized validation net-benefit selector,1.0,10.0,0.09090909090909091,logreg_C1.0,0.16341463414634147,0.16926829268292684,0.005853658536585371
+synth10,synth(10%),synthetic,0,csSoftMCC,cs-SoftMCC,1.0,5.0,0.16666666666666666,hgb_d6,0.366,0.385,0.019000000000000017
+synth10,synth(10%),synthetic,0,piMCC,pi-MCC,1.0,5.0,0.16666666666666666,hgb_d6,0.366,0.385,0.019000000000000017
+synth10,synth(10%),synthetic,0,SoftMCC,SoftMCC,1.0,5.0,0.16666666666666666,hgb_d6,0.366,0.385,0.019000000000000017
+synth10,synth(10%),synthetic,0,MCC_05,MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.366,0.385,0.019000000000000017
+synth10,synth(10%),synthetic,0,F1_05,F1@0.5,1.0,5.0,0.16666666666666666,hgb_d3,0.385,0.385,0.0
+synth10,synth(10%),synthetic,0,AUROC,AUROC,1.0,5.0,0.16666666666666666,hgb_d6,0.366,0.385,0.019000000000000017
+synth10,synth(10%),synthetic,0,AUPRC,AUPRC,1.0,5.0,0.16666666666666666,hgb_d6,0.366,0.385,0.019000000000000017
+synth10,synth(10%),synthetic,0,Brier_neg,Brier,1.0,5.0,0.16666666666666666,hgb_d6,0.366,0.385,0.019000000000000017
+synth10,synth(10%),synthetic,0,HardCostMCC_05,hard weighted MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d3,0.385,0.385,0.0
+synth10,synth(10%),synthetic,0,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d3,0.385,0.385,0.0
+synth10,synth(10%),synthetic,0,CostNB,validation cost-net-benefit selector,1.0,5.0,0.16666666666666666,hgb_d6,0.366,0.385,0.019000000000000017
+synth10,synth(10%),synthetic,0,OptNB,threshold-optimized validation net-benefit selector,1.0,5.0,0.16666666666666666,hgb_d6,0.366,0.385,0.019000000000000017
+synth10,synth(10%),synthetic,1,csSoftMCC,cs-SoftMCC,1.0,5.0,0.16666666666666666,hgb_d6,0.365,0.373,0.008000000000000007
+synth10,synth(10%),synthetic,1,piMCC,pi-MCC,1.0,5.0,0.16666666666666666,hgb_d6,0.365,0.373,0.008000000000000007
+synth10,synth(10%),synthetic,1,SoftMCC,SoftMCC,1.0,5.0,0.16666666666666666,hgb_d6,0.365,0.373,0.008000000000000007
+synth10,synth(10%),synthetic,1,MCC_05,MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.365,0.373,0.008000000000000007
+synth10,synth(10%),synthetic,1,F1_05,F1@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.365,0.373,0.008000000000000007
+synth10,synth(10%),synthetic,1,AUROC,AUROC,1.0,5.0,0.16666666666666666,hgb_d6,0.365,0.373,0.008000000000000007
+synth10,synth(10%),synthetic,1,AUPRC,AUPRC,1.0,5.0,0.16666666666666666,hgb_d6,0.365,0.373,0.008000000000000007
+synth10,synth(10%),synthetic,1,Brier_neg,Brier,1.0,5.0,0.16666666666666666,hgb_d6,0.365,0.373,0.008000000000000007
+synth10,synth(10%),synthetic,1,HardCostMCC_05,hard weighted MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.365,0.373,0.008000000000000007
+synth10,synth(10%),synthetic,1,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.365,0.373,0.008000000000000007
+synth10,synth(10%),synthetic,1,CostNB,validation cost-net-benefit selector,1.0,5.0,0.16666666666666666,hgb_d3,0.373,0.373,0.0
+synth10,synth(10%),synthetic,1,OptNB,threshold-optimized validation net-benefit selector,1.0,5.0,0.16666666666666666,hgb_d3,0.373,0.373,0.0
+synth10,synth(10%),synthetic,2,csSoftMCC,cs-SoftMCC,1.0,5.0,0.16666666666666666,hgb_d6,0.357,0.357,0.0
+synth10,synth(10%),synthetic,2,piMCC,pi-MCC,1.0,5.0,0.16666666666666666,hgb_d6,0.357,0.357,0.0
+synth10,synth(10%),synthetic,2,SoftMCC,SoftMCC,1.0,5.0,0.16666666666666666,hgb_d6,0.357,0.357,0.0
+synth10,synth(10%),synthetic,2,MCC_05,MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.357,0.357,0.0
+synth10,synth(10%),synthetic,2,F1_05,F1@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.357,0.357,0.0
+synth10,synth(10%),synthetic,2,AUROC,AUROC,1.0,5.0,0.16666666666666666,hgb_d6,0.357,0.357,0.0
+synth10,synth(10%),synthetic,2,AUPRC,AUPRC,1.0,5.0,0.16666666666666666,hgb_d6,0.357,0.357,0.0
+synth10,synth(10%),synthetic,2,Brier_neg,Brier,1.0,5.0,0.16666666666666666,hgb_d6,0.357,0.357,0.0
+synth10,synth(10%),synthetic,2,HardCostMCC_05,hard weighted MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.357,0.357,0.0
+synth10,synth(10%),synthetic,2,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.357,0.357,0.0
+synth10,synth(10%),synthetic,2,CostNB,validation cost-net-benefit selector,1.0,5.0,0.16666666666666666,hgb_d6,0.357,0.357,0.0
+synth10,synth(10%),synthetic,2,OptNB,threshold-optimized validation net-benefit selector,1.0,5.0,0.16666666666666666,hgb_d3,0.338,0.357,0.01899999999999996
+synth10,synth(10%),synthetic,3,csSoftMCC,cs-SoftMCC,1.0,5.0,0.16666666666666666,hgb_d6,0.365,0.365,0.0
+synth10,synth(10%),synthetic,3,piMCC,pi-MCC,1.0,5.0,0.16666666666666666,hgb_d6,0.365,0.365,0.0
+synth10,synth(10%),synthetic,3,SoftMCC,SoftMCC,1.0,5.0,0.16666666666666666,hgb_d6,0.365,0.365,0.0
+synth10,synth(10%),synthetic,3,MCC_05,MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.365,0.365,0.0
+synth10,synth(10%),synthetic,3,F1_05,F1@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.365,0.365,0.0
+synth10,synth(10%),synthetic,3,AUROC,AUROC,1.0,5.0,0.16666666666666666,hgb_d6,0.365,0.365,0.0
+synth10,synth(10%),synthetic,3,AUPRC,AUPRC,1.0,5.0,0.16666666666666666,hgb_d6,0.365,0.365,0.0
+synth10,synth(10%),synthetic,3,Brier_neg,Brier,1.0,5.0,0.16666666666666666,hgb_d6,0.365,0.365,0.0
+synth10,synth(10%),synthetic,3,HardCostMCC_05,hard weighted MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.365,0.365,0.0
+synth10,synth(10%),synthetic,3,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.365,0.365,0.0
+synth10,synth(10%),synthetic,3,CostNB,validation cost-net-benefit selector,1.0,5.0,0.16666666666666666,hgb_d3,0.347,0.365,0.018000000000000016
+synth10,synth(10%),synthetic,3,OptNB,threshold-optimized validation net-benefit selector,1.0,5.0,0.16666666666666666,hgb_d6,0.365,0.365,0.0
+synth10,synth(10%),synthetic,4,csSoftMCC,cs-SoftMCC,1.0,5.0,0.16666666666666666,hgb_d6,0.358,0.365,0.007000000000000006
+synth10,synth(10%),synthetic,4,piMCC,pi-MCC,1.0,5.0,0.16666666666666666,hgb_d6,0.358,0.365,0.007000000000000006
+synth10,synth(10%),synthetic,4,SoftMCC,SoftMCC,1.0,5.0,0.16666666666666666,hgb_d6,0.358,0.365,0.007000000000000006
+synth10,synth(10%),synthetic,4,MCC_05,MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.358,0.365,0.007000000000000006
+synth10,synth(10%),synthetic,4,F1_05,F1@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.358,0.365,0.007000000000000006
+synth10,synth(10%),synthetic,4,AUROC,AUROC,1.0,5.0,0.16666666666666666,hgb_d6,0.358,0.365,0.007000000000000006
+synth10,synth(10%),synthetic,4,AUPRC,AUPRC,1.0,5.0,0.16666666666666666,hgb_d6,0.358,0.365,0.007000000000000006
+synth10,synth(10%),synthetic,4,Brier_neg,Brier,1.0,5.0,0.16666666666666666,hgb_d6,0.358,0.365,0.007000000000000006
+synth10,synth(10%),synthetic,4,HardCostMCC_05,hard weighted MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.358,0.365,0.007000000000000006
+synth10,synth(10%),synthetic,4,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.358,0.365,0.007000000000000006
+synth10,synth(10%),synthetic,4,CostNB,validation cost-net-benefit selector,1.0,5.0,0.16666666666666666,hgb_d6,0.358,0.365,0.007000000000000006
+synth10,synth(10%),synthetic,4,OptNB,threshold-optimized validation net-benefit selector,1.0,5.0,0.16666666666666666,hgb_d6,0.358,0.365,0.007000000000000006
+synth10,synth(10%),synthetic,5,csSoftMCC,cs-SoftMCC,1.0,5.0,0.16666666666666666,hgb_d6,0.36,0.36,0.0
+synth10,synth(10%),synthetic,5,piMCC,pi-MCC,1.0,5.0,0.16666666666666666,hgb_d6,0.36,0.36,0.0
+synth10,synth(10%),synthetic,5,SoftMCC,SoftMCC,1.0,5.0,0.16666666666666666,hgb_d6,0.36,0.36,0.0
+synth10,synth(10%),synthetic,5,MCC_05,MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.36,0.36,0.0
+synth10,synth(10%),synthetic,5,F1_05,F1@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.36,0.36,0.0
+synth10,synth(10%),synthetic,5,AUROC,AUROC,1.0,5.0,0.16666666666666666,hgb_d6,0.36,0.36,0.0
+synth10,synth(10%),synthetic,5,AUPRC,AUPRC,1.0,5.0,0.16666666666666666,hgb_d6,0.36,0.36,0.0
+synth10,synth(10%),synthetic,5,Brier_neg,Brier,1.0,5.0,0.16666666666666666,hgb_d6,0.36,0.36,0.0
+synth10,synth(10%),synthetic,5,HardCostMCC_05,hard weighted MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.36,0.36,0.0
+synth10,synth(10%),synthetic,5,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.36,0.36,0.0
+synth10,synth(10%),synthetic,5,CostNB,validation cost-net-benefit selector,1.0,5.0,0.16666666666666666,hgb_d3,0.331,0.36,0.02899999999999997
+synth10,synth(10%),synthetic,5,OptNB,threshold-optimized validation net-benefit selector,1.0,5.0,0.16666666666666666,hgb_d3,0.331,0.36,0.02899999999999997
+synth10,synth(10%),synthetic,6,csSoftMCC,cs-SoftMCC,1.0,5.0,0.16666666666666666,hgb_d6,0.323,0.323,0.0
+synth10,synth(10%),synthetic,6,piMCC,pi-MCC,1.0,5.0,0.16666666666666666,hgb_d6,0.323,0.323,0.0
+synth10,synth(10%),synthetic,6,SoftMCC,SoftMCC,1.0,5.0,0.16666666666666666,hgb_d6,0.323,0.323,0.0
+synth10,synth(10%),synthetic,6,MCC_05,MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.323,0.323,0.0
+synth10,synth(10%),synthetic,6,F1_05,F1@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.323,0.323,0.0
+synth10,synth(10%),synthetic,6,AUROC,AUROC,1.0,5.0,0.16666666666666666,hgb_d6,0.323,0.323,0.0
+synth10,synth(10%),synthetic,6,AUPRC,AUPRC,1.0,5.0,0.16666666666666666,hgb_d6,0.323,0.323,0.0
+synth10,synth(10%),synthetic,6,Brier_neg,Brier,1.0,5.0,0.16666666666666666,hgb_d6,0.323,0.323,0.0
+synth10,synth(10%),synthetic,6,HardCostMCC_05,hard weighted MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.323,0.323,0.0
+synth10,synth(10%),synthetic,6,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.323,0.323,0.0
+synth10,synth(10%),synthetic,6,CostNB,validation cost-net-benefit selector,1.0,5.0,0.16666666666666666,hgb_d6,0.323,0.323,0.0
+synth10,synth(10%),synthetic,6,OptNB,threshold-optimized validation net-benefit selector,1.0,5.0,0.16666666666666666,hgb_d6,0.323,0.323,0.0
+synth10,synth(10%),synthetic,7,csSoftMCC,cs-SoftMCC,1.0,5.0,0.16666666666666666,hgb_d6,0.377,0.377,0.0
+synth10,synth(10%),synthetic,7,piMCC,pi-MCC,1.0,5.0,0.16666666666666666,hgb_d6,0.377,0.377,0.0
+synth10,synth(10%),synthetic,7,SoftMCC,SoftMCC,1.0,5.0,0.16666666666666666,hgb_d6,0.377,0.377,0.0
+synth10,synth(10%),synthetic,7,MCC_05,MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.377,0.377,0.0
+synth10,synth(10%),synthetic,7,F1_05,F1@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.377,0.377,0.0
+synth10,synth(10%),synthetic,7,AUROC,AUROC,1.0,5.0,0.16666666666666666,hgb_d6,0.377,0.377,0.0
+synth10,synth(10%),synthetic,7,AUPRC,AUPRC,1.0,5.0,0.16666666666666666,hgb_d6,0.377,0.377,0.0
+synth10,synth(10%),synthetic,7,Brier_neg,Brier,1.0,5.0,0.16666666666666666,hgb_d6,0.377,0.377,0.0
+synth10,synth(10%),synthetic,7,HardCostMCC_05,hard weighted MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.377,0.377,0.0
+synth10,synth(10%),synthetic,7,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.377,0.377,0.0
+synth10,synth(10%),synthetic,7,CostNB,validation cost-net-benefit selector,1.0,5.0,0.16666666666666666,hgb_d6,0.377,0.377,0.0
+synth10,synth(10%),synthetic,7,OptNB,threshold-optimized validation net-benefit selector,1.0,5.0,0.16666666666666666,hgb_d6,0.377,0.377,0.0
+synth10,synth(10%),synthetic,8,csSoftMCC,cs-SoftMCC,1.0,5.0,0.16666666666666666,hgb_d6,0.366,0.366,0.0
+synth10,synth(10%),synthetic,8,piMCC,pi-MCC,1.0,5.0,0.16666666666666666,hgb_d6,0.366,0.366,0.0
+synth10,synth(10%),synthetic,8,SoftMCC,SoftMCC,1.0,5.0,0.16666666666666666,hgb_d6,0.366,0.366,0.0
+synth10,synth(10%),synthetic,8,MCC_05,MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.366,0.366,0.0
+synth10,synth(10%),synthetic,8,F1_05,F1@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.366,0.366,0.0
+synth10,synth(10%),synthetic,8,AUROC,AUROC,1.0,5.0,0.16666666666666666,hgb_d3,0.347,0.366,0.019000000000000017
+synth10,synth(10%),synthetic,8,AUPRC,AUPRC,1.0,5.0,0.16666666666666666,hgb_d6,0.366,0.366,0.0
+synth10,synth(10%),synthetic,8,Brier_neg,Brier,1.0,5.0,0.16666666666666666,hgb_d6,0.366,0.366,0.0
+synth10,synth(10%),synthetic,8,HardCostMCC_05,hard weighted MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.366,0.366,0.0
+synth10,synth(10%),synthetic,8,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.366,0.366,0.0
+synth10,synth(10%),synthetic,8,CostNB,validation cost-net-benefit selector,1.0,5.0,0.16666666666666666,hgb_d6,0.366,0.366,0.0
+synth10,synth(10%),synthetic,8,OptNB,threshold-optimized validation net-benefit selector,1.0,5.0,0.16666666666666666,hgb_d3,0.347,0.366,0.019000000000000017
+synth10,synth(10%),synthetic,9,csSoftMCC,cs-SoftMCC,1.0,5.0,0.16666666666666666,hgb_d6,0.37,0.372,0.0020000000000000018
+synth10,synth(10%),synthetic,9,piMCC,pi-MCC,1.0,5.0,0.16666666666666666,hgb_d6,0.37,0.372,0.0020000000000000018
+synth10,synth(10%),synthetic,9,SoftMCC,SoftMCC,1.0,5.0,0.16666666666666666,hgb_d6,0.37,0.372,0.0020000000000000018
+synth10,synth(10%),synthetic,9,MCC_05,MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.37,0.372,0.0020000000000000018
+synth10,synth(10%),synthetic,9,F1_05,F1@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.37,0.372,0.0020000000000000018
+synth10,synth(10%),synthetic,9,AUROC,AUROC,1.0,5.0,0.16666666666666666,hgb_d6,0.37,0.372,0.0020000000000000018
+synth10,synth(10%),synthetic,9,AUPRC,AUPRC,1.0,5.0,0.16666666666666666,hgb_d6,0.37,0.372,0.0020000000000000018
+synth10,synth(10%),synthetic,9,Brier_neg,Brier,1.0,5.0,0.16666666666666666,hgb_d6,0.37,0.372,0.0020000000000000018
+synth10,synth(10%),synthetic,9,HardCostMCC_05,hard weighted MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.37,0.372,0.0020000000000000018
+synth10,synth(10%),synthetic,9,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.37,0.372,0.0020000000000000018
+synth10,synth(10%),synthetic,9,CostNB,validation cost-net-benefit selector,1.0,5.0,0.16666666666666666,hgb_d6,0.37,0.372,0.0020000000000000018
+synth10,synth(10%),synthetic,9,OptNB,threshold-optimized validation net-benefit selector,1.0,5.0,0.16666666666666666,hgb_d3,0.372,0.372,0.0
+synth10,synth(10%),synthetic,10,csSoftMCC,cs-SoftMCC,1.0,5.0,0.16666666666666666,hgb_d3,0.333,0.34,0.007000000000000006
+synth10,synth(10%),synthetic,10,piMCC,pi-MCC,1.0,5.0,0.16666666666666666,hgb_d3,0.333,0.34,0.007000000000000006
+synth10,synth(10%),synthetic,10,SoftMCC,SoftMCC,1.0,5.0,0.16666666666666666,hgb_d3,0.333,0.34,0.007000000000000006
+synth10,synth(10%),synthetic,10,MCC_05,MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d3,0.333,0.34,0.007000000000000006
+synth10,synth(10%),synthetic,10,F1_05,F1@0.5,1.0,5.0,0.16666666666666666,hgb_d3,0.333,0.34,0.007000000000000006
+synth10,synth(10%),synthetic,10,AUROC,AUROC,1.0,5.0,0.16666666666666666,hgb_d3,0.333,0.34,0.007000000000000006
+synth10,synth(10%),synthetic,10,AUPRC,AUPRC,1.0,5.0,0.16666666666666666,hgb_d3,0.333,0.34,0.007000000000000006
+synth10,synth(10%),synthetic,10,Brier_neg,Brier,1.0,5.0,0.16666666666666666,hgb_d3,0.333,0.34,0.007000000000000006
+synth10,synth(10%),synthetic,10,HardCostMCC_05,hard weighted MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d3,0.333,0.34,0.007000000000000006
+synth10,synth(10%),synthetic,10,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d3,0.333,0.34,0.007000000000000006
+synth10,synth(10%),synthetic,10,CostNB,validation cost-net-benefit selector,1.0,5.0,0.16666666666666666,hgb_d3,0.333,0.34,0.007000000000000006
+synth10,synth(10%),synthetic,10,OptNB,threshold-optimized validation net-benefit selector,1.0,5.0,0.16666666666666666,hgb_d3,0.333,0.34,0.007000000000000006
+synth10,synth(10%),synthetic,11,csSoftMCC,cs-SoftMCC,1.0,5.0,0.16666666666666666,hgb_d6,0.369,0.369,0.0
+synth10,synth(10%),synthetic,11,piMCC,pi-MCC,1.0,5.0,0.16666666666666666,hgb_d6,0.369,0.369,0.0
+synth10,synth(10%),synthetic,11,SoftMCC,SoftMCC,1.0,5.0,0.16666666666666666,hgb_d6,0.369,0.369,0.0
+synth10,synth(10%),synthetic,11,MCC_05,MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.369,0.369,0.0
+synth10,synth(10%),synthetic,11,F1_05,F1@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.369,0.369,0.0
+synth10,synth(10%),synthetic,11,AUROC,AUROC,1.0,5.0,0.16666666666666666,hgb_d6,0.369,0.369,0.0
+synth10,synth(10%),synthetic,11,AUPRC,AUPRC,1.0,5.0,0.16666666666666666,hgb_d6,0.369,0.369,0.0
+synth10,synth(10%),synthetic,11,Brier_neg,Brier,1.0,5.0,0.16666666666666666,hgb_d6,0.369,0.369,0.0
+synth10,synth(10%),synthetic,11,HardCostMCC_05,hard weighted MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.369,0.369,0.0
+synth10,synth(10%),synthetic,11,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,5.0,0.16666666666666666,hgb_d6,0.369,0.369,0.0
+synth10,synth(10%),synthetic,11,CostNB,validation cost-net-benefit selector,1.0,5.0,0.16666666666666666,hgb_d6,0.369,0.369,0.0
+synth10,synth(10%),synthetic,11,OptNB,threshold-optimized validation net-benefit selector,1.0,5.0,0.16666666666666666,hgb_d6,0.369,0.369,0.0
+synth2,synth(2%),synthetic,0,csSoftMCC,cs-SoftMCC,1.0,10.0,0.09090909090909091,hgb_d6,0.067,0.1,0.033
+synth2,synth(2%),synthetic,0,piMCC,pi-MCC,1.0,10.0,0.09090909090909091,hgb_d6,0.067,0.1,0.033
+synth2,synth(2%),synthetic,0,SoftMCC,SoftMCC,1.0,10.0,0.09090909090909091,hgb_d6,0.067,0.1,0.033
+synth2,synth(2%),synthetic,0,MCC_05,MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d6,0.067,0.1,0.033
+synth2,synth(2%),synthetic,0,F1_05,F1@0.5,1.0,10.0,0.09090909090909091,hgb_d6,0.067,0.1,0.033
+synth2,synth(2%),synthetic,0,AUROC,AUROC,1.0,10.0,0.09090909090909091,hgb_d6,0.067,0.1,0.033
+synth2,synth(2%),synthetic,0,AUPRC,AUPRC,1.0,10.0,0.09090909090909091,hgb_d6,0.067,0.1,0.033
+synth2,synth(2%),synthetic,0,Brier_neg,Brier,1.0,10.0,0.09090909090909091,hgb_d6,0.067,0.1,0.033
+synth2,synth(2%),synthetic,0,HardCostMCC_05,hard weighted MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d6,0.067,0.1,0.033
+synth2,synth(2%),synthetic,0,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d6,0.067,0.1,0.033
+synth2,synth(2%),synthetic,0,CostNB,validation cost-net-benefit selector,1.0,10.0,0.09090909090909091,hgb_d3,0.057,0.1,0.043000000000000003
+synth2,synth(2%),synthetic,0,OptNB,threshold-optimized validation net-benefit selector,1.0,10.0,0.09090909090909091,hgb_d6,0.067,0.1,0.033
+synth2,synth(2%),synthetic,1,csSoftMCC,cs-SoftMCC,1.0,10.0,0.09090909090909091,hgb_d6,0.077,0.077,0.0
+synth2,synth(2%),synthetic,1,piMCC,pi-MCC,1.0,10.0,0.09090909090909091,hgb_d6,0.077,0.077,0.0
+synth2,synth(2%),synthetic,1,SoftMCC,SoftMCC,1.0,10.0,0.09090909090909091,hgb_d6,0.077,0.077,0.0
+synth2,synth(2%),synthetic,1,MCC_05,MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d6,0.077,0.077,0.0
+synth2,synth(2%),synthetic,1,F1_05,F1@0.5,1.0,10.0,0.09090909090909091,hgb_d6,0.077,0.077,0.0
+synth2,synth(2%),synthetic,1,AUROC,AUROC,1.0,10.0,0.09090909090909091,hgb_d6,0.077,0.077,0.0
+synth2,synth(2%),synthetic,1,AUPRC,AUPRC,1.0,10.0,0.09090909090909091,hgb_d3,0.069,0.077,0.007999999999999993
+synth2,synth(2%),synthetic,1,Brier_neg,Brier,1.0,10.0,0.09090909090909091,hgb_d6,0.077,0.077,0.0
+synth2,synth(2%),synthetic,1,HardCostMCC_05,hard weighted MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d6,0.077,0.077,0.0
+synth2,synth(2%),synthetic,1,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d6,0.077,0.077,0.0
+synth2,synth(2%),synthetic,1,CostNB,validation cost-net-benefit selector,1.0,10.0,0.09090909090909091,hgb_d6,0.077,0.077,0.0
+synth2,synth(2%),synthetic,1,OptNB,threshold-optimized validation net-benefit selector,1.0,10.0,0.09090909090909091,logreg_C10.0,0.044,0.077,0.033
+synth2,synth(2%),synthetic,2,csSoftMCC,cs-SoftMCC,1.0,10.0,0.09090909090909091,hgb_d6,0.035,0.068,0.033
+synth2,synth(2%),synthetic,2,piMCC,pi-MCC,1.0,10.0,0.09090909090909091,hgb_d6,0.035,0.068,0.033
+synth2,synth(2%),synthetic,2,SoftMCC,SoftMCC,1.0,10.0,0.09090909090909091,hgb_d6,0.035,0.068,0.033
+synth2,synth(2%),synthetic,2,MCC_05,MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d6,0.035,0.068,0.033
+synth2,synth(2%),synthetic,2,F1_05,F1@0.5,1.0,10.0,0.09090909090909091,hgb_d6,0.035,0.068,0.033
+synth2,synth(2%),synthetic,2,AUROC,AUROC,1.0,10.0,0.09090909090909091,hgb_d3,0.006,0.068,0.062000000000000006
+synth2,synth(2%),synthetic,2,AUPRC,AUPRC,1.0,10.0,0.09090909090909091,hgb_d6,0.035,0.068,0.033
+synth2,synth(2%),synthetic,2,Brier_neg,Brier,1.0,10.0,0.09090909090909091,hgb_d6,0.035,0.068,0.033
+synth2,synth(2%),synthetic,2,HardCostMCC_05,hard weighted MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d6,0.035,0.068,0.033
+synth2,synth(2%),synthetic,2,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d6,0.035,0.068,0.033
+synth2,synth(2%),synthetic,2,CostNB,validation cost-net-benefit selector,1.0,10.0,0.09090909090909091,hgb_d3,0.006,0.068,0.062000000000000006
+synth2,synth(2%),synthetic,2,OptNB,threshold-optimized validation net-benefit selector,1.0,10.0,0.09090909090909091,hgb_d3,0.006,0.068,0.062000000000000006
+synth2,synth(2%),synthetic,3,csSoftMCC,cs-SoftMCC,1.0,10.0,0.09090909090909091,hgb_d6,0.051,0.051,0.0
+synth2,synth(2%),synthetic,3,piMCC,pi-MCC,1.0,10.0,0.09090909090909091,hgb_d6,0.051,0.051,0.0
+synth2,synth(2%),synthetic,3,SoftMCC,SoftMCC,1.0,10.0,0.09090909090909091,hgb_d6,0.051,0.051,0.0
+synth2,synth(2%),synthetic,3,MCC_05,MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d6,0.051,0.051,0.0
+synth2,synth(2%),synthetic,3,F1_05,F1@0.5,1.0,10.0,0.09090909090909091,hgb_d6,0.051,0.051,0.0
+synth2,synth(2%),synthetic,3,AUROC,AUROC,1.0,10.0,0.09090909090909091,logreg_C0.1,0.039,0.051,0.011999999999999997
+synth2,synth(2%),synthetic,3,AUPRC,AUPRC,1.0,10.0,0.09090909090909091,hgb_d6,0.051,0.051,0.0
+synth2,synth(2%),synthetic,3,Brier_neg,Brier,1.0,10.0,0.09090909090909091,hgb_d6,0.051,0.051,0.0
+synth2,synth(2%),synthetic,3,HardCostMCC_05,hard weighted MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d6,0.051,0.051,0.0
+synth2,synth(2%),synthetic,3,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d6,0.051,0.051,0.0
+synth2,synth(2%),synthetic,3,CostNB,validation cost-net-benefit selector,1.0,10.0,0.09090909090909091,hgb_d6,0.051,0.051,0.0
+synth2,synth(2%),synthetic,3,OptNB,threshold-optimized validation net-benefit selector,1.0,10.0,0.09090909090909091,logreg_C1.0,-0.001,0.051,0.052
+synth2,synth(2%),synthetic,4,csSoftMCC,cs-SoftMCC,1.0,10.0,0.09090909090909091,hgb_d3,0.07,0.08,0.009999999999999995
+synth2,synth(2%),synthetic,4,piMCC,pi-MCC,1.0,10.0,0.09090909090909091,hgb_d3,0.07,0.08,0.009999999999999995
+synth2,synth(2%),synthetic,4,SoftMCC,SoftMCC,1.0,10.0,0.09090909090909091,hgb_d3,0.07,0.08,0.009999999999999995
+synth2,synth(2%),synthetic,4,MCC_05,MCC@0.5,1.0,10.0,0.09090909090909091,logreg_C0.1,0.025,0.08,0.055
+synth2,synth(2%),synthetic,4,F1_05,F1@0.5,1.0,10.0,0.09090909090909091,logreg_C0.1,0.025,0.08,0.055
+synth2,synth(2%),synthetic,4,AUROC,AUROC,1.0,10.0,0.09090909090909091,hgb_d3,0.07,0.08,0.009999999999999995
+synth2,synth(2%),synthetic,4,AUPRC,AUPRC,1.0,10.0,0.09090909090909091,hgb_d6,0.08,0.08,0.0
+synth2,synth(2%),synthetic,4,Brier_neg,Brier,1.0,10.0,0.09090909090909091,hgb_d3,0.07,0.08,0.009999999999999995
+synth2,synth(2%),synthetic,4,HardCostMCC_05,hard weighted MCC@0.5,1.0,10.0,0.09090909090909091,logreg_C0.1,0.025,0.08,0.055
+synth2,synth(2%),synthetic,4,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,10.0,0.09090909090909091,logreg_C0.1,0.025,0.08,0.055
+synth2,synth(2%),synthetic,4,CostNB,validation cost-net-benefit selector,1.0,10.0,0.09090909090909091,hgb_d6,0.08,0.08,0.0
+synth2,synth(2%),synthetic,4,OptNB,threshold-optimized validation net-benefit selector,1.0,10.0,0.09090909090909091,hgb_d3,0.07,0.08,0.009999999999999995
+synth2,synth(2%),synthetic,5,csSoftMCC,cs-SoftMCC,1.0,10.0,0.09090909090909091,logreg_C0.1,0.026,0.054,0.028
+synth2,synth(2%),synthetic,5,piMCC,pi-MCC,1.0,10.0,0.09090909090909091,logreg_C0.1,0.026,0.054,0.028
+synth2,synth(2%),synthetic,5,SoftMCC,SoftMCC,1.0,10.0,0.09090909090909091,logreg_C0.1,0.026,0.054,0.028
+synth2,synth(2%),synthetic,5,MCC_05,MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d6,0.054,0.054,0.0
+synth2,synth(2%),synthetic,5,F1_05,F1@0.5,1.0,10.0,0.09090909090909091,logreg_C0.1,0.026,0.054,0.028
+synth2,synth(2%),synthetic,5,AUROC,AUROC,1.0,10.0,0.09090909090909091,hgb_d6,0.054,0.054,0.0
+synth2,synth(2%),synthetic,5,AUPRC,AUPRC,1.0,10.0,0.09090909090909091,hgb_d6,0.054,0.054,0.0
+synth2,synth(2%),synthetic,5,Brier_neg,Brier,1.0,10.0,0.09090909090909091,hgb_d6,0.054,0.054,0.0
+synth2,synth(2%),synthetic,5,HardCostMCC_05,hard weighted MCC@0.5,1.0,10.0,0.09090909090909091,logreg_C0.1,0.026,0.054,0.028
+synth2,synth(2%),synthetic,5,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,10.0,0.09090909090909091,logreg_C0.1,0.026,0.054,0.028
+synth2,synth(2%),synthetic,5,CostNB,validation cost-net-benefit selector,1.0,10.0,0.09090909090909091,hgb_d3,0.052,0.054,0.0020000000000000018
+synth2,synth(2%),synthetic,5,OptNB,threshold-optimized validation net-benefit selector,1.0,10.0,0.09090909090909091,hgb_d6,0.054,0.054,0.0
+synth2,synth(2%),synthetic,6,csSoftMCC,cs-SoftMCC,1.0,10.0,0.09090909090909091,hgb_d6,0.037,0.062,0.025
+synth2,synth(2%),synthetic,6,piMCC,pi-MCC,1.0,10.0,0.09090909090909091,hgb_d6,0.037,0.062,0.025
+synth2,synth(2%),synthetic,6,SoftMCC,SoftMCC,1.0,10.0,0.09090909090909091,hgb_d6,0.037,0.062,0.025
+synth2,synth(2%),synthetic,6,MCC_05,MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d6,0.037,0.062,0.025
+synth2,synth(2%),synthetic,6,F1_05,F1@0.5,1.0,10.0,0.09090909090909091,hgb_d6,0.037,0.062,0.025
+synth2,synth(2%),synthetic,6,AUROC,AUROC,1.0,10.0,0.09090909090909091,logreg_C1.0,0.016,0.062,0.046
+synth2,synth(2%),synthetic,6,AUPRC,AUPRC,1.0,10.0,0.09090909090909091,hgb_d6,0.037,0.062,0.025
+synth2,synth(2%),synthetic,6,Brier_neg,Brier,1.0,10.0,0.09090909090909091,hgb_d6,0.037,0.062,0.025
+synth2,synth(2%),synthetic,6,HardCostMCC_05,hard weighted MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d6,0.037,0.062,0.025
+synth2,synth(2%),synthetic,6,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d6,0.037,0.062,0.025
+synth2,synth(2%),synthetic,6,CostNB,validation cost-net-benefit selector,1.0,10.0,0.09090909090909091,hgb_d6,0.037,0.062,0.025
+synth2,synth(2%),synthetic,6,OptNB,threshold-optimized validation net-benefit selector,1.0,10.0,0.09090909090909091,logreg_C1.0,0.016,0.062,0.046
+synth2,synth(2%),synthetic,7,csSoftMCC,cs-SoftMCC,1.0,10.0,0.09090909090909091,hgb_d6,0.082,0.082,0.0
+synth2,synth(2%),synthetic,7,piMCC,pi-MCC,1.0,10.0,0.09090909090909091,hgb_d6,0.082,0.082,0.0
+synth2,synth(2%),synthetic,7,SoftMCC,SoftMCC,1.0,10.0,0.09090909090909091,hgb_d6,0.082,0.082,0.0
+synth2,synth(2%),synthetic,7,MCC_05,MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d6,0.082,0.082,0.0
+synth2,synth(2%),synthetic,7,F1_05,F1@0.5,1.0,10.0,0.09090909090909091,hgb_d6,0.082,0.082,0.0
+synth2,synth(2%),synthetic,7,AUROC,AUROC,1.0,10.0,0.09090909090909091,hgb_d6,0.082,0.082,0.0
+synth2,synth(2%),synthetic,7,AUPRC,AUPRC,1.0,10.0,0.09090909090909091,hgb_d6,0.082,0.082,0.0
+synth2,synth(2%),synthetic,7,Brier_neg,Brier,1.0,10.0,0.09090909090909091,hgb_d6,0.082,0.082,0.0
+synth2,synth(2%),synthetic,7,HardCostMCC_05,hard weighted MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d6,0.082,0.082,0.0
+synth2,synth(2%),synthetic,7,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d6,0.082,0.082,0.0
+synth2,synth(2%),synthetic,7,CostNB,validation cost-net-benefit selector,1.0,10.0,0.09090909090909091,hgb_d6,0.082,0.082,0.0
+synth2,synth(2%),synthetic,7,OptNB,threshold-optimized validation net-benefit selector,1.0,10.0,0.09090909090909091,hgb_d6,0.082,0.082,0.0
+synth2,synth(2%),synthetic,8,csSoftMCC,cs-SoftMCC,1.0,10.0,0.09090909090909091,hgb_d3,0.081,0.111,0.03
+synth2,synth(2%),synthetic,8,piMCC,pi-MCC,1.0,10.0,0.09090909090909091,hgb_d3,0.081,0.111,0.03
+synth2,synth(2%),synthetic,8,SoftMCC,SoftMCC,1.0,10.0,0.09090909090909091,hgb_d3,0.081,0.111,0.03
+synth2,synth(2%),synthetic,8,MCC_05,MCC@0.5,1.0,10.0,0.09090909090909091,logreg_C0.1,0.111,0.111,0.0
+synth2,synth(2%),synthetic,8,F1_05,F1@0.5,1.0,10.0,0.09090909090909091,logreg_C0.1,0.111,0.111,0.0
+synth2,synth(2%),synthetic,8,AUROC,AUROC,1.0,10.0,0.09090909090909091,logreg_C0.1,0.111,0.111,0.0
+synth2,synth(2%),synthetic,8,AUPRC,AUPRC,1.0,10.0,0.09090909090909091,hgb_d6,0.063,0.111,0.048
+synth2,synth(2%),synthetic,8,Brier_neg,Brier,1.0,10.0,0.09090909090909091,hgb_d3,0.081,0.111,0.03
+synth2,synth(2%),synthetic,8,HardCostMCC_05,hard weighted MCC@0.5,1.0,10.0,0.09090909090909091,logreg_C0.1,0.111,0.111,0.0
+synth2,synth(2%),synthetic,8,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,10.0,0.09090909090909091,logreg_C0.1,0.111,0.111,0.0
+synth2,synth(2%),synthetic,8,CostNB,validation cost-net-benefit selector,1.0,10.0,0.09090909090909091,logreg_C1.0,0.104,0.111,0.007000000000000006
+synth2,synth(2%),synthetic,8,OptNB,threshold-optimized validation net-benefit selector,1.0,10.0,0.09090909090909091,hgb_d3,0.081,0.111,0.03
+synth2,synth(2%),synthetic,9,csSoftMCC,cs-SoftMCC,1.0,10.0,0.09090909090909091,hgb_d6,0.079,0.088,0.008999999999999994
+synth2,synth(2%),synthetic,9,piMCC,pi-MCC,1.0,10.0,0.09090909090909091,hgb_d6,0.079,0.088,0.008999999999999994
+synth2,synth(2%),synthetic,9,SoftMCC,SoftMCC,1.0,10.0,0.09090909090909091,hgb_d6,0.079,0.088,0.008999999999999994
+synth2,synth(2%),synthetic,9,MCC_05,MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d3,0.088,0.088,0.0
+synth2,synth(2%),synthetic,9,F1_05,F1@0.5,1.0,10.0,0.09090909090909091,hgb_d3,0.088,0.088,0.0
+synth2,synth(2%),synthetic,9,AUROC,AUROC,1.0,10.0,0.09090909090909091,hgb_d6,0.079,0.088,0.008999999999999994
+synth2,synth(2%),synthetic,9,AUPRC,AUPRC,1.0,10.0,0.09090909090909091,hgb_d3,0.088,0.088,0.0
+synth2,synth(2%),synthetic,9,Brier_neg,Brier,1.0,10.0,0.09090909090909091,hgb_d3,0.088,0.088,0.0
+synth2,synth(2%),synthetic,9,HardCostMCC_05,hard weighted MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d3,0.088,0.088,0.0
+synth2,synth(2%),synthetic,9,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d3,0.088,0.088,0.0
+synth2,synth(2%),synthetic,9,CostNB,validation cost-net-benefit selector,1.0,10.0,0.09090909090909091,hgb_d6,0.079,0.088,0.008999999999999994
+synth2,synth(2%),synthetic,9,OptNB,threshold-optimized validation net-benefit selector,1.0,10.0,0.09090909090909091,hgb_d6,0.079,0.088,0.008999999999999994
+synth2,synth(2%),synthetic,10,csSoftMCC,cs-SoftMCC,1.0,10.0,0.09090909090909091,hgb_d3,0.07,0.092,0.021999999999999992
+synth2,synth(2%),synthetic,10,piMCC,pi-MCC,1.0,10.0,0.09090909090909091,hgb_d3,0.07,0.092,0.021999999999999992
+synth2,synth(2%),synthetic,10,SoftMCC,SoftMCC,1.0,10.0,0.09090909090909091,hgb_d3,0.07,0.092,0.021999999999999992
+synth2,synth(2%),synthetic,10,MCC_05,MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d3,0.07,0.092,0.021999999999999992
+synth2,synth(2%),synthetic,10,F1_05,F1@0.5,1.0,10.0,0.09090909090909091,hgb_d3,0.07,0.092,0.021999999999999992
+synth2,synth(2%),synthetic,10,AUROC,AUROC,1.0,10.0,0.09090909090909091,hgb_d3,0.07,0.092,0.021999999999999992
+synth2,synth(2%),synthetic,10,AUPRC,AUPRC,1.0,10.0,0.09090909090909091,logreg_C0.1,0.064,0.092,0.027999999999999997
+synth2,synth(2%),synthetic,10,Brier_neg,Brier,1.0,10.0,0.09090909090909091,hgb_d3,0.07,0.092,0.021999999999999992
+synth2,synth(2%),synthetic,10,HardCostMCC_05,hard weighted MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d3,0.07,0.092,0.021999999999999992
+synth2,synth(2%),synthetic,10,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d3,0.07,0.092,0.021999999999999992
+synth2,synth(2%),synthetic,10,CostNB,validation cost-net-benefit selector,1.0,10.0,0.09090909090909091,logreg_C0.1,0.064,0.092,0.027999999999999997
+synth2,synth(2%),synthetic,10,OptNB,threshold-optimized validation net-benefit selector,1.0,10.0,0.09090909090909091,hgb_d3,0.07,0.092,0.021999999999999992
+synth2,synth(2%),synthetic,11,csSoftMCC,cs-SoftMCC,1.0,10.0,0.09090909090909091,hgb_d6,0.068,0.073,0.0049999999999999906
+synth2,synth(2%),synthetic,11,piMCC,pi-MCC,1.0,10.0,0.09090909090909091,hgb_d6,0.068,0.073,0.0049999999999999906
+synth2,synth(2%),synthetic,11,SoftMCC,SoftMCC,1.0,10.0,0.09090909090909091,hgb_d6,0.068,0.073,0.0049999999999999906
+synth2,synth(2%),synthetic,11,MCC_05,MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d3,0.073,0.073,0.0
+synth2,synth(2%),synthetic,11,F1_05,F1@0.5,1.0,10.0,0.09090909090909091,hgb_d3,0.073,0.073,0.0
+synth2,synth(2%),synthetic,11,AUROC,AUROC,1.0,10.0,0.09090909090909091,hgb_d3,0.073,0.073,0.0
+synth2,synth(2%),synthetic,11,AUPRC,AUPRC,1.0,10.0,0.09090909090909091,hgb_d6,0.068,0.073,0.0049999999999999906
+synth2,synth(2%),synthetic,11,Brier_neg,Brier,1.0,10.0,0.09090909090909091,hgb_d6,0.068,0.073,0.0049999999999999906
+synth2,synth(2%),synthetic,11,HardCostMCC_05,hard weighted MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d3,0.073,0.073,0.0
+synth2,synth(2%),synthetic,11,HardPiMCC_05,hard reference-prevalence MCC@0.5,1.0,10.0,0.09090909090909091,hgb_d3,0.073,0.073,0.0
+synth2,synth(2%),synthetic,11,CostNB,validation cost-net-benefit selector,1.0,10.0,0.09090909090909091,hgb_d3,0.073,0.073,0.0
+synth2,synth(2%),synthetic,11,OptNB,threshold-optimized validation net-benefit selector,1.0,10.0,0.09090909090909091,hgb_d6,0.068,0.073,0.0049999999999999906
