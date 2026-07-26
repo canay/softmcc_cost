@@ -1,8 +1,7 @@
 # CoRe-SoftMCC
 
-Reproducibility package for the manuscript *CoRe-SoftMCC: Cost- and
-Reference-Prevalence-Parameterized Evaluation for Risk-Asymmetric Binary
-Classification*.
+Reproducibility package for the manuscript *CoRe-SoftMCC: Exact Cost and
+Reference-Prevalence Interfaces for Risk-Asymmetric Binary Classification*.
 
 Repository: [canay/softmcc_cost](https://github.com/canay/softmcc_cost)
 
