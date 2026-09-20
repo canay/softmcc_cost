@@ -1,71 +1,52 @@
-# CoRe-SoftMCC
+# Reference-prevalence SoftMCC profiles: public replication repository
 
-Reproducibility package for the manuscript *CoRe-SoftMCC: Exact Cost and
-Reference-Prevalence Interfaces for Risk-Asymmetric Binary Classification*.
+Public replication material for the manuscript *Reference-prevalence SoftMCC profiles: Exact
+characterization and threshold-risk non-identification* (Canay).
 
-Repository: [canay/softmcc_cost](https://github.com/canay/softmcc_cost)
-
-Maintainer: [Özkan Canay, PhD](https://canay.sakarya.edu.tr/), Assistant
-Professor, Faculty of Computer and Information Sciences, Sakarya University.
-
-The paper studies CoRe-SoftMCC, one class-weighted, probability-valued SoftMCC
-functional with two operational interfaces. A false-negative/false-positive
-cost ratio defines cs-SoftMCC; a declared reference prevalence defines
-$\pi$-MCC. The included verification proves and numerically checks their exact
-mapping.
-
-## Current evidence line
-
-- `results/revision_20260717-081000/`: composite manuscript evidence. Study A,
-  the cost-ratio sweep, and the decision curve are byte-identical to the adopted
-  2026-06-22 baseline; Study B was rerun after correcting the declared split.
-- `results/logged_20260622-030552/`: adopted baseline used for the unchanged
-  result families and hash comparison.
-- `results/q1_extended_20260622-040654/`: close-selector and calibration
-  diagnostics; the historical directory name is retained for traceability.
-- `logs/revision_20260717-081000/`: immutable command outputs and metadata for
-  the corrected Study B run and analysis.
-- `docs/revision_run_20260717-081000/`: run manifest, completion status, and
-  resource report.
-
-The corrected Study B contains 864 metric rows and a 108-row split manifest.
-Its nine-regime omnibus comparison is significant, but no Holm-adjusted
-comparison against $\pi$-MCC is retained. A four-data-source-family sensitivity
-analysis is nonsignificant. These results do not support a general performance
-or stability superiority claim.
+This repository was replaced on 2026-09-20 with the artifacts of that study. The artifacts of
+the earlier cost-analysis study remain reachable in the git history at commit `99827b5`.
 
 ## Contents
 
-- `code/`: metric, experiment, analysis, table-generation, and verification
-  scripts.
-- `results/`: included result CSV/TXT evidence.
-- `logs/`: stdout, stderr, and run metadata; log contents are preserved in
-  portable text files.
-- `figs/`: generated empirical plots from the packaged result evidence.
-- `data_sample/manifests/`: dataset, cache, and split manifests; no raw
-  third-party rows.
-- `docs/`: replication boundary, result interpretation, run manifest, resource,
-  and source-data notes.
+- `code/scientific_redesign.py`: theory checks, registered units, controls, aggregation, and
+  resource capture.
+- `code/posthoc_sensitivity_20260826.py`: common-model, exact-manifold, residual, near-match,
+  and monotone-placebo checks.
+- `code/generate_redesign_figures.py`: manuscript figure generation.
+- `config/scientific_redesign_20260826_v2.json`: locked design and dataset manifest.
+- `results/canonical_results_20260826.tar.gz`: canonical main and control results, run
+  manifests, the locked configuration as executed, checksums, theory verification, and figures.
+- `results/posthoc_sensitivity_20260826_v2/`: post-hoc audit outputs with their checksums.
+- `information_resolution/`: the separately frozen resampling extension. Its design
+  configuration, run manifest, admission freeze, descriptive outputs, verification records and
+  audit scripts are published here; the raw run directories are about 920 MB and are not.
+- `requirements.txt`: package versions recorded on the run host, plus the local plotting
+  dependency.
+- `checksums.sha256`: SHA-256 of every tracked file in this repository.
 
-This repository intentionally excludes the manuscript source, bibliography,
-compiled paper, submission files, internal project state, and audit materials.
-It contains only the public-safe code, data manifests, execution records, and
-outputs needed to inspect or repeat the experiments.
+## What the runs produced
 
-## Quick verification
+The canonical main run completed 720 of 720 registered model-fit units and the negative-control
+run completed 84 of 84. The information-resolution extension completed 120 real panels and one
+synthetic panel. The post-hoc common-model, prevalence-shrinkage and monotone-placebo analyses
+are safeguards, not superiority experiments: the mathematical results rest on the exact rational
+construction and the sharp moment bounds, not on empirical pair counts.
 
-From the package root, create the pinned environment and run:
+## Verification without downloading data
 
-```powershell
-python code/verify_theory.py
-python code/verify_logged_remediation.py --stamp 20260622-030552
-python code/verify_revision_evidence.py
+From the repository root, the theory layer verifies on its own:
+
+```text
+python code/scientific_redesign.py verify-theory --output verification/theory --project-root .
 ```
 
-`verify_revision_evidence.py` checks Study B shape and split proportions, the
-four-family matrix, and SHA-256 equality of the result
-families reused from the baseline. See `REPLICATION_STEPS.md` for regeneration
-and full-refit instructions.
+## Data boundary
 
-Raw Kaggle and IoTID20 rows are not redistributed. Dataset acquisition and
-redistribution boundaries are documented in `DATASETS.md`.
+The locked configuration names OpenML dataset identifiers and does not redistribute raw
+third-party rows. A full rerun acquires the named public datasets through `fetch_openml`, so
+network availability and the upstream dataset versions remain external dependencies. See
+`DATASETS.md`.
+
+## License
+
+MIT, see `LICENSE`.

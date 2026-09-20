@@ -1,0 +1,135 @@
+{
+  "status": "DESCRIPTIVE_DERIVED_FROM_VERIFIED_OUTPUTS",
+  "generated_at": "2026-09-04T10:32:14.183271+00:00",
+  "input": {
+    "path": "local_recovery_20260904\\main\\processed_outputs\\panel_metrics.csv",
+    "sha256": "31e7ef93bdc6eb18468a0e2f6f97cc802cf30f46f067bfd52527579b9b574f7c"
+  },
+  "parity_sha256": "aab8524ea517e3792e3aaf2ce373447438c6453fa3fb7f32571359ea3d8d37a6",
+  "script_sha256": "a64563e043842598b537fd36648dd58051f7d0943e9856f751c4daaa63e85e6e",
+  "primary": [
+    {
+      "sample_n": 3200,
+      "method": "oracle_profile",
+      "width_mean": 0.3190953846098971,
+      "certified_pair_fraction": 0.0,
+      "erroneous_pair_fraction": 0.0,
+      "family_coverage": 1.0
+    },
+    {
+      "sample_n": 3200,
+      "method": "profile_confidence",
+      "width_mean": 0.40663166054841954,
+      "certified_pair_fraction": 0.0,
+      "erroneous_pair_fraction": 0.0,
+      "family_coverage": 1.0
+    },
+    {
+      "sample_n": 3200,
+      "method": "profile_plus_tails",
+      "width_mean": 0.07906684874550214,
+      "certified_pair_fraction": 0.1351098739495798,
+      "erroneous_pair_fraction": 0.0,
+      "family_coverage": 0.9999166666666667
+    },
+    {
+      "sample_n": 3200,
+      "method": "sample_profile",
+      "width_mean": 0.31902096745192543,
+      "certified_pair_fraction": 0.0,
+      "erroneous_pair_fraction": 0.0,
+      "family_coverage": 0.9765
+    }
+  ],
+  "coverage_simultaneous_scope": "all forecast columns and nine thresholds for each fixed panel/n/q/cost; DKW event supports all q/cost jointly, but MC family diagnostic is recorded per q/cost",
+  "confidence_methods_minimum_family_coverage": 0.99,
+  "confidence_methods_maximum_erroneous_pair_fraction": 0.0,
+  "real_zero_profile_columns_across_panels": 0,
+  "synthetic_population": {
+    "array_keys": [
+      "p0",
+      "p1",
+      "w0",
+      "w1",
+      "a",
+      "b",
+      "fnr",
+      "fpr"
+    ],
+    "p0": [
+      [
+        0.2,
+        0.0,
+        0.0,
+        0.5
+      ],
+      [
+        0.2,
+        0.5,
+        0.0,
+        0.5
+      ],
+      [
+        0.8,
+        0.0,
+        0.0,
+        0.5
+      ],
+      [
+        0.8,
+        0.5,
+        0.0,
+        0.5
+      ]
+    ],
+    "p1": [
+      [
+        0.2,
+        0.5,
+        1.0,
+        0.5
+      ],
+      [
+        0.2,
+        1.0,
+        1.0,
+        0.5
+      ],
+      [
+        0.8,
+        0.5,
+        1.0,
+        0.5
+      ],
+      [
+        0.8,
+        1.0,
+        1.0,
+        0.5
+      ]
+    ],
+    "w0": [
+      0.288,
+      0.512,
+      0.072,
+      0.128
+    ],
+    "w1": [
+      0.128,
+      0.072,
+      0.512,
+      0.288
+    ]
+  },
+  "limitations": [
+    "No CI across the continuum of sample sizes or all repetitions.",
+    "Wilson intervals describe 200 Monte Carlo replicates within a fixed empirical population, not future deployment coverage.",
+    "Nested-set width improvement is built into construction; measured magnitude and pair separability are the empirical findings.",
+    "Descriptive sample-size summaries add no post-hoc primary success criterion."
+  ],
+  "outputs": {
+    "dataset_primary_absolute.csv": "fdea7ad60fb1f681b2f5cc88c08721184afa7ed78c19b780030761276a95d44a",
+    "family_coverage_mc_intervals.csv": "83f43bf12cfb776585803060d8e05060230cb6b3ef7534bbddba9a13e33c0a1a",
+    "sample_size_summary.csv": "8f3f53b7172858c416da0c7be2bcfb4cb7632b0e42f7c510da0cd46578e84c0c"
+  }
+}

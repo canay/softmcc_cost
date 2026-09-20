@@ -1,0 +1,3 @@
+family,contrast,n_datasets,n_nonzero,median_paired_difference,minimum_paired_difference,maximum_paired_difference,raw_p,bh_adjusted_p
+complete_case_rq2,sigmoid-raw,12,12,0.6292255892255891,0.09656565656565641,1.098989898989899,0.00048828125,0.00048828125
+complete_case_rq2,isotonic-raw,12,12,0.5668686868686869,0.09466089466089456,1.0739393939393937,0.00048828125,0.00048828125

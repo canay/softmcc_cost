@@ -1,0 +1,48 @@
+{
+  "status": "PASS_CANONICAL_PAYLOAD_BOUND",
+  "at": "2026-09-04T10:42:22.278413+00:00",
+  "canonical_payload": "local_recovery_20260904\\decision_independent_recompute.json",
+  "payload_sha256": "cd601fab2e0820ffa9455d123f4900ee8d9298f6416146219c8e5d526dfe96b8",
+  "canonical_central_inspection": {
+    "path": "C:\\DOCS\\AKADEMIK\\CALISMALAR\\60_GONDERILDI\\SCI-softmcc_cost\\experiments\\2026-09-04_codex_vps_information_resolution\\local_recovery_20260904\\decision_independent_recompute.json",
+    "status": "bound",
+    "detail": "4 artifact(s) bound and matching",
+    "verified_artifact_count": 4,
+    "raw_input_digest": true,
+    "declared_status": "PASS"
+  },
+  "original_snapshot_inspection": {
+    "path": "C:\\DOCS\\AKADEMIK\\CALISMALAR\\60_GONDERILDI\\SCI-softmcc_cost\\experiments\\2026-09-04_codex_vps_information_resolution\\local_recovery_20260904\\main\\decision_independent_recompute.json",
+    "status": "drift",
+    "detail": "4 bound artifact(s) do not match disk",
+    "verified_artifact_count": 4,
+    "raw_input_digest": true,
+    "declared_status": "PASS",
+    "drifted": [
+      {
+        "path": "main/processed_outputs/decision.json",
+        "bound": "efea1cd6519de360b164e0cfaf5e205c7e6aa08cefdf7f699bc1637033a1809e",
+        "actual": null
+      },
+      {
+        "path": "main/processed_outputs/dataset_primary.csv",
+        "bound": "19562bc746dcd5c2251e01a2669697f16c4362ea7474a10dacb7bb159c23ff62",
+        "actual": null
+      },
+      {
+        "path": "main/processed_outputs/panel_metrics.csv",
+        "bound": "31e7ef93bdc6eb18468a0e2f6f97cc802cf30f46f067bfd52527579b9b574f7c",
+        "actual": null
+      },
+      {
+        "path": "main/processed_outputs/manifest.json",
+        "bound": "8c1a187a785dc1d41b3efaff331e8e602c5dbaffdfad119a87fc8598e8f105b5",
+        "actual": null
+      }
+    ]
+  },
+  "adjudication": "Original paths were rooted at the run, not main/. Canonical report is byte-identical at the run base. All referenced bytes independently verified by local parity. No output drift, verdict editing or exemption.",
+  "scope": "Central inspect_payload for the canonical new verdict; not a clean whole-project name-based scan. Archive/original producer locations retain their original path convention.",
+  "central_tool_sha256": "baa44b1e59e2cdfdea96baa5337e050846360c7c3be7a7f75acbef682a17fe4c",
+  "script_sha256": "8b25cafb8da2f264ee7ab549ef954e4c5be1f3d7f9d2b0cb7c226f18207da090"
+}

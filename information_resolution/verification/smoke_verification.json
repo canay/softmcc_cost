@@ -1,0 +1,34 @@
+{
+  "freeze_sha256": "e4c1f01a4cd6c1c681036a90ae596da88db18cdb727f1e1a0cec1f587dd2dff8",
+  "heartbeat_advancement": [
+    {
+      "attempt": "attempt_001",
+      "cpu_advanced": true,
+      "samples": 4,
+      "unit": "synthetic"
+    },
+    {
+      "attempt": "attempt_001",
+      "cpu_advanced": true,
+      "samples": 5,
+      "unit": "d31_s1729"
+    },
+    {
+      "attempt": "attempt_002",
+      "cpu_advanced": true,
+      "samples": 5,
+      "unit": "d37_s1729"
+    }
+  ],
+  "interruption_exit": 75,
+  "new_attempt_for_interrupted_unit": true,
+  "no_surviving_worker_pids": true,
+  "numeric_replay": "byte-identical arrays",
+  "status": "PASS",
+  "units": [
+    "synthetic",
+    "d31_s1729",
+    "d37_s1729"
+  ],
+  "validated_reuse": 2
+}

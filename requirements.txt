@@ -1,5 +1,6 @@
 numpy==2.4.6
-pandas==2.2.3
-scipy==1.16.3
-scikit-learn==1.8.0
-matplotlib==3.10.7
+pandas==3.0.3
+scikit-learn==1.9.0
+scipy==1.17.1
+sympy==1.14.0
+matplotlib==3.11.1

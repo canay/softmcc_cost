@@ -1,0 +1,4 @@
+tolerance,n_datasets,total_matched_pairs,datasets_with_fewer_than_5_pairs,median_dataset_max_error_difference,maximum_dataset_max_error_difference
+0.0025,12,141,5,0.0229899393032344,0.0769230769230768
+0.005,12,404,0,0.039227616241834254,0.0769230769230768
+0.01,12,1137,0,0.0542782118611503,0.094017094017094
