@@ -10,7 +10,7 @@ class share.
 | diabetes | 37 | 768 | 8 | 0.349 |
 | spambase | 44 | 4,601 | 57 | 0.394 |
 | banknote-authentication | 1462 | 1,372 | 4 | 0.445 |
-| phoneme | 1489 | 5,404 | 5 | 0.294 |
+| phoneme | 1489 | 5,404 | 5 | 0.293 |
 | qsar-biodeg | 1494 | 1,055 | 41 | 0.337 |
 | ilpd | 1480 | 583 | 10 | 0.286 |
 | wdbc | 1510 | 569 | 30 | 0.373 |

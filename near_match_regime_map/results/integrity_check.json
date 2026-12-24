@@ -1,0 +1,137 @@
+{
+  "change_id": "near-match-regime-map-20260921",
+  "gates": [
+    {
+      "expected": {
+        "file_bindings_verified": 7,
+        "mismatched_files": [],
+        "mismatched_units": [],
+        "unit_binding_count": 121,
+        "unit_bindings_verified": 121
+      },
+      "gate": "hash_bindings",
+      "measured": {
+        "file_bindings_verified": 7,
+        "mismatched_files": [],
+        "mismatched_units": [],
+        "unit_binding_count": 121,
+        "unit_bindings_verified": 121
+      },
+      "timestamp_utc": "2026-09-21T17:30:58Z",
+      "tolerance": "exact_sha256",
+      "verdict": "pass",
+      "written_by": "aggregate_regime_map.py"
+    },
+    {
+      "expected": {
+        "bootstrap_95": {
+          "C1_width_gain": [
+            0.22586169680357185,
+            0.43551251445664296
+          ],
+          "C2_certified_pair_gain": [
+            0.062200127071662004,
+            0.2181724009395424
+          ]
+        },
+        "dataset_values": 12,
+        "points": {
+          "certified_pair_fraction_profile_confidence": 0.0,
+          "certified_pair_fraction_profile_plus_tails": 0.13511,
+          "width_mean_profile_confidence": 0.406632,
+          "width_mean_profile_plus_tails": 0.079067
+        }
+      },
+      "gate": "replay",
+      "measured": {
+        "bootstrap_95": {
+          "C1_width_gain": [
+            0.22586169680357188,
+            0.4355125144566428
+          ],
+          "C2_certified_pair_gain": [
+            0.06220012707166186,
+            0.21817240093954238
+          ]
+        },
+        "bootstrap_mismatches": [],
+        "dataset_values": 12,
+        "point_mismatches": [],
+        "points": {
+          "certified_pair_fraction_profile_confidence": 0.0,
+          "certified_pair_fraction_profile_plus_tails": 0.1351098739495798,
+          "width_mean_profile_confidence": 0.40663166054841954,
+          "width_mean_profile_plus_tails": 0.0790668487455022
+        }
+      },
+      "timestamp_utc": "2026-09-21T17:31:03Z",
+      "tolerance": {
+        "bootstrap_95": 1e-12,
+        "points": 5e-07
+      },
+      "verdict": "pass",
+      "written_by": "aggregate_regime_map.py"
+    },
+    {
+      "expected": {
+        "rows_compared": 174240,
+        "rows_per_unit": 1440,
+        "worst_absolute_difference": {
+          "certified_pair_fraction": 0.0,
+          "erroneous_pair_fraction": 0.0,
+          "width_mean": 0.0
+        }
+      },
+      "gate": "cross_route",
+      "measured": {
+        "rows_compared": 174240,
+        "rows_per_unit": 1440,
+        "worst_absolute_difference": {
+          "certified_pair_fraction": 3.1086244689504383e-15,
+          "erroneous_pair_fraction": 1.0018028073766061e-16,
+          "width_mean": 4.773959005888173e-15
+        }
+      },
+      "timestamp_utc": "2026-09-21T17:31:05Z",
+      "tolerance": 1e-12,
+      "verdict": "pass",
+      "written_by": "aggregate_regime_map.py"
+    },
+    {
+      "expected": {
+        "anchor_csv_sha256": "abb4078332ef320b2066078aab1382a240e6b769f1cf842d11a457dffd1d8bf7",
+        "median_finiteness_mismatches": 0,
+        "median_of_dataset_medians_primary": 0.004869668246445479,
+        "pair_totals": {
+          "0.0025": 141,
+          "0.005": 404,
+          "0.01": 1137
+        },
+        "rows": 36,
+        "worst_median_difference": 0.0,
+        "worst_pair_count_difference": 0
+      },
+      "gate": "near_match_anchor",
+      "measured": {
+        "anchor_csv_sha256": "abb4078332ef320b2066078aab1382a240e6b769f1cf842d11a457dffd1d8bf7",
+        "median_finiteness_mismatches": 0,
+        "median_of_dataset_medians_primary": 0.004869668246445479,
+        "pair_totals": {
+          "0.0025": 141,
+          "0.005": 404,
+          "0.01": 1137
+        },
+        "rows": 36,
+        "worst_median_difference": 1.474514954580286e-16,
+        "worst_pair_count_difference": 0
+      },
+      "timestamp_utc": "2026-09-21T17:30:40Z",
+      "tolerance": 1e-12,
+      "verdict": "pass",
+      "written_by": "near_match_gaps.py"
+    }
+  ],
+  "integrity_failed": false,
+  "run_id": "2026-09-21_near_match_regime_map",
+  "updated_utc": "2026-09-21T17:31:05Z"
+}

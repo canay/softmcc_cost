@@ -1,0 +1,168 @@
+{
+ "description": "Files that differ from the file used in the study, with the SHA-256 values of both versions. No result was changed.",
+ "files": [
+  {
+   "file": "code/auc_exact_recount_20261223.py",
+   "original_sha256": "dd38275b184a7363874ad6b67553ad3d231180052489dc9f11e7c07f4d0acef7",
+   "public_sha256": "46ed79f4a0c247a13bf3eea2d9cbd253a63991bf0dc2db4083cd70d8b783e798",
+   "change": "paths and description"
+  },
+  {
+   "file": "code/control_ranges_20261223.py",
+   "original_sha256": "ee54c9e0cb2ac91c9660de661725822975146e7ddd540cfe5052abc6422b2bc6",
+   "public_sha256": "e5058689817d367a2eaf6a662173ffd188824114005fd766d9dcb6c82509101a",
+   "change": "paths and description; a check on a text file of the article removed"
+  },
+  {
+   "file": "code/descriptive_counts_20261223.py",
+   "original_sha256": "9983b517259360bfeb9a90668783bd81e21e805e5bb2ec855a61d0e18cc21f24",
+   "public_sha256": "b9c95d62ba061246f444b8c1e83bb2891d16e54ec4f40485d02a96d311a48ad6",
+   "change": "paths, description and three output labels"
+  },
+  {
+   "file": "code/generate_redesign_figures.py",
+   "original_sha256": "4d753f5f660f96332e6521febc9575ab5c6780523ba3e25f4e23bac209cb02c1",
+   "public_sha256": "418c687148d2a173f04e32469d80145d72cfb8a3a408adfed1447ad9a5dd6622",
+   "change": "paths, comments and the two type sizes of the present figures (10 and 9.5 pt)"
+  },
+  {
+   "file": "code/recompute_details_20261223.py",
+   "original_sha256": "f7444fbffc6efe8cf1f075f8cd971e6f6476a239f0097820e0f41027987d9d3f",
+   "public_sha256": "92018f3da0d35182d5c5a479d8c0917a343b7c6f229feb894890b2262189ac62",
+   "change": "paths and description; checks on text lengths and file listings removed"
+  },
+  {
+   "file": "code/recompute_tables_20261223.py",
+   "original_sha256": "d73d4f859521cb97130a3c59fc3f5f5a166c0de23d598420526c3812c5e13871",
+   "public_sha256": "169b3cc88497057ef7ed795251a67dae86abf39ddf377b456a509053e1fb0ee0",
+   "change": "paths and description; only the part that reads the saved predictions"
+  },
+  {
+   "file": "displacement/config/analysis.json",
+   "original_sha256": "dbd433bb1db5dbee50f2677839d499f48b532c69b6c2eaa6ff42a6b858e36a34",
+   "public_sha256": "3e1d317b9ac3053d648318153c3eeaaa6c5f5576922cef9ae61ed1f679c3cc2d",
+   "change": "analysis settings only; file references and resource limits removed"
+  },
+  {
+   "file": "displacement/results/recorded_outputs_sha256.csv",
+   "original_sha256": "346d045111086cb3bf130f4340991caf0cafb5b51fe7ab69076b798d787bb6b8",
+   "public_sha256": "87243118c00e48ad0b739f825832650ad0c255353741619bbeeba6bdb1e3f2d7",
+   "change": "only the list of the 15 output files with size and SHA-256"
+  },
+  {
+   "file": "information_resolution/RUN_MANIFEST.json",
+   "original_sha256": "6ec1b28d413dd20e3d7a804b7f9c03010b5d6f6dc714e8c0d612c37b3ab0052c",
+   "public_sha256": "df011d2e38ec70cfef38fa6e96388b9f680a278f76234458f19f6ba08457c03b",
+   "change": "host name and tool name in run identifiers removed"
+  },
+  {
+   "file": "information_resolution/STATUS.md",
+   "original_sha256": "82dfa4412f1e7763195c9a3710ac096e7b6f85222e534341e53e7b233b40a370",
+   "public_sha256": "375876db8289d8458b7a5ff72c77e4dbe42e81503a588c03acee83b30dee52e8",
+   "change": "rewritten: local paths, process numbers, tool and host details removed; the reported outcome is the same"
+  },
+  {
+   "file": "information_resolution/code/aggregate_information_resolution.py",
+   "original_sha256": "46719dbd967eed4d4e18d6728095f1dcb65132d3ae06786e30ee49330699dd20",
+   "public_sha256": "06856e2dcc8f34a74e036777931e36317eac6e473a589662eb7dca9784baef5e",
+   "change": "one text entry of the list of limitations shortened; no change of a computation"
+  },
+  {
+   "file": "information_resolution/code/remote_main.sh",
+   "original_sha256": "e41bfb07f4fdd439792bfc621deab01c30c10e2565149eddb70b0bbe2185246d",
+   "public_sha256": "7d85707ce09584dcd6bec9e994433ef66cee9cbddbcaedab8b7b485ed7ff966f",
+   "change": "the run folder is given by the variable RUN_ROOT; copy published in September 2026"
+  },
+  {
+   "file": "information_resolution/code/remote_smoke.sh",
+   "original_sha256": "cc5c3b2e3725940f3102dfd0178991bb16afee31445f03c426b60f2280d6454c",
+   "public_sha256": "728ee372c36ec8d779b740a32e4ba50c8cf5e9dde31b988002720200e68dcd1d",
+   "change": "the run folder is given by the variable RUN_ROOT; copy published in September 2026"
+  },
+  {
+   "file": "information_resolution/code/synthetic_pair_counts_20261223.py",
+   "original_sha256": "64dcea15a5e4bc10c790bfd8c020b6ef51251dca1123b77941a758c26433a5b6",
+   "public_sha256": "8bf1b1e9cd7a8a0e69bfe21815ee6d584b6ac4d464a6a967afbb30628864200c",
+   "change": "paths and one line of the description"
+  },
+  {
+   "file": "information_resolution/code/verify_identity_allcells.py",
+   "original_sha256": "114c0f3cb21913f70bf8040c867a2be6a3d842f82692fa5baf9c5c189e39e5b9",
+   "public_sha256": "4d86b0d51d302c474f1772c3889a7a0c264f9b1a0e6dbfe0d32332b58a13b5c7",
+   "change": "paths, record labels and the wording for a failed check; no change of a computation"
+  },
+  {
+   "file": "information_resolution/inputs/forecast_units_sha256.csv",
+   "original_sha256": "50cae731641ae490524e83522b51227f95dd83ca93319d730ea2c5fc48a80655",
+   "public_sha256": "8eb89076404f6b6ce65348ad0effec09233b9901058f54437675bff8c85e0693",
+   "change": "the same 720 records as a table; the JSON file can be rebuilt from it with the frozen SHA-256",
+   "original_name": "input_manifest.json"
+  },
+  {
+   "file": "information_resolution/results/identity_allcells.json",
+   "original_sha256": "54f473c55fe6d9c7d19fb414a009c331301263ac29cf7165714460d8d068eaed",
+   "public_sha256": "af7041303e563911daf9a0348247da0c01ffe39874d04af7105cb8e1e0e4e380",
+   "change": "three labels (record name, folder names)"
+  },
+  {
+   "file": "information_resolution/verification/binding_layout_verification_20260904.json",
+   "original_sha256": "0ba28d9bbc6499ea6c7457f359649cac4fff69e32b6f55002616a5cbf8d4080e",
+   "public_sha256": "870fb2a2e4673ccd6b8cc8b4c35927453474b00765af8e700e0a92932f961361",
+   "change": "two local paths and the tool name in run identifiers removed"
+  },
+  {
+   "file": "near_match_regime_map/code/aggregate_regime_map.py",
+   "original_sha256": "1b16bd5af5be8d0b5ae7cfd367f89676777cd92f3661c5a02133a0caebb328f6",
+   "public_sha256": "00720f8b2243986635496bfbbab412183c8ff0617b758a18f857a5b04467dae1",
+   "change": "paths and labels; the hash check accepts a rerun of the input"
+  },
+  {
+   "file": "near_match_regime_map/code/near_match_gaps.py",
+   "original_sha256": "f651982c165d56501e58f541cc77e715218010142601c92be3bb73fcaf6df956",
+   "public_sha256": "990e3c8698122121bcf5af83e16a1985ffdde5617a8869e087407d817c9c0613",
+   "change": "paths and labels; the check on the sibling script's records and a text table without a computation removed"
+  },
+  {
+   "file": "near_match_regime_map/config/analysis.json",
+   "original_sha256": "110a40d0ef83ca8f3c7adcde4094f5c2bccedc686fa49448cc643a85f7c3746a",
+   "public_sha256": "ebbb0b989f4a3ea10424adbafa0ae3298ff8261fa744842562cca98be06edaaa",
+   "change": "labels and paths; two keys added for the rerun"
+  },
+  {
+   "file": "near_match_regime_map/results/integrity_check.json",
+   "original_sha256": "b79fc943fa606fa2dec6f0da2bfc8252009acea15739e4a825e853d253a4cf10",
+   "public_sha256": "ac70ba3c7e84b0e3920f0bed222445e07ac9d5f502a7b38475f2b2e3e063dce7",
+   "change": "two labels"
+  },
+  {
+   "file": "results/descriptive_counts_20261223/auc_exact_recount.json",
+   "original_sha256": "ba77e3f013ad84c881fa96cc031dc6198d98dbc8cf770d624feef93a1b1a9200",
+   "public_sha256": "488e1f5959a706e29b59dcdcc1771c66f7cb0743e39a4e8907186162ef66d4c1",
+   "change": "time stamp removed"
+  },
+  {
+   "file": "results/descriptive_counts_20261223/control_ranges.json",
+   "original_sha256": "df7af01328c3c15a1bf059b07c6fa0962579c5ae6b837c0a40a608a0acde687e",
+   "public_sha256": "e7db9df44b736b4ca0e5170170013231938e89e76e18552a39187fae3db99fd1",
+   "change": "time stamp, source path and one entry on a text file of the article removed"
+  },
+  {
+   "file": "results/descriptive_counts_20261223/descriptive_counts.json",
+   "original_sha256": "c516122ab6d10551077be35cb1139e491d5592dc261c79c799c7483bf059e2f9",
+   "public_sha256": "fc596c8e360db63ef96b108d5ba529ccf6efc4fc9676059f3bfd343bbaa47e0c",
+   "change": "three labels; time stamp removed"
+  },
+  {
+   "file": "results/descriptive_counts_20261223/recompute_details.json",
+   "original_sha256": "4b7cea61e704c9e230903177ced84692e0b58cf1e0453f0fca9fc98dc47cc93d",
+   "public_sha256": "a93f97d428718c66e0772bb5b508f5486680f73d98c5c703dce30d7444c00659",
+   "change": "time stamp, text lengths and file listings removed"
+  },
+  {
+   "file": "results/descriptive_counts_20261223/recompute_tables.json",
+   "original_sha256": "4ee9465e62f02d9b49890e68366bbed9e77017f0cf353da07ef7d36543ae1466",
+   "public_sha256": "db26156fab338d2d6f6ee659b42e883de4d4323e6884eae392a666b7fb76c2f9",
+   "change": "time stamp removed; entries of a partial run on eight datasets removed"
+  }
+ ]
+}

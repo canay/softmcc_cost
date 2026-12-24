@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this material, please cite the accompanying manuscript."
-title: "Reference-prevalence SoftMCC profiles: replication repository"
+title: "Replication repository for 'Soft-count Matthews correlation coefficient profiles: Identification, sharp risk bounds, and classifier choice under imprecise probability'"
 type: software
 authors:
   - family-names: "Canay"
@@ -11,12 +11,15 @@ repository-code: "https://github.com/canay/softmcc_cost"
 url: "https://github.com/canay/softmcc_cost"
 license: MIT
 abstract: >-
-  Analysis code, locked configuration, canonical results, post-hoc sensitivity outputs and the
-  information-resolution extension records for the exact characterization of the signed
-  reference-prevalence SoftMCC profile and its threshold-risk limits.
+  Code, configuration, results and checksums for the study of signed profiles of the soft-count Matthews
+  correlation coefficient (SoftMCC). They cover an audit on 12 public datasets with negative controls and
+  post-hoc checks, a resampling experiment on the information that two class means retain, and later
+  descriptive analyses.
 keywords:
   - Matthews correlation coefficient
   - reference prevalence
   - calibration
   - partial identification
   - decision risk
+  - imprecise probability
+  - classifier evaluation

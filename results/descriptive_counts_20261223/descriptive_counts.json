@@ -1,0 +1,135 @@
+{
+ "rows_main": 1235573,
+ "panels": 120,
+ "forecasts": 2134,
+ "exact_inside": 1159,
+ "exact_wrong_side": {
+  "total": 975,
+  "a_below": 958,
+  "b_above": 17,
+  "both": 0
+ },
+ "exact_panels_all_inside": 37,
+ "exact_excluded_forecasts": 0,
+ "exact_ties_min_upper_equals_lower": {
+  "ties": 52,
+  "ties_that_exclude_under_E_admissibility": 0
+ },
+ "exact_pairs_and_disjoint_pairs": [
+  17924,
+  0
+ ],
+ "exact_smallest_margin_minU_minus_L_wrong_side": {
+  "min": 0.01508583199351995,
+  "median": 0.25675136612557137,
+  "count": 975
+ },
+ "wrong_side_by_dataset": {
+  "31": [
+   163,
+   180
+  ],
+  "37": [
+   36,
+   180
+  ],
+  "44": [
+   0,
+   165
+  ],
+  "310": [
+   97,
+   180
+  ],
+  "1067": [
+   179,
+   180
+  ],
+  "1068": [
+   178,
+   179
+  ],
+  "1462": [
+   0,
+   180
+  ],
+  "1480": [
+   177,
+   180
+  ],
+  "1489": [
+   45,
+   180
+  ],
+  "1494": [
+   4,
+   170
+  ],
+  "1510": [
+   0,
+   180
+  ],
+  "40701": [
+   96,
+   180
+  ]
+ },
+ "populations_route": {
+  "units": 120,
+  "forecasts": 2134,
+  "wrong": 975,
+  "a_below": 958,
+  "b_above": 17,
+  "pairs": 17924,
+  "disjoint_1e12": 0,
+  "disjoint_strict": 67,
+  "excluded_1e12": 0,
+  "near_ties": 52,
+  "largest_float_mean": 1.0000000000000009
+ },
+ "displacement_rows": {
+  "rows": 2130,
+  "positive": 2041,
+  "zero": 0,
+  "share_positive": 0.9582,
+  "boundary": 17
+ },
+ "displacement_dataset_medians": {
+  "count": 36,
+  "positive": 36,
+  "min": 0.024,
+  "max": 0.2937
+ },
+ "displacement_stored_medians": {
+  "count": 36,
+  "positive": 36,
+  "min": 0.024,
+  "max": 0.2937
+ },
+ "displacement_max_difference_between_routes": 6.696032617270475e-16,
+ "displacement_nonpositive_rows_by_dataset": {
+  "1462": 61,
+  "1510": 28
+ },
+ "control_range_stored": {
+  "rows": 12,
+  "max": 0.0533662437203253,
+  "max_a": 0.4938014153380444,
+  "max_b": 0.4028269410466126
+ },
+ "control_kinds": {
+  "label_shuffle": 143,
+  "resample_retrain": 108
+ },
+ "control_range_recomputed_from_forecasts": {
+  "mean": [
+   12,
+   0.05337
+  ],
+  "median": [
+   12,
+   0.07041
+  ]
+ },
+ "control_range_upper_bound_three_decimals": 0.054
+}

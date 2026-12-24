@@ -1,5 +1,5 @@
 {
-  "run_id": "2026-09-04_codex_vps_information_resolution",
+  "run_id": "2026-09-04_vps_information_resolution",
   "operation_id": "softmcc-cost-evidence-expansion-20260904",
   "change_id": "MC-20260904-information-resolution",
   "status": "completed_verified",
@@ -23,7 +23,7 @@
   },
   "measured_preflight": {
     "at_local": "2026-09-04T12:37+03:00",
-    "host": "instance-20260404-2117",
+    "host": "<run-host>",
     "python": "3.12.3",
     "available_ram_mb": 19628,
     "free_disk_gb_rounded": 25
@@ -31,7 +31,7 @@
   "pid": 891958,
   "wrapper_pid": 891876,
   "started_at": "2026-09-04T13:02:39+03:00",
-  "source_lineage_manifest": "experiments/2026-08-26_codex_vps_scientific_redesign_v2/run/RUN_MANIFEST.json",
+  "source_lineage_manifest": "experiments/2026-08-26_vps_scientific_redesign_v2/run/RUN_MANIFEST.json",
   "lineage_verdict": "SAME_ENV with explicit accepted-v2 manifest; helper arch UNKNOWN, live uname aarch64 confirmed",
   "admission_freeze_sha256": "e4c1f01a4cd6c1c681036a90ae596da88db18cdb727f1e1a0cec1f587dd2dff8",
   "durability_smoke": "PASS: interruption 75, two validated skips, new third attempt, exact array replay, advancing worker CPU heartbeat",

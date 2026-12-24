@@ -1,0 +1,364 @@
+{
+ "0.0025": {
+  "membership_changed": 2,
+  "only_exact": 2,
+  "only_locked": 0,
+  "pairs_exactly_on_tolerance": 7,
+  "pooled": {
+   "locked": {
+    "pairs": 3185,
+    "datasets": 12,
+    "median": 0.00802,
+    "interval": [
+     0.00456,
+     0.01123
+    ]
+   },
+   "exact": {
+    "pairs": 3187,
+    "datasets": 12,
+    "median": 0.00802,
+    "interval": [
+     0.00456,
+     0.01123
+    ]
+   },
+   "medians_and_intervals_equal": true
+  },
+  "same": {
+   "locked": {
+    "pairs": 1140,
+    "datasets": 12,
+    "median": 0.00462,
+    "interval": [
+     0.00247,
+     0.00925
+    ]
+   },
+   "exact": {
+    "pairs": 1142,
+    "datasets": 12,
+    "median": 0.00462,
+    "interval": [
+     0.00247,
+     0.008
+    ]
+   },
+   "medians_and_intervals_equal": false
+  },
+  "different": {
+   "locked": {
+    "pairs": 2045,
+    "datasets": 12,
+    "median": 0.00924,
+    "interval": [
+     0.00641,
+     0.0136
+    ]
+   },
+   "exact": {
+    "pairs": 2045,
+    "datasets": 12,
+    "median": 0.00924,
+    "interval": [
+     0.00641,
+     0.0136
+    ]
+   },
+   "medians_and_intervals_equal": true
+  }
+ },
+ "0.005": {
+  "membership_changed": 1,
+  "only_exact": 1,
+  "only_locked": 0,
+  "pairs_exactly_on_tolerance": 5,
+  "pooled": {
+   "locked": {
+    "pairs": 4534,
+    "datasets": 12,
+    "median": 0.00802,
+    "interval": [
+     0.00456,
+     0.01149
+    ]
+   },
+   "exact": {
+    "pairs": 4535,
+    "datasets": 12,
+    "median": 0.00802,
+    "interval": [
+     0.00456,
+     0.01149
+    ]
+   },
+   "medians_and_intervals_equal": true
+  },
+  "same": {
+   "locked": {
+    "pairs": 1410,
+    "datasets": 12,
+    "median": 0.00537,
+    "interval": [
+     0.00367,
+     0.01123
+    ]
+   },
+   "exact": {
+    "pairs": 1410,
+    "datasets": 12,
+    "median": 0.00537,
+    "interval": [
+     0.00367,
+     0.01123
+    ]
+   },
+   "medians_and_intervals_equal": true
+  },
+  "different": {
+   "locked": {
+    "pairs": 3124,
+    "datasets": 12,
+    "median": 0.00924,
+    "interval": [
+     0.00641,
+     0.01566
+    ]
+   },
+   "exact": {
+    "pairs": 3125,
+    "datasets": 12,
+    "median": 0.00924,
+    "interval": [
+     0.00641,
+     0.01566
+    ]
+   },
+   "medians_and_intervals_equal": true
+  },
+  "thresholds": {
+   "0.1": {
+    "locked": [
+     0.05244,
+     [
+      0.03166,
+      0.06568
+     ]
+    ],
+    "exact": [
+     0.05244,
+     [
+      0.03166,
+      0.06568
+     ]
+    ],
+    "equal": true
+   },
+   "0.2": {
+    "locked": [
+     0.01987,
+     [
+      0.01526,
+      0.03851
+     ]
+    ],
+    "exact": [
+     0.01987,
+     [
+      0.01526,
+      0.03851
+     ]
+    ],
+    "equal": true
+   },
+   "0.3": {
+    "locked": [
+     0.01312,
+     [
+      0.00885,
+      0.02159
+     ]
+    ],
+    "exact": [
+     0.01312,
+     [
+      0.00885,
+      0.02159
+     ]
+    ],
+    "equal": true
+   },
+   "0.4": {
+    "locked": [
+     0.00924,
+     [
+      0.00641,
+      0.01461
+     ]
+    ],
+    "exact": [
+     0.00924,
+     [
+      0.00641,
+      0.01461
+     ]
+    ],
+    "equal": true
+   },
+   "0.5": {
+    "locked": [
+     0.00802,
+     [
+      0.00456,
+      0.01149
+     ]
+    ],
+    "exact": [
+     0.00802,
+     [
+      0.00456,
+      0.01149
+     ]
+    ],
+    "equal": true
+   },
+   "0.6": {
+    "locked": [
+     0.00797,
+     [
+      0.00627,
+      0.01024
+     ]
+    ],
+    "exact": [
+     0.00797,
+     [
+      0.00627,
+      0.01024
+     ]
+    ],
+    "equal": true
+   },
+   "0.7": {
+    "locked": [
+     0.0109,
+     [
+      0.00601,
+      0.01825
+     ]
+    ],
+    "exact": [
+     0.0109,
+     [
+      0.00601,
+      0.01825
+     ]
+    ],
+    "equal": true
+   },
+   "0.8": {
+    "locked": [
+     0.01627,
+     [
+      0.00403,
+      0.0221
+     ]
+    ],
+    "exact": [
+     0.01627,
+     [
+      0.00403,
+      0.0221
+     ]
+    ],
+    "equal": true
+   },
+   "0.9": {
+    "locked": [
+     0.01777,
+     [
+      0.00404,
+      0.0244
+     ]
+    ],
+    "exact": [
+     0.01777,
+     [
+      0.00404,
+      0.0244
+     ]
+    ],
+    "equal": true
+   }
+  }
+ },
+ "0.010": {
+  "membership_changed": 4,
+  "only_exact": 4,
+  "only_locked": 0,
+  "pairs_exactly_on_tolerance": 14,
+  "pooled": {
+   "locked": {
+    "pairs": 6772,
+    "datasets": 12,
+    "median": 0.00838,
+    "interval": [
+     0.00595,
+     0.01399
+    ]
+   },
+   "exact": {
+    "pairs": 6776,
+    "datasets": 12,
+    "median": 0.00838,
+    "interval": [
+     0.00595,
+     0.01399
+    ]
+   },
+   "medians_and_intervals_equal": true
+  },
+  "same": {
+   "locked": {
+    "pairs": 1740,
+    "datasets": 12,
+    "median": 0.00487,
+    "interval": [
+     0.00294,
+     0.00974
+    ]
+   },
+   "exact": {
+    "pairs": 1740,
+    "datasets": 12,
+    "median": 0.00487,
+    "interval": [
+     0.00294,
+     0.00974
+    ]
+   },
+   "medians_and_intervals_equal": true
+  },
+  "different": {
+   "locked": {
+    "pairs": 5032,
+    "datasets": 12,
+    "median": 0.01024,
+    "interval": [
+     0.00734,
+     0.01627
+    ]
+   },
+   "exact": {
+    "pairs": 5036,
+    "datasets": 12,
+    "median": 0.01024,
+    "interval": [
+     0.00734,
+     0.01627
+    ]
+   },
+   "medians_and_intervals_equal": true
+  }
+ }
+}

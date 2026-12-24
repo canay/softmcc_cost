@@ -42,3 +42,6 @@ data/
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Output of the replication commands.
+work/

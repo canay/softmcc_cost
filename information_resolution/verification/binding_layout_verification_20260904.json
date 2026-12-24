@@ -4,7 +4,7 @@
   "canonical_payload": "local_recovery_20260904\\decision_independent_recompute.json",
   "payload_sha256": "cd601fab2e0820ffa9455d123f4900ee8d9298f6416146219c8e5d526dfe96b8",
   "canonical_central_inspection": {
-    "path": "C:\\DOCS\\AKADEMIK\\CALISMALAR\\60_GONDERILDI\\SCI-softmcc_cost\\experiments\\2026-09-04_codex_vps_information_resolution\\local_recovery_20260904\\decision_independent_recompute.json",
+    "path": "<project-root>\\experiments\\2026-09-04_vps_information_resolution\\local_recovery_20260904\\decision_independent_recompute.json",
     "status": "bound",
     "detail": "4 artifact(s) bound and matching",
     "verified_artifact_count": 4,
@@ -12,7 +12,7 @@
     "declared_status": "PASS"
   },
   "original_snapshot_inspection": {
-    "path": "C:\\DOCS\\AKADEMIK\\CALISMALAR\\60_GONDERILDI\\SCI-softmcc_cost\\experiments\\2026-09-04_codex_vps_information_resolution\\local_recovery_20260904\\main\\decision_independent_recompute.json",
+    "path": "<project-root>\\experiments\\2026-09-04_vps_information_resolution\\local_recovery_20260904\\main\\decision_independent_recompute.json",
     "status": "drift",
     "detail": "4 bound artifact(s) do not match disk",
     "verified_artifact_count": 4,
