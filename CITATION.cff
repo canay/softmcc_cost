@@ -1,6 +1,6 @@
 cff-version: 1.2.0
-message: "If you use this material, please cite the accompanying manuscript."
-title: "Replication repository for 'Soft-count Matthews correlation coefficient profiles: Identification, sharp risk bounds, and classifier choice under imprecise probability'"
+message: "If you use this material, please cite this repository. The reference to the article will be added after its publication."
+title: "Reported scores and misclassification cost: code and results"
 type: software
 authors:
   - family-names: "Canay"
@@ -11,15 +11,14 @@ repository-code: "https://github.com/canay/softmcc_cost"
 url: "https://github.com/canay/softmcc_cost"
 license: MIT
 abstract: >-
-  Code, configuration, results and checksums for the study of signed profiles of the soft-count Matthews
-  correlation coefficient (SoftMCC). They cover an audit on 12 public datasets with negative controls and
-  post-hoc checks, a resampling experiment on the information that two class means retain, and later
-  descriptive analyses.
+  Code, configuration, protocol, stored predictions, results, and checksums of a study on what reported scores of
+  probabilistic classifiers guarantee about their misclassification cost. The material covers a program that reads
+  tables of scores, numerical checks of the theorems, a test on 28 public datasets under a protocol fixed in advance,
+  a simulation, and exploratory analyses.
 keywords:
-  - Matthews correlation coefficient
-  - reference prevalence
+  - Brier score
+  - misclassification cost
   - calibration
+  - classifier comparison
+  - Matthews correlation coefficient
   - partial identification
-  - decision risk
-  - imprecise probability
-  - classifier evaluation

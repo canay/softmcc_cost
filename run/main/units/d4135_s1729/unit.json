@@ -1,0 +1,51 @@
+{
+ "unit": "d4135_s1729",
+ "status": "complete",
+ "data_id": 4135,
+ "seed": 1729,
+ "labels_permuted": false,
+ "rows_distinct": 32769,
+ "rows_dropped_as_duplicates": 0,
+ "sizes": {
+  "development": 10000,
+  "calibration": 2500,
+  "report": 6553,
+  "decision": 13716
+ },
+ "positives": {
+  "development": 578,
+  "calibration": 145,
+  "report": 379,
+  "decision": 795
+ },
+ "row_index_sha256": {
+  "development": "1630a5317fabfcbd60d1c8bb1c183aa89bab0a1ab9a90574e6a8e7f14dcd94a2",
+  "calibration": "90388c003156e5635fb035e6c1786777d7d6cad7447355eeb5ea33bc87dd9a5a",
+  "report": "865cd7782e406ca9dd080dc34b6a0e5ec7d2cca73c122cf9995b501a87813f17",
+  "decision": "8150f01105d28dd121ba8ae027ee04523858ede807d211e813da688b5552c407"
+ },
+ "calibration_failures": [
+  {
+   "family": "gaussian_nb",
+   "treatment": "sigmoid",
+   "detail": "RuntimeError('sigmoid calibration failed: ABNORMAL: ')"
+  }
+ ],
+ "seconds": 19.5,
+ "seconds_by_family": {
+  "logistic_l2": 0.55,
+  "gaussian_nb": 0.54,
+  "knn_distance": 1.74,
+  "random_forest": 4.7,
+  "extra_trees": 7.74,
+  "hist_gradient_boosting": 4.02
+ },
+ "scores_sha256": "a731214920a94b3e514607ca6e1b30ec374f4d4cc5dbec3df24e839da8c6b001",
+ "scores_bytes": 358120,
+ "data_sha256": "b27378cefef7ede103d4ed2a9cbfd1ac7918bddefb78464a8c6cb0ca92c2b2a0",
+ "threads": 4,
+ "pid": 1682363,
+ "finished_at": "2026-12-24T15:45:23+00:00",
+ "code_sha256": "b6b00b94604492908e236f2e8a38538dca9bab0ea75db09d08f449522d0d7c85",
+ "config_sha256": "681217341002b18fad86fdb30d40eaeb810563071865e3cea2cbc895e41f4b7a"
+}

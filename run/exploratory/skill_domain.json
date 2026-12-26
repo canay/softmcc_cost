@@ -1,0 +1,345 @@
+{
+ "note": "exploratory, after the results of the test were known",
+ "quantile": 2.3263478740408408,
+ "all": {
+  "comparisons": 223135,
+  "pairs": 20285,
+  "contradicted_among_all": 36378,
+  "clearly_among_all": 8976,
+  "at": {
+   "0.00": {
+    "settled": 11762,
+    "contradicted": 150,
+    "clearly": 48,
+    "pairs": 3611,
+    "datasets": 26,
+    "datasets_above_1pct": 7,
+    "skill_rule": 55.0,
+    "margin_rule": 150.0
+   },
+   "0.02": {
+    "settled": 8563,
+    "contradicted": 5,
+    "clearly": 1,
+    "pairs": 2478,
+    "datasets": 19,
+    "datasets_above_1pct": 0,
+    "skill_rule": 47.0,
+    "margin_rule": 28.0
+   },
+   "0.05": {
+    "settled": 5863,
+    "contradicted": 2,
+    "clearly": 0,
+    "pairs": 1842,
+    "datasets": 18,
+    "datasets_above_1pct": 0,
+    "skill_rule": 34.0,
+    "margin_rule": 2.0
+   },
+   "0.10": {
+    "settled": 3093,
+    "contradicted": 0,
+    "clearly": 0,
+    "pairs": 1160,
+    "datasets": 14,
+    "datasets_above_1pct": 0,
+    "skill_rule": 6.0,
+    "margin_rule": 0.0
+   }
+  },
+  "between": {
+   "0.00-0.02": [
+    3199,
+    145
+   ],
+   "0.02-0.05": [
+    2700,
+    3
+   ],
+   "0.05-0.10": [
+    2770,
+    2
+   ],
+   "0.10-9.00": [
+    3093,
+    0
+   ]
+  },
+  "low_thresholds_at_0": [
+   496,
+   81
+  ]
+ },
+ "nonnegative": {
+  "comparisons": 178552,
+  "pairs": 16232,
+  "contradicted_among_all": 31901,
+  "clearly_among_all": 7193,
+  "at": {
+   "0.00": {
+    "settled": 7217,
+    "contradicted": 7,
+    "clearly": 0,
+    "pairs": 1938,
+    "datasets": 21,
+    "datasets_above_1pct": 1,
+    "skill_rule": 8.0,
+    "margin_rule": 7.0
+   },
+   "0.02": {
+    "settled": 5394,
+    "contradicted": 0,
+    "clearly": 0,
+    "pairs": 1442,
+    "datasets": 15,
+    "datasets_above_1pct": 0,
+    "skill_rule": 8.0,
+    "margin_rule": 1.0
+   },
+   "0.05": {
+    "settled": 3529,
+    "contradicted": 0,
+    "clearly": 0,
+    "pairs": 1043,
+    "datasets": 12,
+    "datasets_above_1pct": 0,
+    "skill_rule": 1.0,
+    "margin_rule": 0.0
+   },
+   "0.10": {
+    "settled": 1751,
+    "contradicted": 0,
+    "clearly": 0,
+    "pairs": 578,
+    "datasets": 6,
+    "datasets_above_1pct": 0,
+    "skill_rule": 0.0,
+    "margin_rule": 0.0
+   }
+  },
+  "between": {
+   "0.00-0.02": [
+    1823,
+    7
+   ],
+   "0.02-0.05": [
+    1865,
+    0
+   ],
+   "0.05-0.10": [
+    1778,
+    0
+   ],
+   "0.10-9.00": [
+    1751,
+    0
+   ]
+  },
+  "low_thresholds_at_0": [
+   16,
+   0
+  ]
+ },
+ "negative": {
+  "comparisons": 44583,
+  "pairs": 4053,
+  "contradicted_among_all": 4477,
+  "clearly_among_all": 1783,
+  "at": {
+   "0.00": {
+    "settled": 4545,
+    "contradicted": 143,
+    "clearly": 48,
+    "pairs": 1673,
+    "datasets": 22,
+    "datasets_above_1pct": 7,
+    "skill_rule": 143.0,
+    "margin_rule": 143.0
+   },
+   "0.02": {
+    "settled": 3169,
+    "contradicted": 5,
+    "clearly": 1,
+    "pairs": 1036,
+    "datasets": 15,
+    "datasets_above_1pct": 0,
+    "skill_rule": 44.0,
+    "margin_rule": 19.0
+   },
+   "0.05": {
+    "settled": 2334,
+    "contradicted": 2,
+    "clearly": 0,
+    "pairs": 799,
+    "datasets": 14,
+    "datasets_above_1pct": 0,
+    "skill_rule": 35.0,
+    "margin_rule": 2.0
+   },
+   "0.10": {
+    "settled": 1342,
+    "contradicted": 0,
+    "clearly": 0,
+    "pairs": 582,
+    "datasets": 11,
+    "datasets_above_1pct": 0,
+    "skill_rule": 6.0,
+    "margin_rule": 0.0
+   }
+  },
+  "between": {
+   "0.00-0.02": [
+    1376,
+    138
+   ],
+   "0.02-0.05": [
+    835,
+    3
+   ],
+   "0.05-0.10": [
+    992,
+    2
+   ],
+   "0.10-9.00": [
+    1342,
+    0
+   ]
+  },
+  "low_thresholds_at_0": [
+   480,
+   81
+  ]
+ },
+ "top_two": {
+  "panels": 140,
+  "both_nonnegative": 138,
+  "settled_somewhere_both_nonnegative": 0,
+  "other_panels": [
+   [
+    23517,
+    8119,
+    -0.00123,
+    -0.00153
+   ],
+   [
+    42742,
+    1729,
+    0.00068,
+    -1e-05
+   ]
+  ]
+ },
+ "panels_without_positive_skill": [
+  [
+   23517,
+   8119
+  ]
+ ],
+ "choice_columns": [
+  "data_id",
+  "seed",
+  "threshold",
+  "chosen",
+  "brier_report",
+  "prevalence_report",
+  "risk_best_option",
+  "risk_by_score",
+  "excess_by_score",
+  "bound_calibrated",
+  "robust_uses_forecast",
+  "excess_robust",
+  "bound_robust",
+  "constant_risk"
+ ],
+ "discarded_by_best": {
+  "competitors": 25443,
+  "discarded": 589,
+  "wrongly": 0,
+  "nonnegative_skill": 391
+ },
+ "coverage": {
+  "binned10": {
+   "separate": {
+    "covered": 4175,
+    "contradicted": 0,
+    "nonnegative": 3121,
+    "negative": 1054,
+    "impossible_error": 141
+   },
+   "common": {
+    "covered": 2294,
+    "contradicted": 0,
+    "nonnegative": 2006,
+    "negative": 288,
+    "impossible_error": 9
+   }
+  },
+  "binned30": {
+   "separate": {
+    "covered": 4010,
+    "contradicted": 0,
+    "nonnegative": 3054,
+    "negative": 956,
+    "impossible_error": 60
+   },
+   "common": {
+    "covered": 2152,
+    "contradicted": 0,
+    "nonnegative": 1860,
+    "negative": 292,
+    "impossible_error": 1
+   }
+  },
+  "isotonic": {
+   "separate": {
+    "covered": 3677,
+    "contradicted": 0,
+    "nonnegative": 2897,
+    "negative": 780,
+    "impossible_error": 48
+   },
+   "common": {
+    "covered": 1958,
+    "contradicted": 0,
+    "nonnegative": 1684,
+    "negative": 274,
+    "impossible_error": 0
+   }
+  }
+ },
+ "as_if_calibrated": {
+  "brier:all": [
+   178552,
+   7217,
+   7
+  ],
+  "brier:recalibrated": [
+   84656,
+   3380,
+   0
+  ],
+  "softmcc:all": [
+   178552,
+   6270,
+   29
+  ],
+  "softmcc:recalibrated": [
+   84656,
+   3484,
+   1
+  ]
+ },
+ "clear_scores": {
+  "all": [
+   12257,
+   8831,
+   10415
+  ],
+  "nonnegative": [
+   9705,
+   7774,
+   8662
+  ]
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "unit": "d151_s1729",
+ "status": "complete",
+ "data_id": 151,
+ "seed": 1729,
+ "labels_permuted": false,
+ "rows_distinct": 45312,
+ "rows_dropped_as_duplicates": 0,
+ "sizes": {
+  "development": 10000,
+  "calibration": 2500,
+  "report": 9062,
+  "decision": 23750
+ },
+ "positives": {
+  "development": 4245,
+  "calibration": 1061,
+  "report": 3848,
+  "decision": 10083
+ },
+ "row_index_sha256": {
+  "development": "cfca64c1e1c8f699f9e86bcabd2afec11b6b9c1e25b74aeb0b18ae39e9313604",
+  "calibration": "f0cf78d11249bf1b2dc5b57c607476b5edd52913c3c36bf62c83be8234b7e64f",
+  "report": "a52a16425e953bab67f42eac6329f8eea79340e4e1c553a315f67629d5238916",
+  "decision": "050f34cbc6614c6c6f145b6065e273e973d0c73e2c421cfd47a8354a205ecd2b"
+ },
+ "calibration_failures": [],
+ "seconds": 8.5,
+ "seconds_by_family": {
+  "logistic_l2": 0.2,
+  "gaussian_nb": 0.07,
+  "knn_distance": 2.63,
+  "random_forest": 2.4,
+  "extra_trees": 2.1,
+  "hist_gradient_boosting": 0.76
+ },
+ "scores_sha256": "146ea4a321daf019f01b67a2bd31d69211732a29790d8dfaf7f91cb2ca469357",
+ "scores_bytes": 890582,
+ "data_sha256": "dde60c8626851c4f58b3cdb259449c9196095bcace43f6fd4b6bf560fe46f476",
+ "threads": 4,
+ "pid": 1682363,
+ "finished_at": "2026-12-24T15:43:55+00:00",
+ "code_sha256": "b6b00b94604492908e236f2e8a38538dca9bab0ea75db09d08f449522d0d7c85",
+ "config_sha256": "681217341002b18fad86fdb30d40eaeb810563071865e3cea2cbc895e41f4b7a"
+}

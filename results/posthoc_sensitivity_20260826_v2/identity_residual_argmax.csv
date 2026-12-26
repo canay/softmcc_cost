@@ -1,2 +1,0 @@
-unit_id,control_kind,control_q,data_id,dataset,seed,model,calibration,q,softmcc,softmcc_direct,identity_residual,a,b,m_q,denominator_product
-d1462_s196613_extra_trees,main,,1462,banknote-authentication,196613,extra_trees,sigmoid,0.999999,0.9924790104207734,0.9924790105019528,8.117939653828897e-11,0.9999999911955404,0.0062582696811647,0.9999989974538188,1.0025451760847157e-06

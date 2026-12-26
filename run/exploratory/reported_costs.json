@@ -1,0 +1,346 @@
+{
+ "units": 140,
+ "rows": 1600,
+ "evaluated_thresholds": [
+  0.025,
+  0.075,
+  0.125,
+  0.175,
+  0.225,
+  0.275,
+  0.325,
+  0.375,
+  0.425,
+  0.475,
+  0.525,
+  0.575,
+  0.625,
+  0.675,
+  0.725,
+  0.775,
+  0.825,
+  0.875,
+  0.925,
+  0.975
+ ],
+ "m": {
+  "0": {
+   "width": 0.028795220517248796,
+   "empty_share": 0.0,
+   "largest_gap_of_the_theorem": null,
+   "nonnegative": {
+    "comparisons": 324640,
+    "settled": 14641,
+    "against_the_better_score": 0,
+    "contradicted": 9,
+    "panels": 140,
+    "panels_with_one": 91
+   },
+   "recalibrated": {
+    "comparisons": 153920,
+    "settled": 6885,
+    "against_the_better_score": 0,
+    "contradicted": 0,
+    "panels": 140,
+    "panels_with_one": 87
+   },
+   "two_best": {
+    "comparisons": 2760,
+    "settled": 0,
+    "against_the_better_score": 0,
+    "contradicted": 0,
+    "panels": 138,
+    "panels_with_one": 0
+   },
+   "nonnegative_all": {
+    "comparisons": 324640,
+    "settled": 14641,
+    "against_the_better_score": 0,
+    "contradicted": 9,
+    "panels": 140,
+    "panels_with_one": 91
+   },
+   "recalibrated_all": {
+    "comparisons": 153920,
+    "settled": 6885,
+    "against_the_better_score": 0,
+    "contradicted": 0,
+    "panels": 140,
+    "panels_with_one": 87
+   },
+   "two_best_all": {
+    "comparisons": 2760,
+    "settled": 0,
+    "against_the_better_score": 0,
+    "contradicted": 0,
+    "panels": 138,
+    "panels_with_one": 0
+   }
+  },
+  "1": {
+   "width": 0.023579237586980974,
+   "empty_share": 0.0294943820224719,
+   "largest_gap_of_the_theorem": 0.125,
+   "nonnegative": {
+    "comparisons": 324640,
+    "settled": 31772,
+    "against_the_better_score": 144,
+    "contradicted": 219,
+    "panels": 140,
+    "panels_with_one": 117
+   },
+   "recalibrated": {
+    "comparisons": 153920,
+    "settled": 15673,
+    "against_the_better_score": 56,
+    "contradicted": 107,
+    "panels": 140,
+    "panels_with_one": 113
+   },
+   "two_best": {
+    "comparisons": 2760,
+    "settled": 10,
+    "against_the_better_score": 6,
+    "contradicted": 3,
+    "panels": 138,
+    "panels_with_one": 5
+   },
+   "nonnegative_all": {
+    "comparisons": 324640,
+    "settled": 44761,
+    "against_the_better_score": 3496,
+    "contradicted": 4209,
+    "panels": 140,
+    "panels_with_one": 124
+   },
+   "recalibrated_all": {
+    "comparisons": 153920,
+    "settled": 21607,
+    "against_the_better_score": 1775,
+    "contradicted": 2326,
+    "panels": 140,
+    "panels_with_one": 121
+   },
+   "two_best_all": {
+    "comparisons": 2760,
+    "settled": 56,
+    "against_the_better_score": 36,
+    "contradicted": 16,
+    "panels": 138,
+    "panels_with_one": 9
+   }
+  },
+  "3": {
+   "width": 0.008856734243770223,
+   "empty_share": 0.09152621722846443,
+   "largest_gap_of_the_theorem": 0.0625,
+   "nonnegative": {
+    "comparisons": 324640,
+    "settled": 90115,
+    "against_the_better_score": 1904,
+    "contradicted": 2773,
+    "panels": 140,
+    "panels_with_one": 124
+   },
+   "recalibrated": {
+    "comparisons": 153920,
+    "settled": 44578,
+    "against_the_better_score": 824,
+    "contradicted": 1387,
+    "panels": 140,
+    "panels_with_one": 124
+   },
+   "two_best": {
+    "comparisons": 2760,
+    "settled": 139,
+    "against_the_better_score": 51,
+    "contradicted": 62,
+    "panels": 138,
+    "panels_with_one": 33
+   },
+   "nonnegative_all": {
+    "comparisons": 324640,
+    "settled": 126697,
+    "against_the_better_score": 13640,
+    "contradicted": 9645,
+    "panels": 140,
+    "panels_with_one": 133
+   },
+   "recalibrated_all": {
+    "comparisons": 153920,
+    "settled": 60597,
+    "against_the_better_score": 6949,
+    "contradicted": 4861,
+    "panels": 140,
+    "panels_with_one": 132
+   },
+   "two_best_all": {
+    "comparisons": 2760,
+    "settled": 271,
+    "against_the_better_score": 100,
+    "contradicted": 103,
+    "panels": 138,
+    "panels_with_one": 47
+   }
+  },
+  "4": {
+   "width": 0.006168907609560379,
+   "empty_share": 0.11851591760299629,
+   "largest_gap_of_the_theorem": 0.05,
+   "nonnegative": {
+    "comparisons": 324640,
+    "settled": 107471,
+    "against_the_better_score": 3018,
+    "contradicted": 4264,
+    "panels": 140,
+    "panels_with_one": 131
+   },
+   "recalibrated": {
+    "comparisons": 153920,
+    "settled": 53476,
+    "against_the_better_score": 1362,
+    "contradicted": 2049,
+    "panels": 140,
+    "panels_with_one": 130
+   },
+   "two_best": {
+    "comparisons": 2760,
+    "settled": 160,
+    "against_the_better_score": 42,
+    "contradicted": 69,
+    "panels": 138,
+    "panels_with_one": 45
+   },
+   "nonnegative_all": {
+    "comparisons": 324640,
+    "settled": 155115,
+    "against_the_better_score": 17263,
+    "contradicted": 13923,
+    "panels": 140,
+    "panels_with_one": 135
+   },
+   "recalibrated_all": {
+    "comparisons": 153920,
+    "settled": 73822,
+    "against_the_better_score": 8900,
+    "contradicted": 6961,
+    "panels": 140,
+    "panels_with_one": 133
+   },
+   "two_best_all": {
+    "comparisons": 2760,
+    "settled": 361,
+    "against_the_better_score": 116,
+    "contradicted": 127,
+    "panels": 138,
+    "panels_with_one": 65
+   }
+  },
+  "9": {
+   "width": 0.0020387850362274407,
+   "empty_share": 0.24510767790262167,
+   "largest_gap_of_the_theorem": 0.025,
+   "nonnegative": {
+    "comparisons": 324640,
+    "settled": 120218,
+    "against_the_better_score": 7803,
+    "contradicted": 10136,
+    "panels": 140,
+    "panels_with_one": 133
+   },
+   "recalibrated": {
+    "comparisons": 153920,
+    "settled": 59048,
+    "against_the_better_score": 3490,
+    "contradicted": 5103,
+    "panels": 140,
+    "panels_with_one": 133
+   },
+   "two_best": {
+    "comparisons": 2760,
+    "settled": 409,
+    "against_the_better_score": 140,
+    "contradicted": 196,
+    "panels": 138,
+    "panels_with_one": 99
+   },
+   "nonnegative_all": {
+    "comparisons": 324640,
+    "settled": 222917,
+    "against_the_better_score": 29426,
+    "contradicted": 27671,
+    "panels": 140,
+    "panels_with_one": 137
+   },
+   "recalibrated_all": {
+    "comparisons": 153920,
+    "settled": 105658,
+    "against_the_better_score": 14294,
+    "contradicted": 13555,
+    "panels": 140,
+    "panels_with_one": 137
+   },
+   "two_best_all": {
+    "comparisons": 2760,
+    "settled": 949,
+    "against_the_better_score": 370,
+    "contradicted": 439,
+    "panels": 138,
+    "panels_with_one": 129
+   }
+  },
+  "19": {
+   "width": 0.000829563976897825,
+   "empty_share": 0.45695224719101124,
+   "largest_gap_of_the_theorem": 0.0125,
+   "nonnegative": {
+    "comparisons": 324640,
+    "settled": 65005,
+    "against_the_better_score": 6727,
+    "contradicted": 8641,
+    "panels": 140,
+    "panels_with_one": 133
+   },
+   "recalibrated": {
+    "comparisons": 153920,
+    "settled": 32208,
+    "against_the_better_score": 3150,
+    "contradicted": 4644,
+    "panels": 140,
+    "panels_with_one": 133
+   },
+   "two_best": {
+    "comparisons": 2760,
+    "settled": 304,
+    "against_the_better_score": 113,
+    "contradicted": 155,
+    "panels": 138,
+    "panels_with_one": 105
+   },
+   "nonnegative_all": {
+    "comparisons": 324640,
+    "settled": 253345,
+    "against_the_better_score": 38352,
+    "contradicted": 37560,
+    "panels": 140,
+    "panels_with_one": 137
+   },
+   "recalibrated_all": {
+    "comparisons": 153920,
+    "settled": 120248,
+    "against_the_better_score": 18306,
+    "contradicted": 18393,
+    "panels": 140,
+    "panels_with_one": 137
+   },
+   "two_best_all": {
+    "comparisons": 2760,
+    "settled": 1355,
+    "against_the_better_score": 567,
+    "contradicted": 642,
+    "panels": 138,
+    "panels_with_one": 136
+   }
+  }
+ }
+}

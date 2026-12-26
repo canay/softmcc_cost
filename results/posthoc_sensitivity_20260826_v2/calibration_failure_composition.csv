@@ -1,6 +1,0 @@
-dataset,model,calibration,size
-pc1,knn_distance,sigmoid,1
-qsar-biodeg,gaussian_nb,sigmoid,10
-spambase,gaussian_nb,sigmoid,10
-spambase,knn_distance,sigmoid,4
-spambase,random_forest,sigmoid,1

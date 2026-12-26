@@ -1,0 +1,135 @@
+{
+ "draws": 10000,
+ "forecasts": {
+  "NOAA": {
+   "cases": 577,
+   "estimated_error": 0.07818488075032308,
+   "mean_if_calibrated": 0.06259627792901222,
+   "quantiles_5_50_95": [
+    0.047694968446599505,
+    0.06205722951661093,
+    0.07905424543848773
+   ],
+   "share_at_least_as_large": 0.0598,
+   "share_above_0.01": 1.0,
+   "share_above_0.058": 0.666
+  },
+  "SIDC": {
+   "cases": 577,
+   "estimated_error": 0.11769318573213138,
+   "mean_if_calibrated": 0.07028924192419159,
+   "quantiles_5_50_95": [
+    0.05642580073869608,
+    0.06971697329797305,
+    0.08596219317467409
+   ],
+   "share_at_least_as_large": 0.0,
+   "share_above_0.01": 1.0,
+   "share_above_0.058": 0.9239
+  },
+  "ASSA": {
+   "cases": 577,
+   "estimated_error": 0.08521561154155807,
+   "mean_if_calibrated": 0.07744998034781453,
+   "quantiles_5_50_95": [
+    0.06567615187754425,
+    0.07680541154849689,
+    0.09118611342516288
+   ],
+   "share_at_least_as_large": 0.159,
+   "share_above_0.01": 1.0,
+   "share_above_0.058": 0.9984
+  },
+  "MCSTAT": {
+   "cases": 577,
+   "estimated_error": 0.1831998195428513,
+   "mean_if_calibrated": 0.07770153795433543,
+   "quantiles_5_50_95": [
+    0.06566408631975301,
+    0.07715709700492462,
+    0.09151300107436534
+   ],
+   "share_at_least_as_large": 0.0,
+   "share_above_0.01": 1.0,
+   "share_above_0.058": 0.9982
+  },
+  "average, 1": {
+   "cases": 61,
+   "estimated_error": 0.21166928498481002,
+   "mean_if_calibrated": 0.15442228306761605,
+   "quantiles_5_50_95": [
+    0.12302616063957283,
+    0.1520832783097094,
+    0.19302640801621343
+   ],
+   "share_at_least_as_large": 0.0158,
+   "share_above_0.01": 1.0,
+   "share_above_0.058": 1.0
+  },
+  "average, 2": {
+   "cases": 61,
+   "estimated_error": 0.2063314613770239,
+   "mean_if_calibrated": 0.14702157878074046,
+   "quantiles_5_50_95": [
+    0.11169251089730081,
+    0.14450978178821505,
+    0.19007838741775304
+   ],
+   "share_at_least_as_large": 0.0194,
+   "share_above_0.01": 1.0,
+   "share_above_0.058": 1.0
+  },
+  "average, 4": {
+   "cases": 61,
+   "estimated_error": 0.1331903498221551,
+   "mean_if_calibrated": 0.12314696774792587,
+   "quantiles_5_50_95": [
+    0.08339161317212349,
+    0.1187184430503532,
+    0.18152394718525527
+   ],
+   "share_at_least_as_large": 0.3228,
+   "share_above_0.01": 1.0,
+   "share_above_0.058": 1.0
+  },
+  "forecaster 65, 1": {
+   "cases": 61,
+   "estimated_error": 0.13954707006505565,
+   "mean_if_calibrated": 0.1353979702577251,
+   "quantiles_5_50_95": [
+    0.09690962251312192,
+    0.13338815316164643,
+    0.18056377338960683
+   ],
+   "share_at_least_as_large": 0.3995,
+   "share_above_0.01": 1.0,
+   "share_above_0.058": 1.0
+  },
+  "forecaster 65, 2": {
+   "cases": 61,
+   "estimated_error": 0.20771084206417112,
+   "mean_if_calibrated": 0.13933546472162947,
+   "quantiles_5_50_95": [
+    0.10501396994907655,
+    0.1362600468922519,
+    0.18399296607560403
+   ],
+   "share_at_least_as_large": 0.0096,
+   "share_above_0.01": 1.0,
+   "share_above_0.058": 1.0
+  },
+  "forecaster 65, 4": {
+   "cases": 61,
+   "estimated_error": 0.19101127857076694,
+   "mean_if_calibrated": 0.11505607669599753,
+   "quantiles_5_50_95": [
+    0.0747308467338081,
+    0.11142396755836728,
+    0.16660589576333812
+   ],
+   "share_at_least_as_large": 0.0125,
+   "share_above_0.01": 1.0,
+   "share_above_0.058": 0.9992
+  }
+ }
+}

@@ -1,98 +1,90 @@
-# Soft-count Matthews correlation coefficient profiles: replication repository
+# Reported scores and misclassification cost: code and results
 
-Code, configuration and results for the article *Soft-count Matthews correlation coefficient profiles: Identification, sharp risk bounds, and classifier choice under imprecise probability* by Özkan Canay.
+A table of probabilistic classifiers often gives only one score per classifier, such as the Brier score. This repository holds the code and the results of a study by Özkan Canay (Sakarya University) on what such scores guarantee about the misclassification cost at the threshold of a user, for calibrated and for miscalibrated classifiers and for the Matthews correlation coefficient with soft counts (SoftMCC). The reference to the article will be added after its publication.
 
-The files of an earlier cost-analysis study remain in the git history at commit `99827b5`.
+The files of an earlier study on profiles of the soft-count Matthews correlation coefficient remain in the history of this repository at commit `c25faf3`.
+
+## Reading a table of scores
+
+`src/compare_scores.py` applies the comparison procedure of the article to any table of scores. The table is a CSV file with the columns `name` and `brier`. A column `softmcc` can take the place of `brier`, and a column `calibration_error` gives separate bounds on the calibration errors.
+
+```
+cd src
+python compare_scores.py table.csv --prevalence 0.303 --threshold 0.4 --bound 0.01
+```
+
+The program prints, for every competitor of the best score, the thresholds at which the comparison is settled under calibration, the tolerance at the threshold of the user, and whether the competitor can be discarded with the given bound on the calibration errors. It also gives the bound on the loss from choosing the best score. The numbers are read as exact.
 
 ## Contents
 
-| Folder | Content | Article |
+| Path | Content |
+|---|---|
+| `protocol.md` | Protocol of the test, fixed before any model was fitted to the labels of the 28 datasets |
+| `configs/` | Settings of the run and of the analysis without dataset 1053 |
+| `data_inputs/data_records.json` | OpenML numbers, versions, sizes, and SHA-256 of the 28 data files |
+| `src/` | All programs, and in `src/fonts/` the two typefaces of the figures |
+| `run/main/units/` | Outcomes and predictions (four decimals) of the report and decision samples for the 140 splits, with the SHA-256 of every array |
+| `run/main/analysis_*/` | Results of the planned analysis with 1,600 rows, with 400 rows, with the full report sample, and without dataset 1053 |
+| `run/main/simulation/` | Results of the simulation |
+| `run/exploratory/` | Results of the analyses that were made after the test |
+| `run/published_example/` | Results for the published flare predictions, and for published predictions of recessions that the article does not report |
+| `run/figures/` | Data figures of the article |
+| `CHANGED_COPIES.json` | Files that differ from the files of the study, with both SHA-256 values and the kind of change |
+| `SHA256SUMS` | Checksums of all files |
+
+The protocol and the programs use the words of an earlier draft. A *forecast* is a classifier, the *risk* is the expected cost, an order *named by the rule* is a settled comparison, a *cell* is a comparison, the *exclusion rule* is the condition of Theorem 3(iii), and the *rival* is the skill rule.
+
+## Programs
+
+| Program | Purpose | Article |
 |---|---|---|
-| `code/`, `config/`, `results/` | audit on 12 OpenML datasets, negative controls, post-hoc checks, later counts, figures | Section 5, Supplementary Sections S2 and S7 |
-| `information_resolution/` | resampling experiment on 120 saved panels and one synthetic panel | Section 5.5, Supplementary Section S3 |
-| `near_match_regime_map/` | pairs matched on class means, Brier score or AUC; map over prevalences, costs and thresholds | Supplementary Sections S4 and S6 |
-| `displacement/` | signed displacement of the supremum locations | Section 5.3, Supplementary Section S8 |
+| `rule_lib.py` | Formulas of the theorems | Section 3 |
+| `compare_scores.py`, `check_compare_scores.py` | Procedure for a table of scores and its test | Section 4.1 |
+| `verify_theory.py`, `verify_frontier.py`, `verify_text_arguments.py`, `verify_extensions.py` | Numerical checks of the theorems, propositions, and arguments in the text | Section 3 |
+| `fetch_data.py`, `run_units.py` | Download of the datasets; splits, classifiers, recalibration, stored predictions | Section 4.2 |
+| `analyse.py`, `simulate.py`, `make_tables.py` | Planned analysis, simulation, tables | Sections 5.2 to 5.5 |
+| `recompute.py`, `compare_independent.py` | Second program for the main results, written from the protocol alone, and the comparison of both | Section 5.2 |
+| `skill_domain.py`, `domain_counts.py` | Division of the comparisons by the skill of the competitor, with two implementations | Sections 5.2 and 5.3 |
+| `covered_comparisons.py`, `coverage_sensitivity.py` | Settled comparisons that Theorem 3 covers, by estimator of the calibration error | Section 5.4 |
+| `significant_but_open.py`, `exploratory.py` | Further counts after the test | Sections 5.2 and 5.3 |
+| `softmcc_screening.py` | SoftMCC in the place of the skill score | Section 5.6 |
+| `reported_costs.py`, `table_reported_costs.py` | Reports with costs at a few thresholds and their table | Section 5.7 |
+| `published_example.py`, `flare_curves.py`, `calibrated_samples.py`, `recession_curves.py` | Published predictions | Section 5.1 |
+| `figures_full_width.py` with `figure_tolerance.py` and `figure_fonts.py` | Data figures; the files `fig1_*` to `fig4_*` are Figures 2 to 5 of the article | |
 
-`DATASETS.md` lists the datasets, `ENVIRONMENT.md` the recorded versions, and `checksums.sha256` the SHA-256 value of
-every file. `CHANGED_COPIES.json` names each file that differs from the file used in the study, with both SHA-256 values
-and the change. These changes concern paths, labels and descriptions, not results.
+## Repeating the results
 
-## Quick start
+`requirements.txt` gives the versions of the run (Python 3.12.3). The analyses need the stored predictions only. From the folder `src`:
 
-The commands run from the repository root with Python 3.12 and write to `work/`. None of them downloads data.
-
-```text
-python -m pip install -r requirements.txt
-python -m tarfile -e results/canonical_results_20260826.tar.gz work/main_run
-
-python information_resolution/code/reproduce_panels.py unpack
-python information_resolution/code/reproduce_panels.py run --jobs 4
-python information_resolution/code/reproduce_panels.py aggregate
-python information_resolution/code/reproduce_panels.py compare
-
-python near_match_regime_map/code/near_match_gaps.py
-python near_match_regime_map/code/aggregate_regime_map.py
-python displacement/code/signed_displacement.py
-python code/generate_redesign_figures.py
+```
+python analyse.py --run ../run/main --config ../configs/main.json --out ../check/analysis_1600 --report-size 1600
+python recompute.py --run ../run/main --config ../configs/main.json --out ../check/recompute.json --report-size 1600
+python compare_independent.py ../check/analysis_1600/results.json ../check/recompute.json
+python reported_costs.py --run ../run/main --out ../check/reported_costs.json
+python softmcc_screening.py --run ../run/main --out ../check/softmcc_screening.json
+python simulate.py --out ../check/simulation --panels 400 --seed 20261225
+python make_tables.py --run ../run/main --records ../data_inputs/data_records.json --out ../check/tables
+python figures_full_width.py --results ../run/main/analysis_1600 --flares ../run/published_example/flare_curves.npz --softmcc ../run/exploratory/softmcc_screening.json --out ../check/figures --fonts .
+python check_compare_scores.py ../run/published_example/published_example.json
+python verify_theory.py
+python verify_extensions.py
 ```
 
-The second call of `reproduce_panels.py` computes the 121 panels and took about two minutes with four processes on a
-desktop computer. `REPLICATION_STEPS.md` gives all commands, including the checks and a full audit with new model fits.
+`skill_domain.py`, `domain_counts.py`, `covered_comparisons.py`, `coverage_sensitivity.py`, `significant_but_open.py`, and `exploratory.py` need no arguments and write their results again to `run/exploratory/`.
 
-## Which file holds which result
+The run itself needs the datasets. `fetch_data.py` downloads them from OpenML by the numbers in `data_inputs/ids.json`, and the run takes about six minutes on 24 cores:
 
-Files marked (archive) are in `results/canonical_results_20260826.tar.gz`, and files marked (rerun) are written by the
-commands above.
+```
+python fetch_data.py --ids ../data_inputs/ids.json --out ../data
+python run_units.py --config ../configs/main.json --data ../data --out ../check/main --workers 6 --threads 4
+```
 
-| Article | Result file | Script |
-|---|---|---|
-| Table 3 | `config/scientific_redesign_20260826_v2.json`, entry `dataset_manifest` | |
-| Tables 4 and S9 | `run/aggregate/summary.json` (archive) | `code/scientific_redesign.py` |
-| Table 5 | `run/aggregate/paired_dataset_tests.csv` (archive), `results/posthoc_sensitivity_20260826_v2/summary.json` | `code/scientific_redesign.py`, `code/posthoc_sensitivity_20260826.py` |
-| Tables 6 and S4 | `information_resolution/results/sample_size_summary.csv` | `information_resolution/code/run_information_resolution.py`, `aggregate_cached.py`, `describe_verified_results.py` |
-| Table S3 | `information_resolution/results/dataset_primary_absolute.csv` | as above |
-| Gains and intervals in Section 5.5 | `information_resolution/results/dataset_primary.csv`, `information_resolution/verification/decision_independent_recompute.json` | as above, `verify_decision.py` |
-| Family coverage | `information_resolution/results/family_coverage_mc_intervals.csv` | as above |
-| Check of the bands in all cells, Section S3 | `information_resolution/results/identity_allcells.json` | `information_resolution/code/verify_identity_allcells.py` |
-| Calibrated pair in the synthetic panel | `information_resolution/results/synthetic_pair_counts_20261223.txt` | `information_resolution/code/synthetic_pair_counts_20261223.py` |
-| Figure 2 | analytic | `code/generate_redesign_figures.py` |
-| Figure 3 | `run/aggregate/rank_collapse_dataset_summary.csv` (archive), `rank_tau_complete_case_dataset.csv` and `monotone_placebo_dataset.csv` in `results/posthoc_sensitivity_20260826_v2/` | `code/generate_redesign_figures.py` |
-| Figure 4 | `run/aggregate/risk_width_dataset.csv` (archive), `results/posthoc_sensitivity_20260826_v2/near_match_maximum_summary.csv` | `code/generate_redesign_figures.py` |
-| Table S1 and the checks in Section S2 | `run/aggregate/summary.json`, `run/aggregate/calibration_failures.csv`, `controls/STATUS.json` (archive), `results/posthoc_sensitivity_20260826_v2/summary.json` | `code/scientific_redesign.py`, `code/posthoc_sensitivity_20260826.py` |
-| Table S2 | `results/posthoc_sensitivity_20260826_v2/near_match_maximum_summary.csv` | `code/posthoc_sensitivity_20260826.py` |
-| Tables S5 and S6 | `near_match_regime_map/results/near_match_gaps.csv`, by dataset `near_match_dataset_level.csv` | `near_match_regime_map/code/near_match_gaps.py` |
-| AUC rows of Table S5 (pair counts and one interval end) and the exact recount in Section S4 | `results/descriptive_counts_20261223/auc_exact_recount.json` | `code/auc_exact_recount_20261223.py` |
-| Table S8 | `work/near_match_regime_map/regime_map_cells.csv` (rerun), rows `grid_summary` | `near_match_regime_map/code/aggregate_regime_map.py` |
-| Table S10 | `displacement/results/treatment_summary.csv` | `displacement/code/signed_displacement.py` |
-| Class means on the wrong side of the threshold (Section 5.5), positive displacements (Section S8) | `results/descriptive_counts_20261223/descriptive_counts.json` | `code/descriptive_counts_20261223.py` |
-| Negative controls, Section 5.6 | `controls/aggregate/label_shuffle_dataset_summary.csv` and `resample_retrain_variation.csv` (archive), `results/descriptive_counts_20261223/control_ranges.json` | `code/scientific_redesign.py`, `code/control_ranges_20261223.py` |
-| Near-match gaps in evaluation observations (Section 5.4), pairs available for matching (Section S4) | `results/descriptive_counts_20261223/recompute_tables.json` | `code/recompute_tables_20261223.py` |
+The flare and recession predictions come from the public replication package of Dimitriadis and Jordan (2023) for the article of Dimitriadis, Gneiting, Jordan, and Vogel (2024), https://github.com/TimoDimi/replication_triptych, and are not repeated here. `flare_curves.py`, `calibrated_samples.py`, and `recession_curves.py` read its files from the folder given with `--data`.
 
-Tables 1, 2 and S7 and Figure 1 hold no computed results.
+## Changes against the files of the study
 
-## What is not here
-
-| Output | Size | How to obtain it |
-|---|---|---|
-| rows of the OpenML datasets | | downloaded by a full audit, see `REPLICATION_STEPS.md` |
-| `outcomes.npz`, `sample_estimates.npz` and `sample_counts.npz` of the 121 panels | 181 MB, 75 MB and 30 MB | `reproduce_panels.py run` gives the same counts, but not the same bytes; the SHA-256 values of the original files are in `information_resolution/verification/raw_verification_manifest.json` |
-| `panel_metrics.csv` of the resampling experiment | 28 MB | `reproduce_panels.py aggregate` |
-| `regime_map_cells.csv`, `regime_map_dataset_level.csv` | 0.3 and 1.4 MB | `near_match_regime_map/code/aggregate_regime_map.py` |
-| rows and bootstrap arrays of the displacement | 0.9 MB | `signed_displacement.py`; SHA-256 values in `displacement/results/recorded_outputs_sha256.csv` |
-| per-unit files of the main audit | | the rows are combined in the archive; the SHA-256 values of the 720 prediction files are in `information_resolution/inputs/forecast_units_sha256.csv` |
-
-Design documents of the study are internal. Some records name them by file name and SHA-256 value.
-
-## Notes on the records
-
-- The scores in `run/aggregate/predictions.csv` (archive) carry fewer digits than the scores used in the resampling
-  experiment. They differ by at most 1.2e-16, and no threshold rate changes. `information_resolution/inputs/` therefore holds
-  the original scores of each panel.
-- `verify_local_parity.py`, `verify_research_record.py`, `describe_verified_results.py`, `check_smoke.py` and the two shell
-  scripts in `information_resolution/code/` belong to the original run and need files of the study archive. They are kept as
-  records. `reproduce_panels.py compare` computes the tables of `describe_verified_results.py` again from the rerun.
-- Run identifiers are shortened in some copies. Files that were fixed before the run keep their original identifiers.
+Names of persons, computers, and tools, and paths of the project were removed from the protocol, the settings, and a few programs and records, and the identifier of the run was replaced by `main-run`. `CHANGED_COPIES.json` lists these files. The checksums of the settings that the files `unit.json` record are those of the original settings. No number was changed.
 
 ## License
 
-MIT, see `LICENSE`.
+MIT, see `LICENSE`. The two typefaces in `src/fonts/` are under the SIL Open Font License, see `src/fonts/OFL.txt`.

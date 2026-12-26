@@ -1,0 +1,2856 @@
+{
+ "run_id": "main-run",
+ "report_size": 400,
+ "datasets": 28,
+ "units": 140,
+ "pairs": 20285,
+ "cells": 223135,
+ "missing_forecasts": 67,
+ "contradicted_all": {
+  "count": 42779,
+  "of": 223135,
+  "share": 0.19171801824007886,
+  "mean_of_datasets": 0.19104747988318396,
+  "percentile_95": [
+   0.162332491337901,
+   0.2222433632554497
+  ]
+ },
+ "clearly_contradicted_all": {
+  "count": 13301,
+  "of": 223135,
+  "share": 0.059609653348869515,
+  "mean_of_datasets": 0.059740677748745814,
+  "percentile_95": [
+   0.0462000788583413,
+   0.07400850859751945
+  ]
+ },
+ "clearly_ordered": {
+  "count": 134445,
+  "of": 223135,
+  "share": 0.6025276178098461,
+  "mean_of_datasets": 0.6030351337634686,
+  "percentile_95": [
+   0.5261838459059653,
+   0.6768040234471663
+  ]
+ },
+ "strata": {
+  "all": {
+   "named": {
+    "0.00": {
+     "coverage": {
+      "count": 12691,
+      "of": 223135,
+      "share": 0.05687588231339772,
+      "mean_of_datasets": 0.05717459590920069,
+      "percentile_95": [
+       0.032415467355764976,
+       0.09135114629353842
+      ]
+     },
+     "pairs_named_somewhere": 0.1990140497904856,
+     "contradicted": {
+      "count": 351,
+      "of": 12691,
+      "share": 0.02765739500433378,
+      "mean_of_datasets": 0.05636712804956693,
+      "percentile_95": [
+       0.005562773281501039,
+       0.07209294453078384
+      ]
+     },
+     "clearly_contradicted": {
+      "count": 164,
+      "of": 12691,
+      "share": 0.012922543534788432,
+      "mean_of_datasets": 0.016626219027684314,
+      "percentile_95": [
+       0.0014154257926459347,
+       0.0380118136483038
+      ]
+     },
+     "datasets_naming": 28,
+     "datasets_over_limit": 11,
+     "datasets_with_100_named": 23,
+     "of_these_over_limit": 7,
+     "datasets_over_limit_upper_95": 0.5653553223251535,
+     "largest_share_of_one_dataset": 0.26357261051138603,
+     "settled_share_of_clearly_ordered": 0.09040127933355648
+    },
+    "0.02": {
+     "coverage": {
+      "count": 8735,
+      "of": 223135,
+      "share": 0.039146704909583885,
+      "mean_of_datasets": 0.039185186080811577,
+      "percentile_95": [
+       0.01838260899705075,
+       0.06805709798315517
+      ]
+     },
+     "pairs_named_somewhere": 0.12442691644071974,
+     "contradicted": {
+      "count": 12,
+      "of": 8735,
+      "share": 0.0013737836290784202,
+      "mean_of_datasets": 0.0015371317365773934,
+      "percentile_95": [
+       0.0,
+       0.003372538653587062
+      ]
+     },
+     "clearly_contradicted": {
+      "count": 2,
+      "of": 8735,
+      "share": 0.0002289639381797367,
+      "mean_of_datasets": 0.0004976958525345622,
+      "percentile_95": [
+       0.0,
+       0.0007944305388053256
+      ]
+     },
+     "datasets_naming": 21,
+     "datasets_over_limit": 1,
+     "datasets_with_100_named": 16,
+     "of_these_over_limit": 1,
+     "datasets_over_limit_upper_95": 0.20672537900806995,
+     "largest_share_of_one_dataset": 0.31310818546078995,
+     "settled_share_of_clearly_ordered": 0.06450221280077355
+    },
+    "0.05": {
+     "coverage": {
+      "count": 5972,
+      "of": 223135,
+      "share": 0.026764066596455062,
+      "mean_of_datasets": 0.026828065680356034,
+      "percentile_95": [
+       0.010690545994234692,
+       0.04947951326777215
+      ]
+     },
+     "pairs_named_somewhere": 0.0930736997781612,
+     "contradicted": {
+      "count": 2,
+      "of": 5972,
+      "share": 0.0003348961821835231,
+      "mean_of_datasets": 5.250997689561017e-05,
+      "percentile_95": [
+       0.0,
+       0.0006629566877689602
+      ]
+     },
+     "clearly_contradicted": {
+      "count": 0,
+      "of": 5972,
+      "share": 0.0,
+      "mean_of_datasets": 0.0,
+      "percentile_95": [
+       0.0,
+       0.0
+      ]
+     },
+     "datasets_naming": 18,
+     "datasets_over_limit": 0,
+     "datasets_with_100_named": 12,
+     "of_these_over_limit": 0,
+     "datasets_over_limit_upper_95": 0.1533175539572782,
+     "largest_share_of_one_dataset": 0.3543201607501674,
+     "settled_share_of_clearly_ordered": 0.04424113949942356
+    },
+    "0.10": {
+     "coverage": {
+      "count": 3142,
+      "of": 223135,
+      "share": 0.014081161628610483,
+      "mean_of_datasets": 0.01410313936310971,
+      "percentile_95": [
+       0.004136168033459157,
+       0.028856592837077994
+      ]
+     },
+     "pairs_named_somewhere": 0.05590337687946759,
+     "contradicted": {
+      "count": 0,
+      "of": 3142,
+      "share": 0.0,
+      "mean_of_datasets": 0.0,
+      "percentile_95": [
+       0.0,
+       0.0
+      ]
+     },
+     "clearly_contradicted": {
+      "count": 0,
+      "of": 3142,
+      "share": 0.0,
+      "mean_of_datasets": 0.0,
+      "percentile_95": [
+       0.0,
+       0.0
+      ]
+     },
+     "datasets_naming": 16,
+     "datasets_over_limit": 0,
+     "datasets_with_100_named": 7,
+     "of_these_over_limit": 0,
+     "datasets_over_limit_upper_95": 0.1707497229824809,
+     "largest_share_of_one_dataset": 0.4382558879694462,
+     "settled_share_of_clearly_ordered": 0.02336271337721745
+    }
+   },
+   "bins": [
+    {
+     "above": 0.0,
+     "up_to": 0.02,
+     "contradicted": {
+      "count": 339,
+      "of": 3956,
+      "share": 0.08569261880687563,
+      "mean_of_datasets": 0.06510971127613706,
+      "percentile_95": [
+       0.020547486682453445,
+       0.15865802770476467
+      ]
+     },
+     "clearly_contradicted": {
+      "count": 162,
+      "of": 3956,
+      "share": 0.04095045500505561,
+      "mean_of_datasets": 0.02037212805853192,
+      "percentile_95": [
+       0.0055949245201037355,
+       0.08620491984908404
+      ]
+     }
+    },
+    {
+     "above": 0.02,
+     "up_to": 0.05,
+     "contradicted": {
+      "count": 10,
+      "of": 2763,
+      "share": 0.003619254433586681,
+      "mean_of_datasets": 0.0020851825880097282,
+      "percentile_95": [
+       0.0,
+       0.008356662412312163
+      ]
+     },
+     "clearly_contradicted": {
+      "count": 2,
+      "of": 2763,
+      "share": 0.0007238508867173362,
+      "mean_of_datasets": 0.0006143162393162393,
+      "percentile_95": [
+       0.0,
+       0.0019493652831265146
+      ]
+     }
+    },
+    {
+     "above": 0.05,
+     "up_to": 0.1,
+     "contradicted": {
+      "count": 2,
+      "of": 2830,
+      "share": 0.0007067137809187279,
+      "mean_of_datasets": 0.00015035333032626674,
+      "percentile_95": [
+       0.0,
+       0.0016030029616659809
+      ]
+     },
+     "clearly_contradicted": {
+      "count": 0,
+      "of": 2830,
+      "share": 0.0,
+      "mean_of_datasets": 0.0,
+      "percentile_95": [
+       0.0,
+       0.0
+      ]
+     }
+    },
+    {
+     "above": 0.1,
+     "up_to": null,
+     "contradicted": {
+      "count": 0,
+      "of": 3142,
+      "share": 0.0,
+      "mean_of_datasets": 0.0,
+      "percentile_95": [
+       0.0,
+       0.0
+      ]
+     },
+     "clearly_contradicted": {
+      "count": 0,
+      "of": 3142,
+      "share": 0.0,
+      "mean_of_datasets": 0.0,
+      "percentile_95": [
+       0.0,
+       0.0
+      ]
+     }
+    }
+   ],
+   "rivals": {
+    "0.00": {
+     "skill_difference": {
+      "cut": 0.6702475827294686,
+      "contradicted": 0.01520762745252541,
+      "clearly_contradicted": 0.006224883775904184,
+      "difference_to_rule": -0.012449767551808369,
+      "percentile_95": [
+       -0.04959707514963287,
+       0.0053365350256762
+      ],
+      "two_sided_p": 0.8091092036123655,
+      "datasets_rival_worse": 9,
+      "datasets_rival_better": 10,
+      "matched_within_dataset": 0.009068702946253967
+     },
+     "skill_difference_nonnegative": {
+      "cut": 0.3555362888288828,
+      "contradicted": 0.009849499645418014,
+      "clearly_contradicted": 0.005042943818454023,
+      "difference_to_rule": -0.017807895358915766,
+      "percentile_95": [
+       -0.04111897122416626,
+       -0.004556224880723001
+      ],
+      "two_sided_p": 0.003876640910261041,
+      "datasets_rival_worse": 4,
+      "datasets_rival_better": 13,
+      "matched_within_dataset": 0.024487135274307285
+     },
+     "skill_difference_nonnegative_between_class_means": {
+      "cut": 0.2620388962649365,
+      "contradicted": 0.012607359546135056,
+      "clearly_contradicted": 0.007406823733354346,
+      "difference_to_rule": -0.015050035458198724,
+      "percentile_95": [
+       -0.03204116974072404,
+       -0.004891055037519745
+      ],
+      "two_sided_p": 0.0008544921875,
+      "datasets_rival_worse": 1,
+      "datasets_rival_better": 13,
+      "matched_within_dataset": 0.021484291455136934
+     },
+     "brier_ratio": {
+      "cut": 3.3605357740442314,
+      "contradicted": 0.010401071625561422,
+      "clearly_contradicted": 0.005042943818454023,
+      "difference_to_rule": -0.017256323378772358,
+      "percentile_95": [
+       -0.055518375813941694,
+       0.0036950953959212257
+      ],
+      "two_sided_p": 0.2552110754513822,
+      "datasets_rival_worse": 5,
+      "datasets_rival_better": 11,
+      "matched_within_dataset": 0.005895373242312017
+     },
+     "calibrated_margin": {
+      "cut": 1.2513500000088662e-06,
+      "contradicted": 0.02765739500433378,
+      "clearly_contradicted": 0.012922543534788432,
+      "difference_to_rule": 0.0,
+      "percentile_95": [
+       0.0,
+       0.0
+      ],
+      "two_sided_p": null,
+      "datasets_rival_worse": 0,
+      "datasets_rival_better": 0,
+      "matched_within_dataset": 0.02765739500433378
+     }
+    },
+    "0.02": {
+     "skill_difference": {
+      "cut": 0.9786392550020009,
+      "contradicted": 0.01728677733257012,
+      "clearly_contradicted": 0.0076702919290211795,
+      "difference_to_rule": 0.0159129937034917,
+      "percentile_95": [
+       0.004963009771656646,
+       0.029065075972839544
+      ],
+      "two_sided_p": 0.01171875,
+      "datasets_rival_worse": 10,
+      "datasets_rival_better": 2,
+      "matched_within_dataset": 0.003153457875839101
+     },
+     "skill_difference_nonnegative": {
+      "cut": 0.4003838875489901,
+      "contradicted": 0.002976531196336577,
+      "clearly_contradicted": 0.0005724098454493417,
+      "difference_to_rule": 0.0016027475672581567,
+      "percentile_95": [
+       -0.0006476145293546993,
+       0.0072680272305195755
+      ],
+      "two_sided_p": null,
+      "datasets_rival_worse": 2,
+      "datasets_rival_better": 2,
+      "matched_within_dataset": 0.0013425612738720923
+     },
+     "skill_difference_nonnegative_between_class_means": {
+      "cut": 0.3369914893988847,
+      "contradicted": 0.008700629650829994,
+      "clearly_contradicted": 0.00412135088723526,
+      "difference_to_rule": 0.007326846021751574,
+      "percentile_95": [
+       -0.0006478250378371933,
+       0.028742349913642433
+      ],
+      "two_sided_p": null,
+      "datasets_rival_worse": 2,
+      "datasets_rival_better": 2,
+      "matched_within_dataset": 0.0013737836290784202
+     },
+     "brier_ratio": {
+      "cut": 5.590762941772728,
+      "contradicted": 0.01247853463079565,
+      "clearly_contradicted": 0.005838580423583286,
+      "difference_to_rule": 0.01110475100171723,
+      "percentile_95": [
+       0.0013153906283966562,
+       0.028679457842286208
+      ],
+      "two_sided_p": 0.05078125,
+      "datasets_rival_worse": 7,
+      "datasets_rival_better": 2,
+      "matched_within_dataset": 0.0020294530884113022
+     },
+     "calibrated_margin": {
+      "cut": 0.007730994263364793,
+      "contradicted": 0.0022896393817973667,
+      "clearly_contradicted": 0.0006868918145392101,
+      "difference_to_rule": 0.0009158557527189468,
+      "percentile_95": [
+       -0.0003631699756087741,
+       0.0044694541289821655
+      ],
+      "two_sided_p": null,
+      "datasets_rival_worse": 2,
+      "datasets_rival_better": 1,
+      "matched_within_dataset": 0.0032054951345163135
+     }
+    },
+    "0.05": {
+     "skill_difference": {
+      "cut": 2.4597249394848077,
+      "contradicted": 0.020093770931011386,
+      "clearly_contradicted": 0.010046885465505693,
+      "difference_to_rule": 0.019758874748827863,
+      "percentile_95": [
+       0.005586234963987638,
+       0.037500411725955196
+      ],
+      "two_sided_p": 0.0390625,
+      "datasets_rival_worse": 7,
+      "datasets_rival_better": 1,
+      "matched_within_dataset": 0.0026791694574681848
+     },
+     "skill_difference_nonnegative": {
+      "cut": 0.4649622033651797,
+      "contradicted": 0.0028466175485599462,
+      "clearly_contradicted": 0.0006697923643670462,
+      "difference_to_rule": 0.0025117213663764233,
+      "percentile_95": [
+       -0.00025462380196767027,
+       0.011393374056559434
+      ],
+      "two_sided_p": null,
+      "datasets_rival_worse": 1,
+      "datasets_rival_better": 1,
+      "matched_within_dataset": 0.0005023442732752846
+     },
+     "skill_difference_nonnegative_between_class_means": {
+      "cut": 0.39547883771033576,
+      "contradicted": 0.011553918285331546,
+      "clearly_contradicted": 0.006028131279303416,
+      "difference_to_rule": 0.011219022103148023,
+      "percentile_95": [
+       -0.00025169267103970246,
+       0.04600889782254376
+      ],
+      "two_sided_p": null,
+      "datasets_rival_worse": 1,
+      "datasets_rival_better": 1,
+      "matched_within_dataset": 0.0003348961821835231
+     },
+     "brier_ratio": {
+      "cut": 7.101193048947501,
+      "contradicted": 0.015740120562625585,
+      "clearly_contradicted": 0.007367716008037508,
+      "difference_to_rule": 0.015405224380442064,
+      "percentile_95": [
+       0.001354452388288849,
+       0.03876082179106397
+      ],
+      "two_sided_p": 0.09375,
+      "datasets_rival_worse": 5,
+      "datasets_rival_better": 1,
+      "matched_within_dataset": 0.001507032819825854
+     },
+     "calibrated_margin": {
+      "cut": 0.01965089560571863,
+      "contradicted": 0.0003348961821835231,
+      "clearly_contradicted": 0.0,
+      "difference_to_rule": 0.0,
+      "percentile_95": [
+       -1.2049101495254749e-05,
+       4.6661710507890796e-05
+      ],
+      "two_sided_p": null,
+      "datasets_rival_worse": 0,
+      "datasets_rival_better": 0,
+      "matched_within_dataset": 0.0010046885465505692
+     }
+    },
+    "0.10": {
+     "skill_difference": {
+      "cut": 8.470782723611109,
+      "contradicted": 0.02132399745385105,
+      "clearly_contradicted": 0.009866327180140038,
+      "difference_to_rule": 0.02132399745385105,
+      "percentile_95": [
+       0.0011363636363636363,
+       0.06573705179282868
+      ],
+      "two_sided_p": null,
+      "datasets_rival_worse": 4,
+      "datasets_rival_better": 0,
+      "matched_within_dataset": 0.00017360106475319714
+     },
+     "skill_difference_nonnegative": {
+      "cut": 0.5650449721215781,
+      "contradicted": 0.0019096117122851686,
+      "clearly_contradicted": 0.00031826861871419476,
+      "difference_to_rule": 0.0019096117122851686,
+      "percentile_95": [
+       0.0,
+       0.009669946368018639
+      ],
+      "two_sided_p": null,
+      "datasets_rival_worse": 1,
+      "datasets_rival_better": 0,
+      "matched_within_dataset": 0.0
+     },
+     "skill_difference_nonnegative_between_class_means": {
+      "cut": 0.5118310187695515,
+      "contradicted": 0.003182686187141948,
+      "clearly_contradicted": 0.0006365372374283895,
+      "difference_to_rule": 0.003182686187141948,
+      "percentile_95": [
+       0.0,
+       0.016334367702272954
+      ],
+      "two_sided_p": null,
+      "datasets_rival_worse": 1,
+      "datasets_rival_better": 0,
+      "matched_within_dataset": 0.0
+     },
+     "brier_ratio": {
+      "cut": 13.120084212966823,
+      "contradicted": 0.009866327180140038,
+      "clearly_contradicted": 0.005728835136855506,
+      "difference_to_rule": 0.009866327180140038,
+      "percentile_95": [
+       0.0,
+       0.029545454545454545
+      ],
+      "two_sided_p": null,
+      "datasets_rival_worse": 3,
+      "datasets_rival_better": 0,
+      "matched_within_dataset": 0.00017360106475319714
+     },
+     "calibrated_margin": {
+      "cut": 0.04056371731825769,
+      "contradicted": 0.0,
+      "clearly_contradicted": 0.0,
+      "difference_to_rule": 0.0,
+      "percentile_95": [
+       0.0,
+       0.0
+      ],
+      "two_sided_p": null,
+      "datasets_rival_worse": 0,
+      "datasets_rival_better": 0,
+      "matched_within_dataset": 0.00031826861871419476
+     }
+    }
+   },
+   "fixed_cuts": {
+    "0.05": {
+     "coverage": {
+      "count": 40159,
+      "of": 223135,
+      "share": 0.17997624756313443,
+      "mean_of_datasets": 0.1813092513525493,
+      "percentile_95": [
+       0.11679474273784723,
+       0.24974040815329732
+      ]
+     },
+     "contradicted": {
+      "count": 923,
+      "of": 40159,
+      "share": 0.022983640030877262,
+      "mean_of_datasets": 0.022390562816285764,
+      "percentile_95": [
+       0.004281039282282062,
+       0.06051499375383948
+      ]
+     },
+     "clearly_contradicted": {
+      "count": 400,
+      "of": 40159,
+      "share": 0.00996040738066187,
+      "mean_of_datasets": 0.008086052810655314,
+      "percentile_95": [
+       0.0008442512101412997,
+       0.028534004402506207
+      ]
+     },
+     "settled_share_of_clearly_ordered": 0.2866971624084198
+    },
+    "0.10": {
+     "coverage": {
+      "count": 30032,
+      "of": 223135,
+      "share": 0.13459116678244112,
+      "mean_of_datasets": 0.1356262486262055,
+      "percentile_95": [
+       0.08219147368527568,
+       0.19297105863189432
+      ]
+     },
+     "contradicted": {
+      "count": 514,
+      "of": 30032,
+      "share": 0.01711507725093234,
+      "mean_of_datasets": 0.01063330023754997,
+      "percentile_95": [
+       0.0004896867973293577,
+       0.05222970290497195
+      ]
+     },
+     "clearly_contradicted": {
+      "count": 267,
+      "of": 30032,
+      "share": 0.008890516782099095,
+      "mean_of_datasets": 0.004838493367364674,
+      "percentile_95": [
+       9.4203763070749e-05,
+       0.027804934651874422
+      ]
+     },
+     "settled_share_of_clearly_ordered": 0.2181784372791848
+    },
+    "0.20": {
+     "coverage": {
+      "count": 17339,
+      "of": 223135,
+      "share": 0.07770632128532054,
+      "mean_of_datasets": 0.07823180459840147,
+      "percentile_95": [
+       0.04248490644770227,
+       0.12032266778983523
+      ]
+     },
+     "contradicted": {
+      "count": 220,
+      "of": 17339,
+      "share": 0.012688159640117654,
+      "mean_of_datasets": 0.007867400422700394,
+      "percentile_95": [
+       0.00019688866688873143,
+       0.04132641703032694
+      ]
+     },
+     "clearly_contradicted": {
+      "count": 123,
+      "of": 17339,
+      "share": 0.007093834707883961,
+      "mean_of_datasets": 0.004409633629592029,
+      "percentile_95": [
+       5.731694216426182e-05,
+       0.02355741413416303
+      ]
+     },
+     "settled_share_of_clearly_ordered": 0.12724162296850014
+    }
+   },
+   "trend": {
+    "datasets": 14,
+    "mean_difference": 0.023086477335547022,
+    "median_difference": 0.0,
+    "positive": 4,
+    "negative": 0,
+    "one_sided_p": null,
+    "low": {
+     "count": 339,
+     "of": 3956,
+     "share": 0.08569261880687563,
+     "mean_of_datasets": 0.06510971127613706,
+     "percentile_95": [
+      0.020547486682453445,
+      0.15865802770476467
+     ]
+    },
+    "high": {
+     "count": 2,
+     "of": 5972,
+     "share": 0.0003348961821835231,
+     "mean_of_datasets": 5.250997689561017e-05,
+     "percentile_95": [
+      0.0,
+      0.0006629566877689602
+     ]
+    }
+   },
+   "class_means": {
+    "profile_clearly_contradicted": {
+     "pairs": 16238,
+     "datasets": 27,
+     "share_between": 0.04222275497216992,
+     "share_outside": 0.05822512155496513,
+     "mean_difference_of_datasets": 0.023164515435841665,
+     "positive": 22,
+     "negative": 5,
+     "one_sided_p": 0.0002678334712982178
+    },
+    "profile_contradicted": {
+     "pairs": 16238,
+     "datasets": 27,
+     "share_between": 0.14821286830616798,
+     "share_outside": 0.1994726997421295,
+     "mean_difference_of_datasets": 0.04636223315264539,
+     "positive": 23,
+     "negative": 4,
+     "one_sided_p": 0.0006924793124198914
+    },
+    "implied_clearly_contradicted": {
+     "pairs": 16559,
+     "datasets": 28,
+     "share_between": 0.0443869060799431,
+     "share_outside": 0.05913494028567403,
+     "mean_difference_of_datasets": 0.0155125036352302,
+     "positive": 21,
+     "negative": 7,
+     "one_sided_p": 0.0008523948490619659
+    },
+    "implied_contradicted": {
+     "pairs": 16559,
+     "datasets": 28,
+     "share_between": 0.1507315592058028,
+     "share_outside": 0.20116421128106615,
+     "mean_difference_of_datasets": 0.03605426826635476,
+     "positive": 23,
+     "negative": 5,
+     "one_sided_p": 0.003814592957496643
+    },
+    "around_half_clearly_contradicted": {
+     "pairs": 16238,
+     "datasets": 27,
+     "share_between": 0.038765892077568385,
+     "share_outside": 0.057828760481488654,
+     "mean_difference_of_datasets": 0.02038548017429091,
+     "positive": 24,
+     "negative": 3,
+     "one_sided_p": 0.00029924511909484863
+    },
+    "around_half_contradicted": {
+     "pairs": 16238,
+     "datasets": 27,
+     "share_between": 0.14564560007194569,
+     "share_outside": 0.19978985702750945,
+     "mean_difference_of_datasets": 0.054444771045223876,
+     "positive": 25,
+     "negative": 2,
+     "one_sided_p": 7.139146327972412e-05
+    },
+    "around_prevalence_clearly_contradicted": {
+     "pairs": 16238,
+     "datasets": 27,
+     "share_between": 0.04382579467719263,
+     "share_outside": 0.05808594674064559,
+     "mean_difference_of_datasets": 0.021976774421456135,
+     "positive": 21,
+     "negative": 6,
+     "one_sided_p": 0.0006263181567192078
+    },
+    "around_prevalence_contradicted": {
+     "pairs": 16238,
+     "datasets": 27,
+     "share_between": 0.14833950639006682,
+     "share_outside": 0.19812056571201783,
+     "mean_difference_of_datasets": 0.04165100439205378,
+     "positive": 22,
+     "negative": 5,
+     "one_sided_p": 0.0010226517915725708
+    },
+    "around_half_minus_profile": {
+     "share_reference": 0.038765892077568385,
+     "share_profile": 0.04222275497216992,
+     "mean_difference_of_datasets": 0.0017728677484303448,
+     "positive": 9,
+     "negative": 9,
+     "two_sided_p": 0.6474317501498674
+    },
+    "around_prevalence_minus_profile": {
+     "share_reference": 0.04382579467719263,
+     "share_profile": 0.04222275497216992,
+     "mean_difference_of_datasets": 0.0010659267493735981,
+     "positive": 12,
+     "negative": 8,
+     "two_sided_p": 0.3410635046752465
+    }
+   }
+  },
+  "with_raw": {
+   "named": {
+    "0.00": {
+     "coverage": {
+      "count": 8667,
+      "of": 129558,
+      "share": 0.06689667947946093,
+      "mean_of_datasets": 0.06706670082607573,
+      "percentile_95": [
+       0.04088574075804291,
+       0.1015201589915804
+      ]
+     },
+     "pairs_named_somewhere": 0.23433520122261844,
+     "contradicted": {
+      "count": 259,
+      "of": 8667,
+      "share": 0.029883466020537673,
+      "mean_of_datasets": 0.062173701981389,
+      "percentile_95": [
+       0.0066086588315830514,
+       0.07265281899278722
+      ]
+     },
+     "clearly_contradicted": {
+      "count": 105,
+      "of": 8667,
+      "share": 0.012114918656974732,
+      "mean_of_datasets": 0.01501209455843588,
+      "percentile_95": [
+       0.0015509798596799274,
+       0.03370297201275023
+      ]
+     },
+     "datasets_naming": 28,
+     "datasets_over_limit": 11,
+     "datasets_with_100_named": 18,
+     "of_these_over_limit": 5,
+     "datasets_over_limit_upper_95": 0.5653553223251535,
+     "largest_share_of_one_dataset": 0.22741433021806853,
+     "settled_share_of_clearly_ordered": 0.09926673879072004
+    },
+    "0.02": {
+     "coverage": {
+      "count": 6065,
+      "of": 129558,
+      "share": 0.04681301038916933,
+      "mean_of_datasets": 0.04683181936263691,
+      "percentile_95": [
+       0.02494899067479713,
+       0.07570440305969997
+      ]
+     },
+     "pairs_named_somewhere": 0.15197826456104602,
+     "contradicted": {
+      "count": 11,
+      "of": 6065,
+      "share": 0.0018136850783182193,
+      "mean_of_datasets": 0.0015277367798140682,
+      "percentile_95": [
+       0.0,
+       0.003920928593522884
+      ]
+     },
+     "clearly_contradicted": {
+      "count": 2,
+      "of": 6065,
+      "share": 0.00032976092333058534,
+      "mean_of_datasets": 0.0005247739354835108,
+      "percentile_95": [
+       0.0,
+       0.0010296129610097469
+      ]
+     },
+     "datasets_naming": 21,
+     "datasets_over_limit": 1,
+     "datasets_with_100_named": 16,
+     "of_these_over_limit": 1,
+     "datasets_over_limit_upper_95": 0.20672537900806995,
+     "largest_share_of_one_dataset": 0.26380873866446825,
+     "settled_share_of_clearly_ordered": 0.07217213607404736
+    },
+    "0.05": {
+     "coverage": {
+      "count": 4265,
+      "of": 129558,
+      "share": 0.03291961901233424,
+      "mean_of_datasets": 0.03296528552492822,
+      "percentile_95": [
+       0.01526001705029838,
+       0.05641651863371757
+      ]
+     },
+     "pairs_named_somewhere": 0.11555442350144336,
+     "contradicted": {
+      "count": 2,
+      "of": 4265,
+      "share": 0.0004689331770222743,
+      "mean_of_datasets": 8.853474988933157e-05,
+      "percentile_95": [
+       0.0,
+       0.0010131840638898687
+      ]
+     },
+     "clearly_contradicted": {
+      "count": 0,
+      "of": 4265,
+      "share": 0.0,
+      "mean_of_datasets": 0.0,
+      "percentile_95": [
+       0.0,
+       0.0
+      ]
+     },
+     "datasets_naming": 18,
+     "datasets_over_limit": 0,
+     "datasets_with_100_named": 11,
+     "of_these_over_limit": 0,
+     "datasets_over_limit_upper_95": 0.1533175539572782,
+     "largest_share_of_one_dataset": 0.29425556858147717,
+     "settled_share_of_clearly_ordered": 0.05097968505830028
+    },
+    "0.10": {
+     "coverage": {
+      "count": 2365,
+      "of": 129558,
+      "share": 0.01825437255900832,
+      "mean_of_datasets": 0.01828757492412931,
+      "percentile_95": [
+       0.006716901853156194,
+       0.03401128353517787
+      ]
+     },
+     "pairs_named_somewhere": 0.07454576328748515,
+     "contradicted": {
+      "count": 0,
+      "of": 2365,
+      "share": 0.0,
+      "mean_of_datasets": 0.0,
+      "percentile_95": [
+       0.0,
+       0.0
+      ]
+     },
+     "clearly_contradicted": {
+      "count": 0,
+      "of": 2365,
+      "share": 0.0,
+      "mean_of_datasets": 0.0,
+      "percentile_95": [
+       0.0,
+       0.0
+      ]
+     },
+     "datasets_naming": 16,
+     "datasets_over_limit": 0,
+     "datasets_with_100_named": 7,
+     "of_these_over_limit": 0,
+     "datasets_over_limit_upper_95": 0.1707497229824809,
+     "largest_share_of_one_dataset": 0.35348837209302325,
+     "settled_share_of_clearly_ordered": 0.028416877028489
+    }
+   },
+   "bins": [
+    {
+     "above": 0.0,
+     "up_to": 0.02,
+     "contradicted": {
+      "count": 248,
+      "of": 2602,
+      "share": 0.09531129900076864,
+      "mean_of_datasets": 0.07256239780891476,
+      "percentile_95": [
+       0.0243896832071769,
+       0.17226293639697582
+      ]
+     },
+     "clearly_contradicted": {
+      "count": 103,
+      "of": 2602,
+      "share": 0.039584934665641815,
+      "mean_of_datasets": 0.019213192980334557,
+      "percentile_95": [
+       0.006404699261258496,
+       0.08129397643469052
+      ]
+     }
+    },
+    {
+     "above": 0.02,
+     "up_to": 0.05,
+     "contradicted": {
+      "count": 9,
+      "of": 1800,
+      "share": 0.005,
+      "mean_of_datasets": 0.0022291039274734926,
+      "percentile_95": [
+       0.0,
+       0.010250168577485438
+      ]
+     },
+     "clearly_contradicted": {
+      "count": 2,
+      "of": 1800,
+      "share": 0.0011111111111111111,
+      "mean_of_datasets": 0.0006606240981240982,
+      "percentile_95": [
+       0.0,
+       0.0026678672101246685
+      ]
+     }
+    },
+    {
+     "above": 0.05,
+     "up_to": 0.1,
+     "contradicted": {
+      "count": 2,
+      "of": 1900,
+      "share": 0.0010526315789473684,
+      "mean_of_datasets": 0.00026518164942985947,
+      "percentile_95": [
+       0.0,
+       0.002526422340118536
+      ]
+     },
+     "clearly_contradicted": {
+      "count": 0,
+      "of": 1900,
+      "share": 0.0,
+      "mean_of_datasets": 0.0,
+      "percentile_95": [
+       0.0,
+       0.0
+      ]
+     }
+    },
+    {
+     "above": 0.1,
+     "up_to": null,
+     "contradicted": {
+      "count": 0,
+      "of": 2365,
+      "share": 0.0,
+      "mean_of_datasets": 0.0,
+      "percentile_95": [
+       0.0,
+       0.0
+      ]
+     },
+     "clearly_contradicted": {
+      "count": 0,
+      "of": 2365,
+      "share": 0.0,
+      "mean_of_datasets": 0.0,
+      "percentile_95": [
+       0.0,
+       0.0
+      ]
+     }
+    }
+   ],
+   "rivals": {
+    "0.00": {
+     "skill_difference": {
+      "cut": 0.9879950779311725,
+      "contradicted": 0.017307026652821047,
+      "clearly_contradicted": 0.007730471904926733,
+      "difference_to_rule": -0.012576439367716626,
+      "percentile_95": [
+       -0.050706058771307606,
+       0.009638496932571156
+      ],
+      "two_sided_p": 0.5729747361434683,
+      "datasets_rival_worse": 8,
+      "datasets_rival_better": 11,
+      "matched_within_dataset": 0.00801367779560926
+     },
+     "skill_difference_nonnegative": {
+      "cut": 0.35936766216486593,
+      "contradicted": 0.01303796007845852,
+      "clearly_contradicted": 0.007384331371870312,
+      "difference_to_rule": -0.01684550594207915,
+      "percentile_95": [
+       -0.033669861316234666,
+       -0.006095200391164152
+      ],
+      "two_sided_p": 0.0015191855658097234,
+      "datasets_rival_worse": 1,
+      "datasets_rival_better": 13,
+      "matched_within_dataset": 0.026120373991609713
+     },
+     "skill_difference_nonnegative_between_class_means": {
+      "cut": 0.24124359180157584,
+      "contradicted": 0.014999423099111573,
+      "clearly_contradicted": 0.008076612437983155,
+      "difference_to_rule": -0.014884042921426099,
+      "percentile_95": [
+       -0.029711230672750673,
+       -0.005449663293568517
+      ],
+      "two_sided_p": 0.0034780645955223275,
+      "datasets_rival_worse": 1,
+      "datasets_rival_better": 13,
+      "matched_within_dataset": 0.02284527518172378
+     },
+     "brier_ratio": {
+      "cut": 4.493140624555114,
+      "contradicted": 0.01396100149994231,
+      "clearly_contradicted": 0.006922810661128418,
+      "difference_to_rule": -0.015922464520595363,
+      "percentile_95": [
+       -0.055169361079667405,
+       0.007348470701318086
+      ],
+      "two_sided_p": 0.3257891629860271,
+      "datasets_rival_worse": 5,
+      "datasets_rival_better": 11,
+      "matched_within_dataset": 0.006167594952641682
+     },
+     "calibrated_margin": {
+      "cut": 1.2513500000088662e-06,
+      "contradicted": 0.029883466020537673,
+      "clearly_contradicted": 0.012114918656974732,
+      "difference_to_rule": 0.0,
+      "percentile_95": [
+       0.0,
+       0.0
+      ],
+      "two_sided_p": null,
+      "datasets_rival_worse": 0,
+      "datasets_rival_better": 0,
+      "matched_within_dataset": 0.029883466020537673
+     }
+    },
+    "0.02": {
+     "skill_difference": {
+      "cut": 2.212711201801295,
+      "contradicted": 0.01978565539983512,
+      "clearly_contradicted": 0.00989282769991756,
+      "difference_to_rule": 0.0179719703215169,
+      "percentile_95": [
+       0.0041223320194900305,
+       0.035142232163054635
+      ],
+      "two_sided_p": 0.0390625,
+      "datasets_rival_worse": 7,
+      "datasets_rival_better": 2,
+      "matched_within_dataset": 0.0038821854155737094
+     },
+     "skill_difference_nonnegative": {
+      "cut": 0.42585692679806963,
+      "contradicted": 0.0034624896949711458,
+      "clearly_contradicted": 0.0008244023083264633,
+      "difference_to_rule": 0.0016488046166529267,
+      "percentile_95": [
+       -0.0014124469666577696,
+       0.00879249541642131
+      ],
+      "two_sided_p": null,
+      "datasets_rival_worse": 1,
+      "datasets_rival_better": 2,
+      "matched_within_dataset": 0.0014989132878662967
+     },
+     "skill_difference_nonnegative_between_class_means": {
+      "cut": 0.3303927090595383,
+      "contradicted": 0.012695795548227536,
+      "clearly_contradicted": 0.006100577081615829,
+      "difference_to_rule": 0.010882110469909315,
+      "percentile_95": [
+       -0.000983085483294718,
+       0.03893963691438531
+      ],
+      "two_sided_p": null,
+      "datasets_rival_worse": 2,
+      "datasets_rival_better": 2,
+      "matched_within_dataset": 0.0013661523966552818
+     },
+     "brier_ratio": {
+      "cut": 6.427213417946672,
+      "contradicted": 0.016218241774713333,
+      "clearly_contradicted": 0.007749381698268755,
+      "difference_to_rule": 0.014404556696395112,
+      "percentile_95": [
+       0.001079636086496568,
+       0.03284573200844655
+      ],
+      "two_sided_p": 0.09765625,
+      "datasets_rival_worse": 7,
+      "datasets_rival_better": 2,
+      "matched_within_dataset": 0.002353293861950086
+     },
+     "calibrated_margin": {
+      "cut": 0.008185392225000032,
+      "contradicted": 0.002802967848309975,
+      "clearly_contradicted": 0.0006595218466611707,
+      "difference_to_rule": 0.000989282769991756,
+      "percentile_95": [
+       -0.0005546921575153266,
+       0.004629004701975303
+      ],
+      "two_sided_p": null,
+      "datasets_rival_worse": 2,
+      "datasets_rival_better": 1,
+      "matched_within_dataset": 0.004286892003297609
+     }
+    },
+    "0.05": {
+     "skill_difference": {
+      "cut": 5.278254889102976,
+      "contradicted": 0.023446658851113716,
+      "clearly_contradicted": 0.011019929660023447,
+      "difference_to_rule": 0.022977725674091443,
+      "percentile_95": [
+       0.0046466128637808754,
+       0.0454559748515095
+      ],
+      "two_sided_p": 0.046875,
+      "datasets_rival_worse": 6,
+      "datasets_rival_better": 1,
+      "matched_within_dataset": 0.0035169988276670576
+     },
+     "skill_difference_nonnegative": {
+      "cut": 0.48806866631623746,
+      "contradicted": 0.002579132473622509,
+      "clearly_contradicted": 0.0004689331770222743,
+      "difference_to_rule": 0.0021101992966002345,
+      "percentile_95": [
+       -0.000896462335996365,
+       0.010213674771356155
+      ],
+      "two_sided_p": null,
+      "datasets_rival_worse": 1,
+      "datasets_rival_better": 1,
+      "matched_within_dataset": 0.0007033997655334115
+     },
+     "skill_difference_nonnegative_between_class_means": {
+      "cut": 0.39711712815126043,
+      "contradicted": 0.01570926143024619,
+      "clearly_contradicted": 0.008440797186400938,
+      "difference_to_rule": 0.015240328253223915,
+      "percentile_95": [
+       -0.0003778879945919933,
+       0.05672809539271904
+      ],
+      "two_sided_p": null,
+      "datasets_rival_worse": 1,
+      "datasets_rival_better": 1,
+      "matched_within_dataset": 0.0004689331770222743
+     },
+     "brier_ratio": {
+      "cut": 8.424174483194491,
+      "contradicted": 0.01922626025791325,
+      "clearly_contradicted": 0.00914419695193435,
+      "difference_to_rule": 0.01875732708089097,
+      "percentile_95": [
+       0.0022719182632497752,
+       0.04639498432601881
+      ],
+      "two_sided_p": 0.09375,
+      "datasets_rival_worse": 5,
+      "datasets_rival_better": 1,
+      "matched_within_dataset": 0.0021101992966002345
+     },
+     "calibrated_margin": {
+      "cut": 0.020481204424999983,
+      "contradicted": 0.0004689331770222743,
+      "clearly_contradicted": 0.0,
+      "difference_to_rule": 0.0,
+      "percentile_95": [
+       -1.707153643411536e-05,
+       6.991631269997952e-05
+      ],
+      "two_sided_p": null,
+      "datasets_rival_worse": 0,
+      "datasets_rival_better": 0,
+      "matched_within_dataset": 0.001406799531066823
+     }
+    },
+    "0.10": {
+     "skill_difference": {
+      "cut": 10.637716577572965,
+      "contradicted": 0.012684989429175475,
+      "clearly_contradicted": 0.007610993657505285,
+      "difference_to_rule": 0.012684989429175475,
+      "percentile_95": [
+       0.0,
+       0.029545454545454545
+      ],
+      "two_sided_p": null,
+      "datasets_rival_worse": 3,
+      "datasets_rival_better": 0,
+      "matched_within_dataset": 0.0002306361714395541
+     },
+     "skill_difference_nonnegative": {
+      "cut": 0.5830190401160464,
+      "contradicted": 0.0012684989429175475,
+      "clearly_contradicted": 0.00042283298097251583,
+      "difference_to_rule": 0.0012684989429175475,
+      "percentile_95": [
+       0.0,
+       0.00639267212566844
+      ],
+      "two_sided_p": null,
+      "datasets_rival_worse": 1,
+      "datasets_rival_better": 0,
+      "matched_within_dataset": 0.0
+     },
+     "skill_difference_nonnegative_between_class_means": {
+      "cut": 0.5352997186872741,
+      "contradicted": 0.004228329809725159,
+      "clearly_contradicted": 0.0008456659619450317,
+      "difference_to_rule": 0.004228329809725159,
+      "percentile_95": [
+       0.0,
+       0.019297497381719566
+      ],
+      "two_sided_p": null,
+      "datasets_rival_worse": 1,
+      "datasets_rival_better": 0,
+      "matched_within_dataset": 0.0
+     },
+     "brier_ratio": {
+      "cut": 15.408293076646032,
+      "contradicted": 0.011416490486257928,
+      "clearly_contradicted": 0.006342494714587738,
+      "difference_to_rule": 0.011416490486257928,
+      "percentile_95": [
+       0.0,
+       0.029545454545454545
+      ],
+      "two_sided_p": null,
+      "datasets_rival_worse": 2,
+      "datasets_rival_better": 0,
+      "matched_within_dataset": 0.0002306361714395541
+     },
+     "calibrated_margin": {
+      "cut": 0.04398718245895768,
+      "contradicted": 0.0,
+      "clearly_contradicted": 0.0,
+      "difference_to_rule": 0.0,
+      "percentile_95": [
+       0.0,
+       0.0
+      ],
+      "two_sided_p": null,
+      "datasets_rival_worse": 0,
+      "datasets_rival_better": 0,
+      "matched_within_dataset": 0.00042283298097251583
+     }
+    }
+   },
+   "fixed_cuts": {
+    "0.05": {
+     "coverage": {
+      "count": 23396,
+      "of": 129558,
+      "share": 0.18058321369579647,
+      "mean_of_datasets": 0.18144371745440185,
+      "percentile_95": [
+       0.11763735372640016,
+       0.25022260845180855
+      ]
+     },
+     "contradicted": {
+      "count": 561,
+      "of": 23396,
+      "share": 0.02397845785604377,
+      "mean_of_datasets": 0.02096254513731366,
+      "percentile_95": [
+       0.005008409915862959,
+       0.0605132421394835
+      ]
+     },
+     "clearly_contradicted": {
+      "count": 239,
+      "of": 23396,
+      "share": 0.010215421439562318,
+      "mean_of_datasets": 0.008949501463225878,
+      "percentile_95": [
+       0.0011142745145938042,
+       0.028204733983625593
+      ]
+     },
+     "settled_share_of_clearly_ordered": 0.26862603678326724
+    },
+    "0.10": {
+     "coverage": {
+      "count": 17501,
+      "of": 129558,
+      "share": 0.13508235693666157,
+      "mean_of_datasets": 0.13571563775149711,
+      "percentile_95": [
+       0.08349344092508751,
+       0.19261313167704952
+      ]
+     },
+     "contradicted": {
+      "count": 336,
+      "of": 17501,
+      "share": 0.01919890291983315,
+      "mean_of_datasets": 0.011681656872347979,
+      "percentile_95": [
+       0.0007142226415620787,
+       0.05716499095287665
+      ]
+     },
+     "clearly_contradicted": {
+      "count": 165,
+      "of": 17501,
+      "share": 0.009428032683846637,
+      "mean_of_datasets": 0.005070522816905416,
+      "percentile_95": [
+       0.00016254436571283142,
+       0.028890734408819244
+      ]
+     },
+     "settled_share_of_clearly_ordered": 0.20436350522899388
+    },
+    "0.20": {
+     "coverage": {
+      "count": 10421,
+      "of": 129558,
+      "share": 0.08043501752111024,
+      "mean_of_datasets": 0.08080247949223027,
+      "percentile_95": [
+       0.045430793513600035,
+       0.12205176695045251
+      ]
+     },
+     "contradicted": {
+      "count": 172,
+      "of": 10421,
+      "share": 0.016505133864312446,
+      "mean_of_datasets": 0.009632827274182064,
+      "percentile_95": [
+       0.00033391677230399595,
+       0.051579187010494444
+      ]
+     },
+     "clearly_contradicted": {
+      "count": 91,
+      "of": 10421,
+      "share": 0.008732367335188562,
+      "mean_of_datasets": 0.005146696197542467,
+      "percentile_95": [
+       9.760359788341677e-05,
+       0.0279108232985319
+      ]
+     },
+     "settled_share_of_clearly_ordered": 0.12310373843009977
+    }
+   },
+   "trend": {
+    "datasets": 10,
+    "mean_difference": 0.0370197791001753,
+    "median_difference": 0.0,
+    "positive": 4,
+    "negative": 0,
+    "one_sided_p": null,
+    "low": {
+     "count": 248,
+     "of": 2602,
+     "share": 0.09531129900076864,
+     "mean_of_datasets": 0.07256239780891476,
+     "percentile_95": [
+      0.0243896832071769,
+      0.17226293639697582
+     ]
+    },
+    "high": {
+     "count": 2,
+     "of": 4265,
+     "share": 0.0004689331770222743,
+     "mean_of_datasets": 8.853474988933157e-05,
+     "percentile_95": [
+      0.0,
+      0.0010131840638898687
+     ]
+    }
+   },
+   "class_means": {
+    "profile_clearly_contradicted": {
+     "pairs": 9475,
+     "datasets": 27,
+     "share_between": 0.04070507182644386,
+     "share_outside": 0.06153821669388952,
+     "mean_difference_of_datasets": 0.026470260597245117,
+     "positive": 23,
+     "negative": 4,
+     "one_sided_p": 3.1657516956329346e-05
+    },
+    "profile_contradicted": {
+     "pairs": 9475,
+     "datasets": 27,
+     "share_between": 0.14659718557607737,
+     "share_outside": 0.18879599614691964,
+     "mean_difference_of_datasets": 0.04080586444286919,
+     "positive": 22,
+     "negative": 5,
+     "one_sided_p": 0.0027326196432113647
+    },
+    "implied_clearly_contradicted": {
+     "pairs": 9579,
+     "datasets": 28,
+     "share_between": 0.04318615291055004,
+     "share_outside": 0.06176349720039039,
+     "mean_difference_of_datasets": 0.01972865431286706,
+     "positive": 22,
+     "negative": 6,
+     "one_sided_p": 0.00021248310804367065
+    },
+    "implied_contradicted": {
+     "pairs": 9579,
+     "datasets": 28,
+     "share_between": 0.14936078756936882,
+     "share_outside": 0.18912953600551471,
+     "mean_difference_of_datasets": 0.022577712568299126,
+     "positive": 22,
+     "negative": 6,
+     "one_sided_p": 0.010204706341028214
+    },
+    "around_half_clearly_contradicted": {
+     "pairs": 9475,
+     "datasets": 27,
+     "share_between": 0.03910172969803576,
+     "share_outside": 0.06065908614985133,
+     "mean_difference_of_datasets": 0.02250322882082014,
+     "positive": 24,
+     "negative": 3,
+     "one_sided_p": 9.217113256454468e-05
+    },
+    "around_half_contradicted": {
+     "pairs": 9475,
+     "datasets": 27,
+     "share_between": 0.14378196590861497,
+     "share_outside": 0.18951522385559325,
+     "mean_difference_of_datasets": 0.0436389895760132,
+     "positive": 24,
+     "negative": 3,
+     "one_sided_p": 0.00021361559629440308
+    },
+    "around_prevalence_clearly_contradicted": {
+     "pairs": 9475,
+     "datasets": 27,
+     "share_between": 0.04215755748209574,
+     "share_outside": 0.060782594128240566,
+     "mean_difference_of_datasets": 0.024014951966905722,
+     "positive": 22,
+     "negative": 5,
+     "one_sided_p": 0.00023937225341796875
+    },
+    "around_prevalence_contradicted": {
+     "pairs": 9475,
+     "datasets": 27,
+     "share_between": 0.1458792561879633,
+     "share_outside": 0.18677384093479082,
+     "mean_difference_of_datasets": 0.03545377795839015,
+     "positive": 21,
+     "negative": 6,
+     "one_sided_p": 0.001775197684764862
+    },
+    "around_half_minus_profile": {
+     "share_reference": 0.03910172969803576,
+     "share_profile": 0.04070507182644386,
+     "mean_difference_of_datasets": 0.002550957773869152,
+     "positive": 8,
+     "negative": 7,
+     "two_sided_p": 0.76153564453125
+    },
+    "around_prevalence_minus_profile": {
+     "share_reference": 0.04215755748209574,
+     "share_profile": 0.04070507182644386,
+     "mean_difference_of_datasets": 0.001734674626049527,
+     "positive": 10,
+     "negative": 4,
+     "two_sided_p": 0.0784912109375
+    }
+   }
+  },
+  "both_recalibrated": {
+   "named": {
+    "0.00": {
+     "coverage": {
+      "count": 4024,
+      "of": 93577,
+      "share": 0.043002019727069685,
+      "mean_of_datasets": 0.0434471848604012,
+      "percentile_95": [
+       0.01950511480112571,
+       0.07736620282649119
+      ]
+     },
+     "pairs_named_somewhere": 0.1501116727400964,
+     "contradicted": {
+      "count": 92,
+      "of": 4024,
+      "share": 0.02286282306163022,
+      "mean_of_datasets": 0.04747466161862447,
+      "percentile_95": [
+       0.002799760841472021,
+       0.0717583362902295
+      ]
+     },
+     "clearly_contradicted": {
+      "count": 59,
+      "of": 4024,
+      "share": 0.014662027833001988,
+      "mean_of_datasets": 0.021333816567562697,
+      "percentile_95": [
+       0.0007829308036781463,
+       0.05126191621062592
+      ]
+     },
+     "datasets_naming": 25,
+     "datasets_over_limit": 7,
+     "datasets_with_100_named": 9,
+     "of_these_over_limit": 1,
+     "datasets_over_limit_upper_95": 0.46220892170364464,
+     "largest_share_of_one_dataset": 0.3414512922465209,
+     "settled_share_of_clearly_ordered": 0.07601209638084089
+    },
+    "0.02": {
+     "coverage": {
+      "count": 2670,
+      "of": 93577,
+      "share": 0.028532652254293255,
+      "mean_of_datasets": 0.028567231345633416,
+      "percentile_95": [
+       0.008752577106003523,
+       0.05762127841194007
+      ]
+     },
+     "pairs_named_somewhere": 0.08628188550605384,
+     "contradicted": {
+      "count": 1,
+      "of": 2670,
+      "share": 0.0003745318352059925,
+      "mean_of_datasets": 0.0021786492374727667,
+      "percentile_95": [
+       0.0,
+       0.0021506244897250147
+      ]
+     },
+     "clearly_contradicted": {
+      "count": 0,
+      "of": 2670,
+      "share": 0.0,
+      "mean_of_datasets": 0.0,
+      "percentile_95": [
+       0.0,
+       0.0
+      ]
+     },
+     "datasets_naming": 17,
+     "datasets_over_limit": 1,
+     "datasets_with_100_named": 7,
+     "of_these_over_limit": 0,
+     "datasets_over_limit_upper_95": 0.2501244518664762,
+     "largest_share_of_one_dataset": 0.4250936329588015,
+     "settled_share_of_clearly_ordered": 0.05205345819920008
+    },
+    "0.05": {
+     "coverage": {
+      "count": 1707,
+      "of": 93577,
+      "share": 0.018241661946845913,
+      "mean_of_datasets": 0.01828566994216574,
+      "percentile_95": [
+       0.0038006976909427687,
+       0.04027048611187721
+      ]
+     },
+     "pairs_named_somewhere": 0.06194898319031386,
+     "contradicted": {
+      "count": 0,
+      "of": 1707,
+      "share": 0.0,
+      "mean_of_datasets": 0.0,
+      "percentile_95": [
+       0.0,
+       0.0
+      ]
+     },
+     "clearly_contradicted": {
+      "count": 0,
+      "of": 1707,
+      "share": 0.0,
+      "mean_of_datasets": 0.0,
+      "percentile_95": [
+       0.0,
+       0.0
+      ]
+     },
+     "datasets_naming": 12,
+     "datasets_over_limit": 0,
+     "datasets_with_100_named": 4,
+     "of_these_over_limit": 0,
+     "datasets_over_limit_upper_95": 0.22092219194555585,
+     "largest_share_of_one_dataset": 0.5043936731107206,
+     "settled_share_of_clearly_ordered": 0.03330406789581504
+    },
+    "0.10": {
+     "coverage": {
+      "count": 777,
+      "of": 93577,
+      "share": 0.0083033223975977,
+      "mean_of_datasets": 0.00824519140926631,
+      "percentile_95": [
+       0.0003048113687916383,
+       0.021670635253718516
+      ]
+     },
+     "pairs_named_somewhere": 0.030092864699659105,
+     "contradicted": {
+      "count": 0,
+      "of": 777,
+      "share": 0.0,
+      "mean_of_datasets": 0.0,
+      "percentile_95": [
+       0.0,
+       0.0
+      ]
+     },
+     "clearly_contradicted": {
+      "count": 0,
+      "of": 777,
+      "share": 0.0,
+      "mean_of_datasets": 0.0,
+      "percentile_95": [
+       0.0,
+       0.0
+      ]
+     },
+     "datasets_naming": 6,
+     "datasets_over_limit": 0,
+     "datasets_with_100_named": 2,
+     "of_these_over_limit": 0,
+     "datasets_over_limit_upper_95": 0.39303776899708265,
+     "largest_share_of_one_dataset": 0.6962676962676962,
+     "settled_share_of_clearly_ordered": 0.015159496634474686
+    }
+   },
+   "bins": [
+    {
+     "above": 0.0,
+     "up_to": 0.02,
+     "contradicted": {
+      "count": 91,
+      "of": 1354,
+      "share": 0.0672082717872969,
+      "mean_of_datasets": 0.04874420894372735,
+      "percentile_95": [
+       0.010821975054648322,
+       0.1328960800553701
+      ]
+     },
+     "clearly_contradicted": {
+      "count": 59,
+      "of": 1354,
+      "share": 0.04357459379615953,
+      "mean_of_datasets": 0.022570442081965996,
+      "percentile_95": [
+       0.0028306399586157036,
+       0.09742670625942684
+      ]
+     }
+    },
+    {
+     "above": 0.02,
+     "up_to": 0.05,
+     "contradicted": {
+      "count": 1,
+      "of": 963,
+      "share": 0.0010384215991692627,
+      "mean_of_datasets": 0.0021786492374727667,
+      "percentile_95": [
+       0.0,
+       0.004474356405890011
+      ]
+     },
+     "clearly_contradicted": {
+      "count": 0,
+      "of": 963,
+      "share": 0.0,
+      "mean_of_datasets": 0.0,
+      "percentile_95": [
+       0.0,
+       0.0
+      ]
+     }
+    },
+    {
+     "above": 0.05,
+     "up_to": 0.1,
+     "contradicted": {
+      "count": 0,
+      "of": 930,
+      "share": 0.0,
+      "mean_of_datasets": 0.0,
+      "percentile_95": [
+       0.0,
+       0.0
+      ]
+     },
+     "clearly_contradicted": {
+      "count": 0,
+      "of": 930,
+      "share": 0.0,
+      "mean_of_datasets": 0.0,
+      "percentile_95": [
+       0.0,
+       0.0
+      ]
+     }
+    },
+    {
+     "above": 0.1,
+     "up_to": null,
+     "contradicted": {
+      "count": 0,
+      "of": 777,
+      "share": 0.0,
+      "mean_of_datasets": 0.0,
+      "percentile_95": [
+       0.0,
+       0.0
+      ]
+     },
+     "clearly_contradicted": {
+      "count": 0,
+      "of": 777,
+      "share": 0.0,
+      "mean_of_datasets": 0.0,
+      "percentile_95": [
+       0.0,
+       0.0
+      ]
+     }
+    }
+   ],
+   "rivals": {
+    "0.00": {
+     "skill_difference": {
+      "cut": 0.35321077970173154,
+      "contradicted": 0.02485089463220676,
+      "clearly_contradicted": 0.017147117296222664,
+      "difference_to_rule": 0.0019880715705765406,
+      "percentile_95": [
+       -0.01975325794013393,
+       0.027639817481704437
+      ],
+      "two_sided_p": 0.845703125,
+      "datasets_rival_worse": 4,
+      "datasets_rival_better": 6,
+      "matched_within_dataset": 0.03996475691306705
+     },
+     "skill_difference_nonnegative": {
+      "cut": 0.3444088863303436,
+      "contradicted": 0.0027335984095427437,
+      "clearly_contradicted": 0.0,
+      "difference_to_rule": -0.020129224652087475,
+      "percentile_95": [
+       -0.06742114417289967,
+       -0.0006472188050946514
+      ],
+      "two_sided_p": 0.232421875,
+      "datasets_rival_worse": 3,
+      "datasets_rival_better": 7,
+      "matched_within_dataset": 0.028002063377311884
+     },
+     "skill_difference_nonnegative_between_class_means": {
+      "cut": 0.29574923702370237,
+      "contradicted": 0.009691848906560637,
+      "clearly_contradicted": 0.007703777335984096,
+      "difference_to_rule": -0.013170974155069582,
+      "percentile_95": [
+       -0.034481052530499205,
+       -0.002781201713723839
+      ],
+      "two_sided_p": 0.015625,
+      "datasets_rival_worse": 0,
+      "datasets_rival_better": 7,
+      "matched_within_dataset": 0.019874798826091073
+     },
+     "brier_ratio": {
+      "cut": 2.1592585131006183,
+      "contradicted": 0.0014910536779324055,
+      "clearly_contradicted": 0.0,
+      "difference_to_rule": -0.021371769383697812,
+      "percentile_95": [
+       -0.06534662288865677,
+       -0.002016485906471655
+      ],
+      "two_sided_p": 0.0546875,
+      "datasets_rival_worse": 2,
+      "datasets_rival_better": 7,
+      "matched_within_dataset": 0.022185071389842763
+     },
+     "calibrated_margin": {
+      "cut": 1.2513500000088662e-06,
+      "contradicted": 0.02286282306163022,
+      "clearly_contradicted": 0.014662027833001988,
+      "difference_to_rule": 0.0,
+      "percentile_95": [
+       0.0,
+       0.0
+      ],
+      "two_sided_p": null,
+      "datasets_rival_worse": 0,
+      "datasets_rival_better": 0,
+      "matched_within_dataset": 0.02286282306163022
+     }
+    },
+    "0.02": {
+     "skill_difference": {
+      "cut": 0.3872098306286813,
+      "contradicted": 0.027340823970037453,
+      "clearly_contradicted": 0.01947565543071161,
+      "difference_to_rule": 0.02696629213483146,
+      "percentile_95": [
+       0.0,
+       0.11171671610317079
+      ],
+      "two_sided_p": null,
+      "datasets_rival_worse": 3,
+      "datasets_rival_better": 0,
+      "matched_within_dataset": 0.008205652025876746
+     },
+     "skill_difference_nonnegative": {
+      "cut": 0.3831185827074509,
+      "contradicted": 0.0018726591760299626,
+      "clearly_contradicted": 0.0,
+      "difference_to_rule": 0.00149812734082397,
+      "percentile_95": [
+       0.0002897647887699696,
+       0.004186032992007879
+      ],
+      "two_sided_p": null,
+      "datasets_rival_worse": 4,
+      "datasets_rival_better": 0,
+      "matched_within_dataset": 0.003438883214164113
+     },
+     "skill_difference_nonnegative_between_class_means": {
+      "cut": 0.35189542215088276,
+      "contradicted": 0.0003745318352059925,
+      "clearly_contradicted": 0.0,
+      "difference_to_rule": 0.0,
+      "percentile_95": [
+       -0.0003803626302911597,
+       0.00010408256521432425
+      ],
+      "two_sided_p": null,
+      "datasets_rival_worse": 0,
+      "datasets_rival_better": 0,
+      "matched_within_dataset": 0.0003745318352059925
+     },
+     "brier_ratio": {
+      "cut": 2.8203003356506002,
+      "contradicted": 0.0003745318352059925,
+      "clearly_contradicted": 0.0,
+      "difference_to_rule": 0.0,
+      "percentile_95": [
+       -0.00016178447500716456,
+       0.08994574608917096
+      ],
+      "two_sided_p": null,
+      "datasets_rival_worse": 0,
+      "datasets_rival_better": 0,
+      "matched_within_dataset": 0.0030643513789581204
+     },
+     "calibrated_margin": {
+      "cut": 0.006859146629125984,
+      "contradicted": 0.0,
+      "clearly_contradicted": 0.0,
+      "difference_to_rule": -0.0003745318352059925,
+      "percentile_95": [
+       -0.002150624489725016,
+       0.0
+      ],
+      "two_sided_p": null,
+      "datasets_rival_worse": 0,
+      "datasets_rival_better": 1,
+      "matched_within_dataset": 0.0
+     }
+    },
+    "0.05": {
+     "skill_difference": {
+      "cut": 0.42731948613105797,
+      "contradicted": 0.03397773872290568,
+      "clearly_contradicted": 0.02753368482718219,
+      "difference_to_rule": 0.03397773872290568,
+      "percentile_95": [
+       0.0,
+       0.22933329458265397
+      ],
+      "two_sided_p": null,
+      "datasets_rival_worse": 1,
+      "datasets_rival_better": 0,
+      "matched_within_dataset": 0.0
+     },
+     "skill_difference_nonnegative": {
+      "cut": 0.41734065492622563,
+      "contradicted": 0.0005858230814294083,
+      "clearly_contradicted": 0.0,
+      "difference_to_rule": 0.0005858230814294083,
+      "percentile_95": [
+       0.0,
+       0.005684072871572839
+      ],
+      "two_sided_p": null,
+      "datasets_rival_worse": 1,
+      "datasets_rival_better": 0,
+      "matched_within_dataset": 0.0
+     },
+     "skill_difference_nonnegative_between_class_means": {
+      "cut": 0.3921733364027624,
+      "contradicted": 0.0005858230814294083,
+      "clearly_contradicted": 0.0,
+      "difference_to_rule": 0.0005858230814294083,
+      "percentile_95": [
+       0.0,
+       0.003861003861003861
+      ],
+      "two_sided_p": null,
+      "datasets_rival_worse": 1,
+      "datasets_rival_better": 0,
+      "matched_within_dataset": 0.0
+     },
+     "brier_ratio": {
+      "cut": 4.2490425174945905,
+      "contradicted": 0.0,
+      "clearly_contradicted": 0.0,
+      "difference_to_rule": 0.0,
+      "percentile_95": [
+       0.0,
+       0.0
+      ],
+      "two_sided_p": null,
+      "datasets_rival_worse": 0,
+      "datasets_rival_better": 0,
+      "matched_within_dataset": 0.0011716461628588166
+     },
+     "calibrated_margin": {
+      "cut": 0.018200932185711158,
+      "contradicted": 0.0,
+      "clearly_contradicted": 0.0,
+      "difference_to_rule": 0.0,
+      "percentile_95": [
+       0.0,
+       0.0
+      ],
+      "two_sided_p": null,
+      "datasets_rival_worse": 0,
+      "datasets_rival_better": 0,
+      "matched_within_dataset": 0.0
+     }
+    },
+    "0.10": {
+     "skill_difference": {
+      "cut": 0.4933696150488581,
+      "contradicted": 0.03088803088803089,
+      "clearly_contradicted": 0.023166023166023165,
+      "difference_to_rule": 0.03088803088803089,
+      "percentile_95": [
+       0.0,
+       0.36363636363636365
+      ],
+      "two_sided_p": null,
+      "datasets_rival_worse": 1,
+      "datasets_rival_better": 0,
+      "matched_within_dataset": 0.0
+     },
+     "skill_difference_nonnegative": {
+      "cut": 0.48701369877951173,
+      "contradicted": 0.0,
+      "clearly_contradicted": 0.0,
+      "difference_to_rule": 0.0,
+      "percentile_95": [
+       0.0,
+       0.0
+      ],
+      "two_sided_p": null,
+      "datasets_rival_worse": 0,
+      "datasets_rival_better": 0,
+      "matched_within_dataset": 0.0
+     },
+     "skill_difference_nonnegative_between_class_means": {
+      "cut": 0.47378312094837927,
+      "contradicted": 0.001287001287001287,
+      "clearly_contradicted": 0.0,
+      "difference_to_rule": 0.001287001287001287,
+      "percentile_95": [
+       0.0,
+       0.1111111111111111
+      ],
+      "two_sided_p": null,
+      "datasets_rival_worse": 1,
+      "datasets_rival_better": 0,
+      "matched_within_dataset": 0.0
+     },
+     "brier_ratio": {
+      "cut": 8.763681641732871,
+      "contradicted": 0.0,
+      "clearly_contradicted": 0.0,
+      "difference_to_rule": 0.0,
+      "percentile_95": [
+       0.0,
+       0.0
+      ],
+      "two_sided_p": null,
+      "datasets_rival_worse": 0,
+      "datasets_rival_better": 0,
+      "matched_within_dataset": 0.0
+     },
+     "calibrated_margin": {
+      "cut": 0.035984739288885036,
+      "contradicted": 0.0,
+      "clearly_contradicted": 0.0,
+      "difference_to_rule": 0.0,
+      "percentile_95": [
+       0.0,
+       0.0
+      ],
+      "two_sided_p": null,
+      "datasets_rival_worse": 0,
+      "datasets_rival_better": 0,
+      "matched_within_dataset": 0.0
+     }
+    }
+   },
+   "fixed_cuts": {
+    "0.05": {
+     "coverage": {
+      "count": 16763,
+      "of": 93577,
+      "share": 0.17913589877854602,
+      "mean_of_datasets": 0.18106062821956834,
+      "percentile_95": [
+       0.11505032847629947,
+       0.24981357014497665
+      ]
+     },
+     "contradicted": {
+      "count": 362,
+      "of": 16763,
+      "share": 0.02159517986040685,
+      "mean_of_datasets": 0.025767901520477338,
+      "percentile_95": [
+       0.0026009269060567365,
+       0.06003038083556906
+      ]
+     },
+     "clearly_contradicted": {
+      "count": 161,
+      "of": 16763,
+      "share": 0.009604486070512439,
+      "mean_of_datasets": 0.0061787102866887,
+      "percentile_95": [
+       0.0002531389478968696,
+       0.029214263264859656
+      ]
+     },
+     "settled_share_of_clearly_ordered": 0.316027704614184
+    },
+    "0.10": {
+     "coverage": {
+      "count": 12531,
+      "of": 93577,
+      "share": 0.1339111106361606,
+      "mean_of_datasets": 0.1355302766249181,
+      "percentile_95": [
+       0.08012248706114437,
+       0.1941340362720336
+      ]
+     },
+     "contradicted": {
+      "count": 178,
+      "of": 12531,
+      "share": 0.014204772165030724,
+      "mean_of_datasets": 0.007568100824615944,
+      "percentile_95": [
+       0.0,
+       0.04542814820372925
+      ]
+     },
+     "clearly_contradicted": {
+      "count": 102,
+      "of": 12531,
+      "share": 0.008139813263107493,
+      "mean_of_datasets": 0.004367934224049332,
+      "percentile_95": [
+       0.0,
+       0.02635260562931773
+      ]
+     },
+     "settled_share_of_clearly_ordered": 0.24060091698370892
+    },
+    "0.20": {
+     "coverage": {
+      "count": 6918,
+      "of": 93577,
+      "share": 0.07392842258247219,
+      "mean_of_datasets": 0.07456468305481281,
+      "percentile_95": [
+       0.03763275544059797,
+       0.11880388488224757
+      ]
+     },
+     "contradicted": {
+      "count": 48,
+      "of": 6918,
+      "share": 0.006938421509106678,
+      "mean_of_datasets": 0.005545927209705373,
+      "percentile_95": [
+       0.0,
+       0.02459016393442623
+      ]
+     },
+     "clearly_contradicted": {
+      "count": 32,
+      "of": 6918,
+      "share": 0.004625614339404453,
+      "mean_of_datasets": 0.003697284806470248,
+      "percentile_95": [
+       0.0,
+       0.01639344262295082
+      ]
+     },
+     "settled_share_of_clearly_ordered": 0.13395766266705686
+    }
+   },
+   "trend": {
+    "datasets": 4,
+    "mean_difference": 0.0,
+    "median_difference": 0.0,
+    "positive": 0,
+    "negative": 0,
+    "one_sided_p": null,
+    "low": {
+     "count": 91,
+     "of": 1354,
+     "share": 0.0672082717872969,
+     "mean_of_datasets": 0.04874420894372735,
+     "percentile_95": [
+      0.010821975054648322,
+      0.1328960800553701
+     ]
+    },
+    "high": {
+     "count": 0,
+     "of": 1707,
+     "share": 0.0,
+     "mean_of_datasets": 0.0,
+     "percentile_95": [
+      0.0,
+      0.0
+     ]
+    }
+   },
+   "class_means": {
+    "profile_clearly_contradicted": {
+     "pairs": 6763,
+     "datasets": 26,
+     "share_between": 0.044349037362492925,
+     "share_outside": 0.053583457139571286,
+     "mean_difference_of_datasets": 0.023814625326423148,
+     "positive": 18,
+     "negative": 8,
+     "one_sided_p": 0.012675374746322632
+    },
+    "profile_contradicted": {
+     "pairs": 6763,
+     "datasets": 26,
+     "share_between": 0.15047644865033596,
+     "share_outside": 0.21443081989067497,
+     "mean_difference_of_datasets": 0.06672761374015133,
+     "positive": 25,
+     "negative": 1,
+     "one_sided_p": 1.5929341316223145e-05
+    },
+    "implied_clearly_contradicted": {
+     "pairs": 6980,
+     "datasets": 28,
+     "share_between": 0.04603475917587665,
+     "share_outside": 0.05552764133351526,
+     "mean_difference_of_datasets": 0.00834505254087769,
+     "positive": 16,
+     "negative": 11,
+     "one_sided_p": 0.08117644488811493
+    },
+    "implied_contradicted": {
+     "pairs": 6980,
+     "datasets": 28,
+     "share_between": 0.15261273707190612,
+     "share_outside": 0.21767999272297267,
+     "mean_difference_of_datasets": 0.05358668242231879,
+     "positive": 23,
+     "negative": 5,
+     "one_sided_p": 0.0004375725984573364
+    },
+    "around_half_clearly_contradicted": {
+     "pairs": 6763,
+     "datasets": 26,
+     "share_between": 0.038295381733944506,
+     "share_outside": 0.053863458735556924,
+     "mean_difference_of_datasets": 0.01908124134452815,
+     "positive": 19,
+     "negative": 7,
+     "one_sided_p": 0.0075660645961761475
+    },
+    "around_half_contradicted": {
+     "pairs": 6763,
+     "datasets": 26,
+     "share_between": 0.1482565617306117,
+     "share_outside": 0.21418467431331545,
+     "mean_difference_of_datasets": 0.06869243191932481,
+     "positive": 25,
+     "negative": 1,
+     "one_sided_p": 1.043081283569336e-07
+    },
+    "around_prevalence_clearly_contradicted": {
+     "pairs": 6763,
+     "datasets": 26,
+     "share_between": 0.04616300411435706,
+     "share_outside": 0.05430792899741591,
+     "mean_difference_of_datasets": 0.025444051363173997,
+     "positive": 18,
+     "negative": 8,
+     "one_sided_p": 0.012675374746322632
+    },
+    "around_prevalence_contradicted": {
+     "pairs": 6763,
+     "datasets": 26,
+     "share_between": 0.15178633038310696,
+     "share_outside": 0.21401738920221844,
+     "mean_difference_of_datasets": 0.06350500489185268,
+     "positive": 24,
+     "negative": 2,
+     "one_sided_p": 2.205371856689453e-05
+    },
+    "around_half_minus_profile": {
+     "share_reference": 0.038295381733944506,
+     "share_profile": 0.044349037362492925,
+     "mean_difference_of_datasets": 0.003976002487195518,
+     "positive": 10,
+     "negative": 7,
+     "two_sided_p": 0.9433841401947874
+    },
+    "around_prevalence_minus_profile": {
+     "share_reference": 0.04616300411435706,
+     "share_profile": 0.044349037362492925,
+     "mean_difference_of_datasets": -0.0007923917637534922,
+     "positive": 11,
+     "negative": 7,
+     "two_sided_p": 0.6094589233398438
+    }
+   }
+  }
+ },
+ "hypotheses": {
+  "H1": {
+   "target": 0.01,
+   "parts": {
+    "pooled_share": true,
+    "mean_of_datasets": true,
+    "datasets_within_limit": true,
+    "coverage": true
+   },
+   "share_of_datasets_within_limit": 1.0,
+   "verdict": "met"
+  },
+  "H2": {
+   "mean_difference": 0.023086477335547022,
+   "one_sided_p": null,
+   "verdict": "not_supported"
+  },
+  "H3": {
+   "mean_difference": 0.023164515435841665,
+   "one_sided_p": 0.0002678334712982178,
+   "verdict": "supported"
+  },
+  "R1": {
+   "rule": 0.0003348961821835231,
+   "rival": 0.011553918285331546,
+   "difference": 0.011219022103148023,
+   "percentile_95": [
+    -0.00025169267103970246,
+    0.04600889782254376
+   ],
+   "two_sided_p": null
+  }
+ },
+ "per_dataset": {
+  "weak_minus_primary": {
+   "151": 0.0,
+   "1486": 0.0,
+   "1590": 0.0,
+   "41138": 0.27626459143968873,
+   "41150": 0.008547008547008548,
+   "42769": 0.03278688524590164,
+   "44089": 0.0,
+   "44122": 0.0056121974650593445,
+   "44123": 0.0,
+   "44125": 0.0,
+   "44159": 0.0,
+   "45021": 0.0,
+   "45028": 0.0,
+   "45038": 0.0
+  },
+  "outside_minus_between": {
+   "151": 0.01620989304812834,
+   "1053": 0.04106634106634107,
+   "1111": -0.09809941520467834,
+   "1169": 0.03021582733812949,
+   "1461": 0.03095549330843448,
+   "1486": -0.004735379000084883,
+   "1590": -0.005719194894452629,
+   "4135": 0.003439792449454288,
+   "23517": 0.07362637362637363,
+   "41138": 0.05649441690451154,
+   "41150": 0.005875520940083353,
+   "41162": 0.16349206349206344,
+   "42733": 0.027591973244147156,
+   "42742": 0.05531914893617022,
+   "42769": 0.012716475095785443,
+   "44089": 0.014756281300398945,
+   "44122": 0.03355650522317189,
+   "44123": 0.008516089362574298,
+   "44125": 0.003225438323477539,
+   "44159": 0.018187830687830687,
+   "45021": 0.013224919597468618,
+   "45022": 0.05555555555555555,
+   "45026": 0.02918894830659537,
+   "45028": 0.024518438954529185,
+   "45035": 0.044967320261437904,
+   "45036": -0.02281045751633987,
+   "45038": -0.0058942836393816814
+  }
+ },
+ "leave_one_dataset_out": {
+  "H2_largest_p": 1.0,
+  "H3_largest_p": 0.0005221962928771973,
+  "H1_largest_pooled_share": 0.0004020908725371934
+ },
+ "calibration_error": {
+  "isotonic:extra_trees": {
+   "median": 0.01501189477795578,
+   "q90": 0.03033734016984785,
+   "maximum": 0.052233375074567136,
+   "share_up_to_0.02": 0.6428571428571429,
+   "share_up_to_0.05": 0.9928571428571429,
+   "share_up_to_0.10": 1.0
+  },
+  "isotonic:gaussian_nb": {
+   "median": 0.014134941728912715,
+   "q90": 0.03336736003130951,
+   "maximum": 0.07055915352133992,
+   "share_up_to_0.02": 0.6357142857142857,
+   "share_up_to_0.05": 0.9714285714285714,
+   "share_up_to_0.10": 1.0
+  },
+  "isotonic:hist_gradient_boosting": {
+   "median": 0.014137272164969425,
+   "q90": 0.027670405211337387,
+   "maximum": 0.04062376616530291,
+   "share_up_to_0.02": 0.7214285714285714,
+   "share_up_to_0.05": 1.0,
+   "share_up_to_0.10": 1.0
+  },
+  "isotonic:knn_distance": {
+   "median": 0.013378731830625231,
+   "q90": 0.027593085348451594,
+   "maximum": 0.04934250204835482,
+   "share_up_to_0.02": 0.6928571428571428,
+   "share_up_to_0.05": 1.0,
+   "share_up_to_0.10": 1.0
+  },
+  "isotonic:logistic_l2": {
+   "median": 0.01559947589426487,
+   "q90": 0.031101628802848547,
+   "maximum": 0.05713619500119085,
+   "share_up_to_0.02": 0.6357142857142857,
+   "share_up_to_0.05": 0.9928571428571429,
+   "share_up_to_0.10": 1.0
+  },
+  "isotonic:random_forest": {
+   "median": 0.014156528869603637,
+   "q90": 0.02702696330022413,
+   "maximum": 0.06308500338254439,
+   "share_up_to_0.02": 0.7214285714285714,
+   "share_up_to_0.05": 0.9857142857142858,
+   "share_up_to_0.10": 1.0
+  },
+  "raw:extra_trees": {
+   "median": 0.03754889035784586,
+   "q90": 0.10601269662973054,
+   "maximum": 0.156563228044944,
+   "share_up_to_0.02": 0.2857142857142857,
+   "share_up_to_0.05": 0.6142857142857143,
+   "share_up_to_0.10": 0.8357142857142857
+  },
+  "raw:gaussian_nb": {
+   "median": 0.29614426007200434,
+   "q90": 0.7946490495995839,
+   "maximum": 0.9207264000924136,
+   "share_up_to_0.02": 0.0,
+   "share_up_to_0.05": 0.007142857142857143,
+   "share_up_to_0.10": 0.05
+  },
+  "raw:hist_gradient_boosting": {
+   "median": 0.02118986428203689,
+   "q90": 0.04552890476565502,
+   "maximum": 0.08307730914395603,
+   "share_up_to_0.02": 0.45,
+   "share_up_to_0.05": 0.9142857142857143,
+   "share_up_to_0.10": 1.0
+  },
+  "raw:knn_distance": {
+   "median": 0.03597962839020685,
+   "q90": 0.09256578391223536,
+   "maximum": 0.1297133127720091,
+   "share_up_to_0.02": 0.17142857142857143,
+   "share_up_to_0.05": 0.7071428571428572,
+   "share_up_to_0.10": 0.9357142857142857
+  },
+  "raw:logistic_l2": {
+   "median": 0.01889291958936863,
+   "q90": 0.05295338916353791,
+   "maximum": 0.08143627798033228,
+   "share_up_to_0.02": 0.5357142857142857,
+   "share_up_to_0.05": 0.8785714285714286,
+   "share_up_to_0.10": 1.0
+  },
+  "raw:random_forest": {
+   "median": 0.031412390143577336,
+   "q90": 0.0637895752469288,
+   "maximum": 0.09477913788382865,
+   "share_up_to_0.02": 0.32142857142857145,
+   "share_up_to_0.05": 0.6714285714285714,
+   "share_up_to_0.10": 1.0
+  },
+  "sigmoid:extra_trees": {
+   "median": 0.01255250219785718,
+   "q90": 0.02934449542257969,
+   "maximum": 0.056334207263307,
+   "share_up_to_0.02": 0.7285714285714285,
+   "share_up_to_0.05": 0.9785714285714285,
+   "share_up_to_0.10": 1.0
+  },
+  "sigmoid:gaussian_nb": {
+   "median": 0.06935323625225794,
+   "q90": 0.13892533215854685,
+   "maximum": 0.20240864220817098,
+   "share_up_to_0.02": 0.11827956989247312,
+   "share_up_to_0.05": 0.2903225806451613,
+   "share_up_to_0.10": 0.7096774193548387
+  },
+  "sigmoid:hist_gradient_boosting": {
+   "median": 0.011818490588815473,
+   "q90": 0.021334500154406102,
+   "maximum": 0.0325528315220985,
+   "share_up_to_0.02": 0.8785714285714286,
+   "share_up_to_0.05": 1.0,
+   "share_up_to_0.10": 1.0
+  },
+  "sigmoid:knn_distance": {
+   "median": 0.02466816569548358,
+   "q90": 0.10515696403272203,
+   "maximum": 0.1271794646484598,
+   "share_up_to_0.02": 0.4297520661157025,
+   "share_up_to_0.05": 0.7520661157024794,
+   "share_up_to_0.10": 0.8760330578512396
+  },
+  "sigmoid:logistic_l2": {
+   "median": 0.019192214660204914,
+   "q90": 0.04612996985259008,
+   "maximum": 0.09046675884494695,
+   "share_up_to_0.02": 0.5179856115107914,
+   "share_up_to_0.05": 0.9136690647482014,
+   "share_up_to_0.10": 1.0
+  },
+  "sigmoid:random_forest": {
+   "median": 0.010734396827858702,
+   "q90": 0.02620449780495498,
+   "maximum": 0.03653982662250145,
+   "share_up_to_0.02": 0.7785714285714286,
+   "share_up_to_0.05": 1.0,
+   "share_up_to_0.10": 1.0
+  },
+  "isotonic": {
+   "median": 0.014501380523898908,
+   "q90": 0.029527447094132724,
+   "maximum": 0.07055915352133992,
+   "share_up_to_0.02": 0.675,
+   "share_up_to_0.05": 0.9904761904761905,
+   "share_up_to_0.10": 1.0
+  },
+  "raw": {
+   "median": 0.03356549608634983,
+   "q90": 0.25784570345679286,
+   "maximum": 0.9207264000924136,
+   "share_up_to_0.02": 0.29404761904761906,
+   "share_up_to_0.05": 0.6321428571428571,
+   "share_up_to_0.10": 0.8035714285714286
+  },
+  "sigmoid": {
+   "median": 0.01590507185407075,
+   "q90": 0.07213775949582965,
+   "maximum": 0.20240864220817098,
+   "share_up_to_0.02": 0.6067270375161707,
+   "share_up_to_0.05": 0.8564036222509702,
+   "share_up_to_0.10": 0.9456662354463131
+  }
+ },
+ "position": {
+  "isotonic": {
+   "cells": 8547,
+   "quantiles_05_25_50_75_95": [
+    0.2153728116642863,
+    0.3553189821495111,
+    0.6305486654714856,
+    0.9999999999999994,
+    1.1430618444045335
+   ],
+   "below_calibrated": 0.008874458874458875,
+   "above_calibrated": 0.16266233766233767,
+   "below_tolerant": 0.0,
+   "above_tolerant": 0.0
+  },
+  "raw": {
+   "cells": 6963,
+   "quantiles_05_25_50_75_95": [
+    0.19329674006530875,
+    0.341310303242835,
+    0.5556669935767122,
+    0.9758531844471292,
+    1.2197842482448933
+   ],
+   "below_calibrated": 0.057683982683982685,
+   "above_calibrated": 0.2680735930735931,
+   "below_tolerant": 0.045021645021645025,
+   "above_tolerant": 0.0
+  },
+  "sigmoid": {
+   "cells": 8294,
+   "quantiles_05_25_50_75_95": [
+    0.21949580756596668,
+    0.3640727859631503,
+    0.6778243011445326,
+    0.9999999999999983,
+    1.0534738072779246
+   ],
+   "below_calibrated": 0.010114077384452547,
+   "above_calibrated": 0.09878866282488534,
+   "below_tolerant": 0.002116899917676114,
+   "above_tolerant": 0.0
+  }
+ },
+ "choice": {
+  "0.02": {
+   "cells": 140,
+   "median_excess": 0.00012788473520249175,
+   "mean_excess": 0.0004542187839523841,
+   "largest_excess": 0.006099636363636364,
+   "median_bound": 0.006115080042254741,
+   "above_bound": 4,
+   "score_is_best": 0.20714285714285716,
+   "robust_uses_forecast": 0.0,
+   "mean_excess_robust": 0.0028682871571903343,
+   "largest_excess_robust": 0.018415333333333332,
+   "above_bound_robust": 3,
+   "median_relative_excess": 0.010648309290843237
+  },
+  "0.05": {
+   "cells": 140,
+   "median_excess": 0.0001874502487562192,
+   "mean_excess": 0.0006202784184552094,
+   "largest_excess": 0.00658333333333333,
+   "median_bound": 0.013203105621738171,
+   "above_bound": 5,
+   "score_is_best": 0.17857142857142858,
+   "robust_uses_forecast": 0.0,
+   "mean_excess_robust": 0.0073843063090774045,
+   "largest_excess_robust": 0.02857112679031645,
+   "above_bound_robust": 3,
+   "median_relative_excess": 0.0061679738562091125
+  },
+  "0.10": {
+   "cells": 140,
+   "median_excess": 0.00037774754385062545,
+   "mean_excess": 0.0008012835813546058,
+   "largest_excess": 0.006086666666666671,
+   "median_bound": 0.025133909358278417,
+   "above_bound": 4,
+   "score_is_best": 0.20714285714285716,
+   "robust_uses_forecast": 0.05,
+   "mean_excess_robust": 0.014072369537378981,
+   "largest_excess_robust": 0.0804596729899869,
+   "above_bound_robust": 3,
+   "median_relative_excess": 0.0077333333333334114
+  },
+  "0.20": {
+   "cells": 140,
+   "median_excess": 0.00039744502447879005,
+   "mean_excess": 0.0010051924386198627,
+   "largest_excess": 0.008598130841121501,
+   "median_bound": 0.0348140520949838,
+   "above_bound": 4,
+   "score_is_best": 0.2357142857142857,
+   "robust_uses_forecast": 0.20714285714285716,
+   "mean_excess_robust": 0.016567489471951715,
+   "largest_excess_robust": 0.06724210526315791,
+   "above_bound_robust": 4,
+   "median_relative_excess": 0.004255232799200033
+  },
+  "0.30": {
+   "cells": 140,
+   "median_excess": 0.00041568767382064303,
+   "mean_excess": 0.0012204468074851933,
+   "largest_excess": 0.01854554604932057,
+   "median_bound": 0.03766683221751527,
+   "above_bound": 3,
+   "score_is_best": 0.24285714285714285,
+   "robust_uses_forecast": 0.35,
+   "mean_excess_robust": 0.013382735685217981,
+   "largest_excess_robust": 0.06270666666666666,
+   "above_bound_robust": 4,
+   "median_relative_excess": 0.003530320350860007
+  },
+  "0.40": {
+   "cells": 140,
+   "median_excess": 0.00047891944106930474,
+   "mean_excess": 0.0011211774046660803,
+   "largest_excess": 0.019426270759939607,
+   "median_bound": 0.0326768925372746,
+   "above_bound": 4,
+   "score_is_best": 0.24285714285714285,
+   "robust_uses_forecast": 0.44285714285714284,
+   "mean_excess_robust": 0.012643277574830069,
+   "largest_excess_robust": 0.09574,
+   "above_bound_robust": 6,
+   "median_relative_excess": 0.002890430801226904
+  },
+  "0.50": {
+   "cells": 140,
+   "median_excess": 0.0004985913158766994,
+   "mean_excess": 0.0010999110313363414,
+   "largest_excess": 0.016607951685958716,
+   "median_bound": 0.03285372000001066,
+   "above_bound": 4,
+   "score_is_best": 0.2642857142857143,
+   "robust_uses_forecast": 0.5642857142857143,
+   "mean_excess_robust": 0.0068072951389457955,
+   "largest_excess_robust": 0.09115000000000001,
+   "above_bound_robust": 5,
+   "median_relative_excess": 0.003318401353128075
+  },
+  "0.60": {
+   "cells": 140,
+   "median_excess": 0.00033333333333331744,
+   "mean_excess": 0.000945332713213781,
+   "largest_excess": 0.008857574232511323,
+   "median_bound": 0.03404237405482072,
+   "above_bound": 4,
+   "score_is_best": 0.30714285714285716,
+   "robust_uses_forecast": 0.37857142857142856,
+   "mean_excess_robust": 0.012860087233838663,
+   "largest_excess_robust": 0.08845463609172483,
+   "above_bound_robust": 4,
+   "median_relative_excess": 0.0022043401523728348
+  },
+  "0.70": {
+   "cells": 140,
+   "median_excess": 0.00025565971349585104,
+   "mean_excess": 0.0007883925643673039,
+   "largest_excess": 0.0069099999999999995,
+   "median_bound": 0.025593745521719176,
+   "above_bound": 2,
+   "score_is_best": 0.2571428571428571,
+   "robust_uses_forecast": 0.2642857142857143,
+   "mean_excess_robust": 0.01244557767001746,
+   "largest_excess_robust": 0.08320333333333335,
+   "above_bound_robust": 1,
+   "median_relative_excess": 0.003169532134166985
+  },
+  "0.80": {
+   "cells": 140,
+   "median_excess": 0.0001977186311787069,
+   "mean_excess": 0.0009030926530604496,
+   "largest_excess": 0.006926666666666664,
+   "median_bound": 0.024583187554890563,
+   "above_bound": 2,
+   "score_is_best": 0.3,
+   "robust_uses_forecast": 0.10714285714285714,
+   "mean_excess_robust": 0.0125016424176637,
+   "largest_excess_robust": 0.06224160206718344,
+   "above_bound_robust": 1,
+   "median_relative_excess": 0.0032848318271297174
+  },
+  "0.90": {
+   "cells": 140,
+   "median_excess": 0.00016249860173956103,
+   "mean_excess": 0.0006571852432333325,
+   "largest_excess": 0.007203333333333339,
+   "median_bound": 0.013258525948553427,
+   "above_bound": 3,
+   "score_is_best": 0.2857142857142857,
+   "robust_uses_forecast": 0.03571428571428571,
+   "mean_excess_robust": 0.005723028552554806,
+   "largest_excess_robust": 0.027680878552971563,
+   "above_bound_robust": 1,
+   "median_relative_excess": 0.003797737903568238
+  },
+  "all": {
+   "cells": 1540,
+   "median_excess": 0.0002750000000000072,
+   "mean_excess": 0.0008742283308858678,
+   "q95_excess": 0.0035801007905138338,
+   "largest_excess": 0.019426270759939607,
+   "above_bound": 39,
+   "mean_excess_robust": 0.010659645158969718,
+   "largest_excess_robust": 0.09574,
+   "above_bound_robust": 35
+  }
+ },
+ "inputs": {
+  "config_sha256": "681217341002b18fad86fdb30d40eaeb810563071865e3cea2cbc895e41f4b7a",
+  "analysis_sha256": "01b62455f81c0a93ea4fbaf03471b766bfd86724205fad48732026c80f4269b6",
+  "rule_sha256": "cdf9bb10e07e2d44f373e3aefe46a23801e408419a6c55183d2529b9f71b8a2b",
+  "units_sha256": "f82f49709aae324ee8d8e6802169da1cfb5d1ca4121a04e9a943f482e80c51c9",
+  "report_positives_min": 2,
+  "decision_positives_min": 490,
+  "decision_rows_min_max": [
+   2675,
+   30000
+  ]
+ }
+}

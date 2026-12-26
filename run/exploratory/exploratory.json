@@ -1,0 +1,178 @@
+{
+ "note": "exploratory, after the results of the locked test were known",
+ "tolerance_0.00": {
+  "both_errors_within": [
+   0,
+   118
+  ],
+  "one_error_above": [
+   150,
+   11644
+  ],
+  "better_forecast_within": [
+   18,
+   1597
+  ]
+ },
+ "tolerance_0.02": {
+  "both_errors_within": [
+   0,
+   800
+  ],
+  "one_error_above": [
+   5,
+   7763
+  ],
+  "better_forecast_within": [
+   2,
+   5521
+  ]
+ },
+ "tolerance_0.05": {
+  "both_errors_within": [
+   0,
+   859
+  ],
+  "one_error_above": [
+   2,
+   5004
+  ],
+  "better_forecast_within": [
+   0,
+   5047
+  ]
+ },
+ "tolerance_0.10": {
+  "both_errors_within": [
+   0,
+   727
+  ],
+  "one_error_above": [
+   0,
+   2366
+  ],
+  "better_forecast_within": [
+   0,
+   2985
+  ]
+ },
+ "tolerance_0_both_errors_at_most_0.05": [
+  54,
+  2648,
+  96,
+  9114
+ ],
+ "tolerance_above_both_estimated_errors": [
+  0,
+  3104,
+  14
+ ],
+ "named_but_tolerance_below_an_estimated_error": [
+  150,
+  8658
+ ],
+ "by_threshold_at_0.05": {
+  "0.02": [
+   0,
+   0
+  ],
+  "0.05": [
+   0,
+   0
+  ],
+  "0.10": [
+   30,
+   0
+  ],
+  "0.20": [
+   325,
+   0
+  ],
+  "0.30": [
+   754,
+   0
+  ],
+  "0.40": [
+   1239,
+   2
+  ],
+  "0.50": [
+   1781,
+   0
+  ],
+  "0.60": [
+   1051,
+   0
+  ],
+  "0.70": [
+   499,
+   0
+  ],
+  "0.80": [
+   155,
+   0
+  ],
+  "0.90": [
+   29,
+   0
+  ]
+ },
+ "by_threshold_at_0": {
+  "0.02": [
+   265,
+   65
+  ],
+  "0.05": [
+   231,
+   16
+  ],
+  "0.10": [
+   524,
+   6
+  ],
+  "0.20": [
+   1010,
+   9
+  ],
+  "0.30": [
+   1338,
+   2
+  ],
+  "0.40": [
+   2212,
+   11
+  ],
+  "0.50": [
+   2959,
+   40
+  ],
+  "0.60": [
+   1770,
+   1
+  ],
+  "0.70": [
+   872,
+   0
+  ],
+  "0.80": [
+   413,
+   0
+  ],
+  "0.90": [
+   168,
+   0
+  ]
+ },
+ "limits_r0": {
+  "named": 5981,
+  "contradicted": 25,
+  "share_of_cells": 0.026804400923207922,
+  "datasets": 23
+ },
+ "limits_r005": {
+  "named": 2961,
+  "contradicted": 0,
+  "share_of_cells": 0.013269993501691802,
+  "datasets": 13
+ }
+}

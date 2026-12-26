@@ -1,0 +1,125 @@
+{
+ "days": 577,
+ "event_rate": 0.30329289428076256,
+ "V": 0.21130631455956075,
+ "forecasts": {
+  "NOAA": {
+   "brier": 0.14409740034662044,
+   "mcb": 0.0061128755779422395,
+   "calibration_error": 0.07818488075032308,
+   "skill": 0.3180639175550818,
+   "distinct_values": 21,
+   "rms_distance_to_recalibrated": 0.07084824447934895,
+   "outside_calibrated_interval": 0.10810810810810811,
+   "outside_interval_with_error": 0.0,
+   "above_constant": 0.10810810810810811,
+   "useful_range_if_calibrated": [
+    0.20682636815920397,
+    0.5248902857142858
+   ]
+  },
+  "SIDC": {
+   "brier": 0.17181611785095321,
+   "mcb": 0.013851685967777971,
+   "calibration_error": 0.11769318573213138,
+   "skill": 0.1868860227434257,
+   "distinct_values": 55,
+   "rms_distance_to_recalibrated": 0.09786768774154937,
+   "outside_calibrated_interval": 0.09009009009009009,
+   "outside_interval_with_error": 0.0,
+   "above_constant": 0.09009009009009009,
+   "useful_range_if_calibrated": [
+    0.24661169154228857,
+    0.43349771428571426
+   ]
+  },
+  "ASSA": {
+   "brier": 0.1837552335808111,
+   "mcb": 0.007261700450401726,
+   "calibration_error": 0.08521561154155807,
+   "skill": 0.13038456061370485,
+   "distinct_values": 102,
+   "rms_distance_to_recalibrated": 0.05896207290159193,
+   "outside_calibrated_interval": 0.2852852852852853,
+   "outside_interval_with_error": 0.0,
+   "above_constant": 0.2852852852852853,
+   "useful_range_if_calibrated": [
+    0.2637481835227065,
+    0.3941327441364113
+   ]
+  },
+  "MCSTAT": {
+   "brier": 0.1928740034662045,
+   "mcb": 0.033562173880533286,
+   "calibration_error": 0.1831998195428513,
+   "skill": 0.0872302899786781,
+   "distinct_values": 89,
+   "rms_distance_to_recalibrated": 0.17174336841435534,
+   "outside_calibrated_interval": 0.7127127127127127,
+   "outside_interval_with_error": 0.0,
+   "above_constant": 0.46046046046046046,
+   "useful_range_if_calibrated": [
+    0.2768365671641791,
+    0.36406685714285714
+   ]
+  }
+ },
+ "settled": {
+  "NOAA and SIDC": {
+   "if_calibrated": null,
+   "with_reported_errors": false,
+   "first_has_smaller_cost": 0.8568568568568569,
+   "first_has_larger_cost": 0.08408408408408409,
+   "smaller_where_settled": null
+  },
+  "NOAA and ASSA": {
+   "if_calibrated": null,
+   "with_reported_errors": false,
+   "first_has_smaller_cost": 0.8768768768768769,
+   "first_has_larger_cost": 0.12312312312312312,
+   "smaller_where_settled": null
+  },
+  "NOAA and MCSTAT": {
+   "if_calibrated": [
+    0.307,
+    0.424
+   ],
+   "with_reported_errors": false,
+   "first_has_smaller_cost": 0.9619619619619619,
+   "first_has_larger_cost": 0.02902902902902903,
+   "smaller_where_settled": 1.0
+  },
+  "SIDC and ASSA": {
+   "if_calibrated": null,
+   "with_reported_errors": false,
+   "first_has_smaller_cost": 0.8498498498498499,
+   "first_has_larger_cost": 0.14814814814814814,
+   "smaller_where_settled": null
+  },
+  "SIDC and MCSTAT": {
+   "if_calibrated": null,
+   "with_reported_errors": false,
+   "first_has_smaller_cost": 0.8878878878878879,
+   "first_has_larger_cost": 0.1031031031031031,
+   "smaller_where_settled": null
+  },
+  "ASSA and MCSTAT": {
+   "if_calibrated": null,
+   "with_reported_errors": false,
+   "first_has_smaller_cost": 0.5775775775775776,
+   "first_has_larger_cost": 0.4124124124124124,
+   "smaller_where_settled": null
+  }
+ },
+ "columns": [
+  "ASSA",
+  "CLIM120",
+  "DAFFS",
+  "DAFFS-G",
+  "MCEVOL",
+  "MCSTAT",
+  "NICT",
+  "NOAA",
+  "SIDC"
+ ]
+}

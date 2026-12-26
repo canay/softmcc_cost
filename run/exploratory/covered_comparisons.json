@@ -1,0 +1,102 @@
+{
+ "note": "exploratory, after the results of the test were known; coverage before the check that the estimated errors are possible for the reported score, see skill_domain.json",
+ "settled_at_0.05": [
+  5863,
+  2
+ ],
+ "settled_at_0.05_covered_own_tolerance": [
+  2303,
+  0
+ ],
+ "settled_at_0.05_not_covered": [
+  3560,
+  2
+ ],
+ "settled_at_0.05_covered_separate_errors": [
+  4316,
+  0
+ ],
+ "settled_at_0.05_both_errors_at_most_0.05": [
+  859,
+  0
+ ],
+ "settled_at_0_covered_own_tolerance": [
+  3104,
+  0
+ ],
+ "settled_at_0_covered_separate_errors": [
+  6490,
+  33
+ ],
+ "negative_skill": [
+  2334,
+  2
+ ],
+ "bound_0.05_impossible": [
+  2310,
+  2
+ ],
+ "bound_0.05_possible": [
+  3553,
+  0
+ ],
+ "bound_0.05_possible_share": 0.015923095883657874,
+ "impossible_at_0.05_but_some_common_bound_below_tolerance_possible": [
+  721,
+  0
+ ],
+ "covered_among_possible": [
+  2006,
+  0
+ ],
+ "covered_among_impossible": [
+  297,
+  0
+ ],
+ "positive_skill": [
+  3529,
+  0
+ ],
+ "covered_among_positive_skill": [
+  2006,
+  0
+ ],
+ "tolerance_of_settled_quantiles": [
+  0.054,
+  0.0738,
+  0.1052,
+  0.1855,
+  0.3425
+ ],
+ "datasets_with_possible_bound": [
+  12,
+  0
+ ],
+ "covered_datasets": 8,
+ "same_comparisons": {
+  "brier:all": [
+   5863,
+   2
+  ],
+  "brier:same": [
+   2613,
+   0
+  ],
+  "brier:comparisons_same": [
+   187165,
+   0
+  ],
+  "softmcc:all": [
+   472,
+   0
+  ],
+  "softmcc:same": [
+   472,
+   0
+  ],
+  "softmcc:comparisons_same": [
+   187165,
+   0
+  ]
+ }
+}

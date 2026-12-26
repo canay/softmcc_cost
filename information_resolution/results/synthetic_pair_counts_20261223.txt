@@ -1,6 +1,0 @@
-exact class means: intervals [(0.0, 0.64), (0.0, 0.64)] disjoint: False
-n =     50: direct bands separate the pair in   0 of 200 replicates, confidence-adjusted mean bounds in 0, plug-in bounds in 0; mean direct width of A 0.5836
-n =    200: direct bands separate the pair in   0 of 200 replicates, confidence-adjusted mean bounds in 0, plug-in bounds in 0; mean direct width of A 0.3692
-n =    800: direct bands separate the pair in  25 of 200 replicates, confidence-adjusted mean bounds in 0, plug-in bounds in 0; mean direct width of A 0.1907
-n =   3200: direct bands separate the pair in 200 of 200 replicates, confidence-adjusted mean bounds in 0, plug-in bounds in 0; mean direct width of A 0.0953
-n =  12800: direct bands separate the pair in 200 of 200 replicates, confidence-adjusted mean bounds in 0, plug-in bounds in 0; mean direct width of A 0.0477

@@ -1,0 +1,324 @@
+{
+ "prevalence": 0.303,
+ "V": 0.21119100000000002,
+ "constant_cost_at_half": 0.1515,
+ "forecasts": {
+  "NOAA": {
+   "brier": 0.144,
+   "skill": 0.31815276219157074,
+   "calibration_error": 0.07745966692414834,
+   "interval_if_calibrated": [
+    0.08721179403900292,
+    0.144
+   ],
+   "interval_with_reported_mcb": [
+    0.08266799469318487,
+    0.17339387691339814
+   ],
+   "least_calibration_error": 0.0,
+   "mean_given_event": 0.5247524752475248,
+   "mean_given_no_event": 0.20659971305595407,
+   "cost_at_half": 0.1025
+  },
+  "SIDC": {
+   "brier": 0.172,
+   "skill": 0.1855713548399318,
+   "calibration_error": 0.11832159566199232,
+   "interval_if_calibrated": [
+    0.11035759956231056,
+    0.1515
+   ],
+   "interval_with_reported_mcb": [
+    0.09834249111896895,
+    0.22107137658554116
+   ],
+   "least_calibration_error": 0.0,
+   "mean_given_event": 0.43234323432343236,
+   "mean_given_no_event": 0.24677187948350068,
+   "cost_at_half": 0.1315
+  },
+  "ASSA": {
+   "brier": 0.184,
+   "skill": 0.12875075168922923,
+   "calibration_error": 0.08366600265340755,
+   "interval_if_calibrated": [
+    0.1215476742133487,
+    0.1515
+   ],
+   "interval_with_reported_mcb": [
+    0.11490743913893703,
+    0.21988871688985273
+   ],
+   "least_calibration_error": 0.0,
+   "mean_given_event": 0.3927392739273927,
+   "mean_given_no_event": 0.26398852223816355,
+   "cost_at_half": 0.1365
+  },
+  "MCSTAT": {
+   "brier": 0.193,
+   "skill": 0.08613529932620245,
+   "calibration_error": 0.18439088914585774,
+   "interval_if_calibrated": [
+    0.13062663613686676,
+    0.1515
+   ],
+   "interval_with_reported_mcb": [
+    0.09916896871001643,
+    0.27400617260431454
+   ],
+   "least_calibration_error": 0.0,
+   "mean_given_event": 0.363036303630363,
+   "mean_given_no_event": 0.27690100430416065,
+   "cost_at_half": 0.1375
+  }
+ },
+ "pairs": {
+  "NOAA and SIDC": {
+   "settled_with_reported_mcb": false,
+   "skill_squared_of_better": 0.10122118009012616,
+   "skill_of_other": 0.1855713548399318,
+   "settled_if_calibrated": false,
+   "thresholds": null,
+   "largest_tolerance": 0.0
+  },
+  "NOAA and ASSA": {
+   "settled_with_reported_mcb": false,
+   "skill_squared_of_better": 0.10122118009012616,
+   "skill_of_other": 0.12875075168922923,
+   "settled_if_calibrated": false,
+   "thresholds": null,
+   "largest_tolerance": 0.0
+  },
+  "NOAA and MCSTAT": {
+   "settled_with_reported_mcb": false,
+   "skill_squared_of_better": 0.10122118009012616,
+   "skill_of_other": 0.08613529932620245,
+   "settled_if_calibrated": true,
+   "thresholds": [
+    0.3043,
+    0.42700000000000005
+   ],
+   "largest_tolerance": 0.009951069479492071
+  },
+  "SIDC and ASSA": {
+   "settled_with_reported_mcb": false,
+   "skill_squared_of_better": 0.03443672773712789,
+   "skill_of_other": 0.12875075168922923,
+   "settled_if_calibrated": false,
+   "thresholds": null,
+   "largest_tolerance": 0.0
+  },
+  "SIDC and MCSTAT": {
+   "settled_with_reported_mcb": false,
+   "skill_squared_of_better": 0.03443672773712789,
+   "skill_of_other": 0.08613529932620245,
+   "settled_if_calibrated": false,
+   "thresholds": null,
+   "largest_tolerance": 0.0
+  },
+  "ASSA and MCSTAT": {
+   "settled_with_reported_mcb": false,
+   "skill_squared_of_better": 0.016576756060541563,
+   "skill_of_other": 0.08613529932620245,
+   "settled_if_calibrated": false,
+   "thresholds": null,
+   "largest_tolerance": 0.0
+  }
+ },
+ "choice_of_smallest_score": {
+  "forecast": "NOAA",
+  "largest_loss_if_calibrated": 0.08730584150943396
+ },
+ "gdp": {
+  "prevalence": 0.23,
+  "V": 0.1771,
+  "constant_cost_at_half": 0.115,
+  "forecasts": {
+   "average, 1": {
+    "brier": 0.118,
+    "skill": 0.3337097684923772,
+    "calibration_error": 0.21213203435596426,
+    "interval_if_calibrated": [
+     0.06834097875415049,
+     0.115
+    ],
+    "interval_with_reported_mcb": [
+     0.03964316032037371,
+     0.1908697468089467
+    ],
+    "least_calibration_error": 0.0,
+    "mean_given_event": 0.4869565217391305,
+    "mean_given_no_event": 0.15324675324675324
+   },
+   "average, 2": {
+    "brier": 0.144,
+    "skill": 0.18690005646527397,
+    "calibration_error": 0.2073644135332772,
+    "interval_if_calibrated": [
+     0.08721179403900292,
+     0.115
+    ],
+    "interval_with_reported_mcb": [
+     0.05699740934381217,
+     0.222689262291624
+    ],
+    "least_calibration_error": 0.0,
+    "mean_given_event": 0.37391304347826093,
+    "mean_given_no_event": 0.187012987012987
+   },
+   "average, 4": {
+    "brier": 0.177,
+    "skill": 0.000564652738565874,
+    "calibration_error": 0.1341640786499874,
+    "interval_if_calibrated": [
+     0.11490743913893703,
+     0.115
+    ],
+    "interval_with_reported_mcb": [
+     0.0991689687100164,
+     0.23344466316668033
+    ],
+    "least_calibration_error": 0.0,
+    "mean_given_event": 0.23043478260869577,
+    "mean_given_no_event": 0.22987012987012986
+   },
+   "forecaster 65, 1": {
+    "brier": 0.143,
+    "skill": 0.19254658385093182,
+    "calibration_error": 0.13784048752090222,
+    "interval_if_calibrated": [
+     0.0864457276620387,
+     0.115
+    ],
+    "interval_with_reported_mcb": [
+     0.0725176065070115,
+     0.19512485011968858
+    ],
+    "least_calibration_error": 0.0,
+    "mean_given_event": 0.37826086956521743,
+    "mean_given_no_event": 0.1857142857142857
+   },
+   "forecaster 65, 2": {
+    "brier": 0.207,
+    "skill": -0.16883116883116878,
+    "calibration_error": 0.2073644135332772,
+    "interval_if_calibrated": null,
+    "interval_with_reported_mcb": [
+     0.10337121701384816,
+     0.3013451111610983
+    ],
+    "least_calibration_error": 0.17291616465790577
+   },
+   "forecaster 65, 4": {
+    "brier": 0.212,
+    "skill": -0.1970638057594578,
+    "calibration_error": 0.18973665961010275,
+    "interval_if_calibrated": null,
+    "interval_with_reported_mcb": [
+     0.11398529491264556,
+     0.29936131867136617
+    ],
+    "least_calibration_error": 0.18681541692269402
+   }
+  },
+  "pairs": {
+   "average, 1 and forecaster 65, 1": {
+    "settled_with_reported_mcb": false,
+    "skill_squared_of_better": 0.111362209587236,
+    "skill_of_other": 0.19254658385093182,
+    "settled_if_calibrated": false,
+    "thresholds": null,
+    "largest_tolerance": 0.0
+   },
+   "average, 1 and average, 2": {
+    "settled_with_reported_mcb": false,
+    "skill_squared_of_better": 0.111362209587236,
+    "skill_of_other": 0.18690005646527397,
+    "settled_if_calibrated": false,
+    "thresholds": null,
+    "largest_tolerance": 0.0
+   },
+   "average, 1 and average, 4": {
+    "settled_with_reported_mcb": false,
+    "skill_squared_of_better": 0.111362209587236,
+    "skill_of_other": 0.000564652738565874,
+    "settled_if_calibrated": true,
+    "thresholds": [
+     0.1537,
+     0.48650000000000004
+    ],
+    "largest_tolerance": 0.057567326608436914
+   },
+   "average, 1 and forecaster 65, 2": {
+    "settled_with_reported_mcb": false,
+    "settled_if_calibrated": null
+   },
+   "average, 1 and forecaster 65, 4": {
+    "settled_with_reported_mcb": false,
+    "settled_if_calibrated": null
+   },
+   "forecaster 65, 1 and average, 2": {
+    "settled_with_reported_mcb": false,
+    "skill_squared_of_better": 0.037074186952663915,
+    "skill_of_other": 0.18690005646527397,
+    "settled_if_calibrated": false,
+    "thresholds": null,
+    "largest_tolerance": 0.0
+   },
+   "forecaster 65, 1 and average, 4": {
+    "settled_with_reported_mcb": false,
+    "skill_squared_of_better": 0.037074186952663915,
+    "skill_of_other": 0.000564652738565874,
+    "settled_if_calibrated": true,
+    "thresholds": [
+     0.1865,
+     0.3775
+    ],
+    "largest_tolerance": 0.030416310452376437
+   },
+   "forecaster 65, 1 and forecaster 65, 2": {
+    "settled_with_reported_mcb": false,
+    "settled_if_calibrated": null
+   },
+   "forecaster 65, 1 and forecaster 65, 4": {
+    "settled_with_reported_mcb": false,
+    "settled_if_calibrated": null
+   },
+   "average, 2 and average, 4": {
+    "settled_with_reported_mcb": false,
+    "skill_squared_of_better": 0.0349316311067226,
+    "skill_of_other": 0.000564652738565874,
+    "settled_if_calibrated": true,
+    "thresholds": [
+     0.18780000000000002,
+     0.37310000000000004
+    ],
+    "largest_tolerance": 0.029409943820175182
+   },
+   "average, 2 and forecaster 65, 2": {
+    "settled_with_reported_mcb": false,
+    "settled_if_calibrated": null
+   },
+   "average, 2 and forecaster 65, 4": {
+    "settled_with_reported_mcb": false,
+    "settled_if_calibrated": null
+   },
+   "average, 4 and forecaster 65, 2": {
+    "settled_with_reported_mcb": false,
+    "settled_if_calibrated": null
+   },
+   "average, 4 and forecaster 65, 4": {
+    "settled_with_reported_mcb": false,
+    "settled_if_calibrated": null
+   },
+   "forecaster 65, 2 and forecaster 65, 4": {
+    "settled_with_reported_mcb": false,
+    "settled_if_calibrated": null
+   }
+  },
+  "choice_of_smallest_score": {
+   "forecast": "average, 1",
+   "largest_loss_if_calibrated": 0.080852125
+  }
+ }
+}

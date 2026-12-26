@@ -1,0 +1,130 @@
+{
+ "run_id": "main-run",
+ "note": "Test on 28 datasets that played no part in the development of the rule. Locked with the protocol protocol.md.",
+ "datasets": [
+  151,
+  1053,
+  1111,
+  1169,
+  1461,
+  1486,
+  1590,
+  4135,
+  23517,
+  41138,
+  41150,
+  41162,
+  42732,
+  42733,
+  42742,
+  42769,
+  44089,
+  44122,
+  44123,
+  44125,
+  44159,
+  45021,
+  45022,
+  45026,
+  45028,
+  45035,
+  45036,
+  45038
+ ],
+ "seeds": [
+  1729,
+  2718,
+  3141,
+  5772,
+  8119
+ ],
+ "minimum_distinct_rows": 8000,
+ "max_categories": 50,
+ "heartbeat_seconds": 60,
+ "split": {
+  "development": {
+   "share": 0.4,
+   "cap": 10000
+  },
+  "calibration": {
+   "share": 0.1,
+   "cap": 2500
+  },
+  "report": {
+   "share": 0.2,
+   "cap": 10000
+  },
+  "decision": {
+   "cap": 30000
+  }
+ },
+ "models": {
+  "logistic_l2": {
+   "C": 1.0,
+   "max_iter": 2000
+  },
+  "gaussian_nb": {},
+  "knn_distance": {
+   "n_neighbors": 25,
+   "weights": "distance"
+  },
+  "random_forest": {
+   "n_estimators": 300,
+   "min_samples_leaf": 2,
+   "max_features": "sqrt"
+  },
+  "extra_trees": {
+   "n_estimators": 300,
+   "min_samples_leaf": 2,
+   "max_features": "sqrt"
+  },
+  "hist_gradient_boosting": {
+   "max_iter": 200,
+   "learning_rate": 0.05,
+   "max_leaf_nodes": 31,
+   "l2_regularization": 0.1
+  }
+ },
+ "analysis": {
+  "report_size": 1600,
+  "thresholds": [
+   0.02,
+   0.05,
+   0.1,
+   0.2,
+   0.3,
+   0.4,
+   0.5,
+   0.6,
+   0.7,
+   0.8,
+   0.9
+  ],
+  "tolerances": [
+   0.0,
+   0.02,
+   0.05,
+   0.1
+  ],
+  "bins": [
+   0.0,
+   0.02,
+   0.05,
+   0.1
+  ],
+  "primary_tolerance": 0.05,
+  "fixed_cuts": [
+   0.05,
+   0.1,
+   0.2
+  ],
+  "h1_limit": 0.01,
+  "h1_datasets": 0.9,
+  "h1_yield_floor": 0.02,
+  "minimum_cells": 50,
+  "alpha_each": 0.025,
+  "calibration_bins": 10,
+  "bootstrap_replicates": 10000,
+  "bootstrap_seed": 20261224
+ }
+}

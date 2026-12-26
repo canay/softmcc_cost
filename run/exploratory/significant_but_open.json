@@ -1,0 +1,21 @@
+{
+ "note": "exploratory, after the results of the test were known",
+ "pairs": 20285,
+ "clear_score_difference": 12257,
+ "clear_and_open_everywhere_if_calibrated": 8831,
+ "clear_and_open_everywhere_at_0.05": 10415,
+ "clear_with_positive_skill": 9705,
+ "clear_with_positive_skill_open_if_calibrated": 7774,
+ "pairs_settled_somewhere": [
+  3611,
+  1842
+ ],
+ "formulas": {
+  "center_cost_minus_Bj": 8.326672684688674e-16,
+  "two_point_variance_minus_Vs2": 1.3877787807814457e-16,
+  "stretched_SoftMCC_ratio_minus_lambda": 0.0,
+  "lambda": 1.0195787367964673
+ },
+ "clear_and_open_everywhere_if_calibrated_share": 0.7204862527535286,
+ "clear_and_open_everywhere_at_0.05_share": 0.8497185281879742
+}
